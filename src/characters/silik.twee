@@ -89,23 +89,8 @@ Home Faction - They feared and distrusted him when he lived with him, and easily
 <</choices>>
 
 :: A4 Meet Silik 2 [dialogue act4 char-Silik]
-
-
-
-
-
-
-
-
-
-
-
-
-<<say "" "">>
-<<stage "">>
-<<choices>>
-<<reply "" "A4 Meet Silik 2">>
-<</choices>>
+<<stage "A Koralean with a hunched back and tattered rags swims toward you from the hallway. His hands wringing in front of him.">>
+<<say "Silik" "Quite rude to intrude when not welcomed.">>
 
 
 
