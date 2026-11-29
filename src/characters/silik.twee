@@ -13,7 +13,6 @@ TODO: scene for Silik in Act 4.
 [[Silik|Codex Silik]]
 [[Back to District 5 Wastes|A4 District 5 Wastes]]
 
-
 :: Codex Silik [codex char-Silik] {"position":"2390,1370","size":"100,100"}
 !Silik
 ''Point of Contact:'' Charlotte/Duncan Sullivan
@@ -65,5 +64,44 @@ Home Faction - They feared and distrusted him when he lived with him, and easily
 <<say "Silik" "Cure? Mean mean joke, no such thing.">>
 <<say "You" "I promise you, Silik. It’s not a joke.">>
 <<say "Silik" "… How can I help make cure?">>
+
+''Scenes:''
+[[Meet Silik|A4 Meet Silik]]
+
+
+:: A4 Meet Silik [character act4 char-Silik] {"position":"440,1850","size":"100,100"}
+/* Dialogue for meeting Silik in Act 4*/
+
+!The Wilds
+//Act 4, District 5//
+
+<<set _dlgWho to "Silik">><<set _dlgT to -0.7>>\
+<div id="dlg"><<include "A4 Meet Silik 1">></div>
+
+:: A4 Meet Silik 1 [dialogue act1 char-Silik]
+
+<<say "Testing dialogue hookup.">>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<<set _dlgT += 0.9>>\
+<div class="dlg-line" @style="'animation-delay:' + _dlgT + 's'">\
+//Conversation over. Silik's trust is now <<print $trust["Silik"]>>.//
+[[Back to Act 4|Act 4]]
+</div>
+
+
+
+
 
 [[Back to Codex|Codex]]
