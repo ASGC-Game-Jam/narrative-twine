@@ -78,10 +78,34 @@ Home Faction - They feared and distrusted him when he lived with him, and easily
 <<set _dlgWho to "Silik">><<set _dlgT to -0.7>>\
 <div id="dlg"><<include "A4 Meet Silik 1">></div>
 
-:: A4 Meet Silik 1 [dialogue act1 char-Silik]
+:: A4 Meet Silik 1 [dialogue act4 char-Silik]
 
-<<say "Testing dialogue hookup.">>
+<<stage "A tense silence greets you as you enter The Wilds, the water thick with anxiety and despair. In the distance you spot a rundown shack and head toward it, hoping to get some answers from a local.">>
 
+<<stage "You knock on the door, but there's no response from within. The hinges creak as you push the door open. A hacking cough the only thing greeting you as you enter the dimly lit home.">>
+
+<<choices>>
+<<reply "Hello? Are you alright in here?" "A4 Meet Silik 2">>
+<</choices>>
+
+:: A4 Meet Silik 2 [dialogue act4 char-Silik]
+
+
+
+
+
+
+
+
+
+
+
+
+<<say "" "">>
+<<stage "">>
+<<choices>>
+<<reply "" "A4 Meet Silik 2">>
+<</choices>>
 
 
 
@@ -99,9 +123,5 @@ Home Faction - They feared and distrusted him when he lived with him, and easily
 //Conversation over. Silik's trust is now <<print $trust["Silik"]>>.//
 [[Back to Act 4|Act 4]]
 </div>
-
-
-
-
 
 [[Back to Codex|Codex]]
