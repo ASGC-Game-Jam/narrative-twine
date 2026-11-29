@@ -17,7 +17,9 @@ TODO: scene for Silik in Act 4.
 :: Codex Silik [codex char-Silik] {"position":"2390,1370","size":"100,100"}
 !Silik
 ''Point of Contact:'' Charlotte/Duncan Sullivan
+
 ''Where:'' Abandoned zones, District 5
+
 ''Appears in:'' [[Act 4|A4 Silik]]
 <<if $trust["Silik"] isnot undefined>>''Trust:'' <<print $trust["Silik"]>><</if>>
 
