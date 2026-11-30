@@ -116,7 +116,7 @@ Home Faction - They feared and distrusted him when he lived with him, and easily
 
 :: A4 Meet Silik 5 [dialogue act4 char-Silik]
 
-<<stage Silik wheezes with laughter which aggravates his throat and causes him to cough some more. Once he regains his breath, he stares at you intensely.>>
+<<stage "Silik wheezes with laughter which aggravates his throat and causes him to cough some more. Once he regains his breath, he stares at you intensely.">>
 
 <<say "Silik" "You find cure? Happy, happy day.">>
 
