@@ -130,7 +130,7 @@ Time… I need some time to think all of this over. Leave, plea
 /*Meet Sir Richard Black in Act 3*/
 
 :: A3 Richard Black Talk [character act3 char-Richard Black] {"position":"440,1850","size":"100,100"}
-!District 3 Wilds Research Station
+!Wilds Research Station
 //Act 3, Wilds Research Station//
 
 <<set _dlgWho to "Richard Black">><<set _dlgT to -0.7>>\
@@ -272,3 +272,13 @@ Time… I need some time to think all of this over. Leave, plea
 <<choices>>
 <<reply "[SHOUT] Stop! Seayssal is not responsible for this!" "A3 Richard Black Talk 4" 5>>
 <<reply "[TACKLE SIR RICHARD]" "A3 Richard Black Talk 4" -5>>
+
+
+:: A3 Richard Black Talk 4 [dialogue act3 char-Richard Black] {"position":"570,1850","size":"100,100"}
+<<set _dlgT += 0.9>>\
+<div class="dlg-line" @style="'animation-delay:' + _dlgT + 's'">\
+//Conversation over. Sir Richard Black's trust is now <<print $trust["Skuttle"]>>.//
+[[Talk to Sir Richard Black again|A3 Richard Black Talk]]
+[[Back to Wilds Research Station|A3 Wilds Research Station]]
+[[Back to Act 3|Act 3]]
+</div>
