@@ -90,18 +90,37 @@ Home Faction - They feared and distrusted him when he lived with him, and easily
 
 :: A4 Meet Silik 2 [dialogue act4 char-Silik]
 <<stage "A Koralean with a hunched back and tattered rags swims toward you from the hallway. His hands wringing in front of him.">>
-<<say "Silik" "Quite rude to intrude when not welcomed.">>
 
+<<say "Silik" "Rude to intrude when not welcome.">>
 
+<<choices>>
+<<reply "That's why I knocked before entering. I need information about the bleaching." "A4 Meet Silik 3">>
+<<reply "I'm sorry to barge in here. I'm looking for information about the bleaching." "A4 Meet Silik 4">>
+<</choices>>
 
+:: A4 Meet Silik 3 [dialogue act4 char-Silik]
+<<say "Silik" "Attitude, not needed. Not take you far.">>
 
+<<choices>>
+<<reply "I'm stressed about finding a cure for the Bleaching, but that's no excuse for my behavior. I apologize." "A4 Meet Silik 4">>
+<</choices>>
 
+:: A4 Meet Silik 4 [dialogue act4 char-Silik]
+<<say "Silik" "No no, clues not here. No cure for Bleaching.">>
 
+<<say "Silik" "You seek Healing Foam. Soothira help, give more information.">>
 
+<<choices>>
+<<reply "Thank you for pointing me in a direction. Rest assured, I will find a cure for all of you." "A4 Meet Silik 5">>
+<</choices>>
 
+:: A4 Meet Silik 5 [dialogue act4 char-Silik]
 
+<<stage Silik wheezes with laughter which aggravates his throat and causes him to cough some more. Once he regains his breath, he stares at you intensely.>>
 
+<<say "Silik" "You find cure? Happy, happy day.">>
 
+<<stage "You depart from Silik's home and head toward Healing Foam. Your hopes are high that a cure will be found soon and humans and Koraleans will know peace once more.">>
 
 <<set _dlgT += 0.9>>\
 <div class="dlg-line" @style="'animation-delay:' + _dlgT + 's'">\
