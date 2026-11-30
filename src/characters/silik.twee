@@ -94,7 +94,7 @@ Home Faction - They feared and distrusted him when he lived with him, and easily
 <<say "Silik" "Rude to intrude when not welcome.">>
 
 <<choices>>
-<<reply "That's why I knocked before entering. I need information about the bleaching." "A4 Meet Silik 3">>
+<<reply "That's why I knocked before entering. I need information about the bleaching." "A4 Meet Silik 3" -10>>
 <<reply "I'm sorry to barge in here. I'm looking for information about the bleaching." "A4 Meet Silik 4">>
 <</choices>>
 
