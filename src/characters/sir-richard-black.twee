@@ -244,7 +244,7 @@ Time… I need some time to think all of this over. Leave, plea
 <<stage "You can't let this happen. You sprint accross the room, aiming directly at Sir Richard's flank.">>
 <<choices>>
 <<reply "[SHOUT] Stop! Seayssal is not responsible for this!" "A3 Richard Black Talk 4" 5>>
-<<reply "[TACKLE SIR RICHARD]" "A3 Richard Black Talk 4" -5>>
+<<reply "[TACKLE SIR RICHARD]" "A3 Richard Black Talk 5" -5>>
 
 
 :: A3 Richard Black Talk 3b [dialogue act3 char-Richard Black] {"position":"570,1850","size":"100,100"}
@@ -271,10 +271,29 @@ Time… I need some time to think all of this over. Leave, plea
 <<stage "You can't let this happen. You sprint accross the room, aiming directly at Sir Richard's flank.">>
 <<choices>>
 <<reply "[SHOUT] Stop! Seayssal is not responsible for this!" "A3 Richard Black Talk 4" 5>>
-<<reply "[TACKLE SIR RICHARD]" "A3 Richard Black Talk 4" -5>>
+<<reply "[TACKLE SIR RICHARD]" "A3 Richard Black Talk 5" -5>>
 
 
 :: A3 Richard Black Talk 4 [dialogue act3 char-Richard Black] {"position":"570,1850","size":"100,100"}
+<<stage "Sir Richard flinches for a second.">>
+<<say "Richard Black" "What?" "perplexed">>
+<<stage "Sir Richard pulls out a small brass orb, with an embedded gyrocompass. He holds it tenderly as he stares down into it.">>
+<<choices>>
+<<reply "Seayssal has nothing to do with the bleaching! You're killing an innocent being!" "A3 Richard Black Talk 4b">>
+
+
+:: A3 Richard Black Talk 4b [dialogue act3 char-Richard Black] {"position":"570,1850","size":"100,100"}
+<<stage "Your words don't appear to have registered.">>
+<<stage "You see Seayssal floating limply in front of the glowing coral disk.">>
+<<stage "Sir Richard's hands grip the orb tighter and tighter, his knuckles turning white. His lips pressing together in a grimace of pure frustration.">>
+<<say "Richard Black" "I know what I’m doing. I always know what I’m doing! Think for once in your life..." "with rising anger">>
+<<stage "In a flash, Sir Richard raises his hand above the button once more.">>
+<<say "Richard Black" "And just LISTEN!!!" "overcome">>
+<<choices>>
+<<reply "[TACKLE SIR RICHARD]" "A3 Richard Black Talk 5">>
+
+
+:: A3 Richard Black Talk 5 [dialogue act3 char-Richard Black] {"position":"570,1850","size":"100,100"}
 <<set _dlgT += 0.9>>\
 <div class="dlg-line" @style="'animation-delay:' + _dlgT + 's'">\
 //Conversation over. Sir Richard Black's trust is now <<print $trust["Skuttle"]>>.//
