@@ -127,3 +127,148 @@ Time… I need some time to think all of this over. Leave, plea
 [[Back to Codex|Codex]]
 
 
+/*Meet Sir Richard Black in Act 3*/
+
+:: A3 Richard Black Talk [character act3 char-Richard Black] {"position":"440,1850","size":"100,100"}
+!District 3 Wilds Research Station
+//Act 3, Wilds Research Station//
+
+<<set _dlgWho to "Richard Black">><<set _dlgT to -0.7>>\
+<div id="dlg"><<include "A3 Richard Black Talk 1">></div>
+
+
+:: A3 Richard Black Talk 1 [dialogue act3 char-Richard Black] {"position":"570,1850","size":"100,100"}
+<<stage "All of a sudden a mighty force crashes into your flank, sending you sprawling to the floor of the Research Station.">>
+<<stage "You feel hot, heaving breaths on the back of your neck, and a heavy weight pinning you to the floor. Mustering all your remaining strength, you raise your right arm and force the attacker off of your back. Twisting around onto your back, you find yourself face-to-face with a familiar visage: brows furrowed, nostrils flared, teeth clenched in a furious grimace.">>
+<<say "Richard Black" "You!" "fuming">>
+<<stage "You pry yourself away from Sir Richard and scrabble back against a workstation.">>
+<<choices>>
+<<reply "Sir Richard! I've been looking for you!" "A3 Richard Black Talk 2a" 5>>
+<<reply "Sir Richard! You need to stop!" "A3 Richard Black Talk 2b" -5>>
+
+
+:: A3 Richard Black Talk 2a [dialogue act3 char-Richard Black] {"position":"570,1850","size":"100,100"}
+<<say "Richard Black" "You think I hadn't noticed!?" "fuming">>
+<<stage "Sir Richard hauls his hefty frame to its feet and staggers towards you. You drag yourself to your feet and seek safety on the other side of the workstation.">>
+<<say "Richard Black" "You think all of that stalking, hounding and persuing had just passed me by!?" "sarcastic">>
+<<stage "Sir Richard fixes you with an intense stare, his moustache bristling. You creep slowly backwards.">>
+<<say "Richard Black" "You should have stayed up there, with your corrupt friends on the Council!" "scornful">>
+<<choices>>
+<<reply "Richard, we're on your side! They sent me to find you!" "A3 Richard Black Talk 3a">>
+<<reply "You've lost your mind!" "A3 Richard Black Talk 3b" >>
+
+
+:: A3 Richard Black Talk 2b [dialogue act3 char-Richard Black] {"position":"570,1850","size":"100,100"}
+<<say "Richard Black" "Stop!?" "fuming">>
+<<stage "Sir Richard hauls his hefty frame to its feet and staggers towards you. You drag yourself to your feet and seek safety on the other side of the workstation.">>
+<<say "Richard Black" "You'd like nothing more, wouldn't you?" "fuming">>
+<<stage "Sir Richard lunges at you accross the tabletop, sending a cluster of beakers crashing to the floor. You lurch back once more.">>
+<<say "Richard Black" "You want to see this place a bleached-out underwater wasteland, stripped of life, love and culture, whilst you sit up there cackling along with your corrupt friends on the Council!" "scornful">>
+<<choices>>
+<<reply "Richard, we're on your side! They sent me to find you!" "A3 Richard Black Talk 3c">>
+<<reply "You've lost your mind!" "A3 Richard Black Talk 3d" >>
+<</choices>>
+
+
+:: A3 Richard Black Talk 3a [dialogue act3 char-Richard Black] {"position":"570,1850","size":"100,100"}
+<<stage "Sir Richard lets out a chuckle, dripping with venom.">>
+<<say "Richard Black" "Well, you're only half lying, at least. I have no doubt they sent you to find me." "acerbic">>
+<<stage "Sir Richard works his way around the edge of the Research Station, never taking his gaze from you. You mirror his movements in the opposite direction, not wanting him to get too close.">>
+<<say "Richard Black" "Find me and stop me from exposing the truth! All the shady backroom deals. Our world's relentless pursuit of coral-tech. The endless pollution, disregarded in the name of progress. The profits, gouged out from a dying world. A world that you never truly cared about. Not like me. Not like..." "grave">>
+<<stage "Sir Richard catches something in the Research Station viewport. A wry smile spreads imperceptibly at the base of his moustache.">>
+<<stage "You turn to look out of the viewport and see the looming figure of Seayssal gliding back towards the expansive window. Their eye peers in at you and all you can feel is sadness and hurt.">>
+<<say "Richard Black" "You know, I hold no hatred toward this beautiful creature. If our roles were reversed I would do the same. Curse this land of greed and destruction. Bleach it clean and start again." "softening">>
+<<stage "All at once, Sir Richard leaps to his right, grasping the controls of a modified coraltech console. With the flick of a few switches, the console has hummed into life.">>
+<<say "Richard Black" "But I can't let it destroy what we have built." "blunt">>
+<<stage "Sir Richard yanks the large coral lever to the left and the whole Research Station begins to rumble. Outside of the viewport you see a gigantic coral dish turning towards Seayssal.">>
+<<say "Richard Black" "It's right, we do need to change. We do need to expose the corruption and contamination. But we need more time.">>
+<<stage "The dish locks into place with a crunch. The Research Station becomes still, once more. Sir Richard's gloved hand hovers over a large button.">>
+<<say "Richard Black" "Brace yourself!" "commanding">>
+<<stage "All too late you realise what is about to happen. You lunge forwards towards Sir Richard, but his hand comes down.">>
+<<stage "An apocalyptic boom resonates from the dish, sending you flying across the research station. You hear Seayssal let out an aguished wail that resonates throughout the ocean.">>
+<<stage "With ringing in your ears, you pull yourself from the debris of scattered papers, spattered chemicals, shattered glass. You look across the Research Station and see Sir Richard moving the dish into position for another blow. He lingers over the button.">>
+<<say "Richard Black" "Sorry, old friend." "compassionate">>
+<<stage "You can't let this happen. You sprint accross the room, aiming directly at Sir Richard's flank.">>
+<<choices>>
+<<reply "[SHOUT] Stop! Seayssal is not responsible for this!" "A3 Richard Black Talk 4" 5>>
+<<reply "[TACKLE SIR RICHARD]" "A3 Richard Black Talk 4" -5>>
+
+
+:: A3 Richard Black Talk 3b [dialogue act3 char-Richard Black] {"position":"570,1850","size":"100,100"}
+<<stage "Sir Richard lets out a growl and sweeps a set of glass beakers off of the workstation with one petulant motion.">>
+<<say "Richard Black" "On the contrary! I have never seen so clearly!" "defiant">>
+<<stage "Sir Richard works his way around the edge of the Research Station, never taking his gaze from you. You mirror his movements in the opposite direction, shuffling through the broken glass to maintain your space.">>
+<<say "Richard Black" "And where is your mind in all this?" "accusatory">>
+<<say "Richard Black" "Lost in the shady backroom deals. The old world's relentless pursuit of coral-tech. The endless pollution, disregarded in the name of progress. That is the world that your precious Council seeks to protect! Mine is the world of nature! Ecology! Culture! And if you don't understand by now, I will do anything in my power to save this world." "grave">>
+<<stage "Sir Richard catches something in the Research Station viewport. A wry smile spreads imperceptibly at the base of his moustache.">>
+<<stage "You turn to look out of the viewport and see the looming figure of Seayssal gliding back towards the expansive window.">>
+<<say "Richard Black" "Yes, my mind is clear. I shall do what must be done." "growling">>
+<<stage "Seayssal peers in at you with one of their vast eyes, and all you can feel is sadness and hurt.">>
+<<say "Richard Black" "You know, I don't blame it. Why not curse this land of greed and destruction. Bleach it clean and start again." "hardening">>
+<<stage "All at once, Sir Richard leaps to his right, grasping the controls of a modified coraltech console. With the flick of a few switches, the console has hummed into life.">>
+<<say "Richard Black" "But I can't let it destroy what we have built." "blunt">>
+<<stage "Sir Richard yanks the large coral lever to the left and the whole Research Station begins to rumble. Outside of the viewport you see a gigantic coral dish turning towards Seayssal.">>
+<<say "Richard Black" "It's right, we do need to change. We do need to expose the corruption and contamination. But not like this.">>
+<<stage "The dish locks into place with a crunch. The Research Station becomes still, once more. Sir Richard's gloved hand hovers over a large button.">>
+<<say "Richard Black" "This bleaching ends now!" "booming">>
+<<stage "All too late you realise what is about to happen. You lunge forwards towards Sir Richard, but his hand comes down.">>
+<<stage "An apocalyptic boom resonates from the dish, sending you flying across the research station. You hear Seayssal let out an aguished wail that resonates throughout the ocean.">>
+<<stage "With ringing in your ears, you pull yourself from the debris of scattered papers, spattered chemicals, shattered glass. You look across the Research Station and see Sir Richard moving the dish into position for another blow. He lingers over the button.">>
+<<say "Richard Black" "I'm sorry." "compassionate">>
+<<stage "You can't let this happen. You sprint accross the room, aiming directly at Sir Richard's flank.">>
+<<choices>>
+<<reply "[SHOUT] Stop! Seayssal is not responsible for this!" "A3 Richard Black Talk 4" 5>>
+<<reply "[TACKLE SIR RICHARD]" "A3 Richard Black Talk 4" -5>>
+
+
+:: A3 Richard Black Talk 3c [dialogue act3 char-Richard Black] {"position":"570,1850","size":"100,100"}
+<<stage "Sir Richard lets out a raspy scoff.">>
+<<say "Richard Black" "I have no doubt they sent you to find me! But you stand on the side of corruption and I will never stand with you again!" "bitter">>
+<<stage "Sir Richard works his way around the edge of the Research Station, never taking his gaze from you. You mirror his movements in the opposite direction, shuffling through the broken glass to maintain your space.">>
+<<say "Richard Black" "All the shady backroom deals. The old world's relentless pursuit of coral-tech. The endless pollution, disregarded in the name of progress. That's your world! Mine is the world of nature! Ecology! Culture! And if you don't understand by now, I will do anything in my power to save this world." "grave">>
+<<stage "Sir Richard catches something in the Research Station viewport. A wry smile spreads imperceptibly at the base of his moustache.">>
+<<stage "You turn to look out of the viewport and see the looming figure of Seayssal gliding back towards the expansive window.">>
+<<say "Richard Black" "I shall do what must be done. No matter how hard it may be..." "earnest">>
+<<stage "Seayssal peers in at you with one of their vast eyes, and all you can feel is sadness and hurt.">>
+<<say "Richard Black" "You know, I don't blame it. Why not curse this land of greed and destruction. Bleach it clean and start again." "hardening">>
+<<stage "All at once, Sir Richard leaps to his right, grasping the controls of a modified coraltech console. With the flick of a few switches, the console has hummed into life.">>
+<<say "Richard Black" "But I can't let it destroy what we have built." "blunt">>
+<<stage "Sir Richard yanks the large coral lever to the left and the whole Research Station begins to rumble. Outside of the viewport you see a gigantic coral dish turning towards Seayssal.">>
+<<say "Richard Black" "It's right, we do need to change. We do need to expose the corruption and contamination. But not like this.">>
+<<stage "The dish locks into place with a crunch. The Research Station becomes still, once more. Sir Richard's gloved hand hovers over a large button.">>
+<<say "Richard Black" "This bleaching ends now, beast!" "booming">>
+<<stage "All too late you realise what is about to happen. You lunge forwards towards Sir Richard, but his hand comes down.">>
+<<stage "An apocalyptic boom resonates from the dish, sending you flying across the research station. You hear Seayssal let out an aguished wail that resonates throughout the ocean.">>
+<<stage "With ringing in your ears, you pull yourself from the debris of scattered papers, spattered chemicals, shattered glass. You look across the Research Station and see Sir Richard moving the dish into position for another blow. He lingers over the button.">>
+<<say "Richard Black" "I'm sorry." "compassionate">>
+<<stage "You can't let this happen. You sprint accross the room, aiming directly at Sir Richard's flank.">>
+<<choices>>
+<<reply "[SHOUT] Stop! Seayssal is not responsible for this!" "A3 Richard Black Talk 4" 5>>
+<<reply "[TACKLE SIR RICHARD]" "A3 Richard Black Talk 4" -5>>
+
+
+:: A3 Richard Black Talk 3b [dialogue act3 char-Richard Black] {"position":"570,1850","size":"100,100"}
+<<stage "Sir Richard slams his hand onto the workstation and sweeps off another set of glass beakers with one furious motion. Glass shatters all around.">>
+<<say "Richard Black" "Such impudence!" "fury">>
+<<stage "Sir Richard storms around the edge of the Research Station, never taking his gaze from you. You mirror scurry back in the opposite direction, trampling through the broken glass to maintain a safe distance.">>
+<<say "Richard Black" "To be tarred as a madman, in the world of the insane!" "accusatory">>
+<<say "Richard Black" "A world of shady backroom deals. The relentless pursuit of coral-tech. The endless pollution, ignored in the name of progress. That is the world of you and your precious Council! Mine is the world of nature! Ecology! Culture! And by being willing to do anything in my power to save this world... That signifies that I must be out of my mind!? Pah!" "indignant">>
+<<stage "Sir Richard catches something in the Research Station viewport. A look of intense focus washes over is craggy features.">>
+<<stage "You turn to look out of the viewport and see the looming figure of Seayssal gliding back towards the expansive window.">>
+<<say "Richard Black" "M mind has never been more clear. I shall do what must be done." "growling">>
+<<stage "Seayssal peers in at you with one of their vast eyes, and all you can feel is fear.">>
+<<say "Richard Black" "Sometimes I long to switch places with the beast. That I could be the one cursing this land for its sins. Bleaching it clean and then starting again!" "manic">>
+<<stage "All at once, Sir Richard leaps to his right, grasping the controls of a modified coraltech console. With the flick of a few switches, the console has hummed into life.">>
+<<say "Richard Black" "But I can't let it destroy what I have built, here." "fearful">>
+<<stage "Sir Richard yanks the large coral lever to the left and the whole Research Station begins to rumble. Outside of the viewport you see a gigantic coral dish turning towards Seayssal.">>
+<<say "Richard Black" "We do need to change! Expose the corruption and contamination! But this is not the way!">>
+<<stage "The dish locks into place with a crunch. The Research Station becomes still, once more. Sir Richard's gloved hand hovers over a large button.">>
+<<say "Richard Black" "Beast! Your bleaching days are through!" "booming">>
+<<stage "All too late you realise what is about to happen. You lunge forwards towards Sir Richard, but his hand comes down.">>
+<<stage "An apocalyptic boom resonates from the dish, sending you flying across the research station. You hear Seayssal let out an aguished wail that resonates throughout the ocean.">>
+<<stage "With ringing in your ears, you pull yourself from the debris of scattered papers, spattered chemicals, shattered glass. You look across the Research Station and see Sir Richard moving the dish into position for another blow. He lingers over the button.">>
+<<say "Richard Black" "This ends, now!" "assertive">>
+<<stage "You can't let this happen. You sprint accross the room, aiming directly at Sir Richard's flank.">>
+<<choices>>
+<<reply "[SHOUT] Stop! Seayssal is not responsible for this!" "A3 Richard Black Talk 4" 5>>
+<<reply "[TACKLE SIR RICHARD]" "A3 Richard Black Talk 4" -5>>
