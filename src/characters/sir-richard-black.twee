@@ -150,7 +150,7 @@ Time… I need some time to think all of this over. Leave, plea
 
 :: A3 Richard Black Talk 2a [dialogue act3 char-Richard Black] {"position":"570,1850","size":"100,100"}
 <<say "Richard Black" "You think I hadn't noticed!?" "fuming">>
-<<stage "Sir Richard hauls his hefty frame to its feet and staggers towards you. You drag yourself to your feet and seek safety on the other side of the workstation.">>
+<<stage "Sir Richard hauls his hefty frame upright and staggers towards you. You drag yourself to your feet and seek safety on the other side of the workstation.">>
 <<say "Richard Black" "You think all of that stalking, hounding and persuing had just passed me by!?" "sarcastic">>
 <<stage "Sir Richard fixes you with an intense stare, his moustache bristling. You creep slowly backwards.">>
 <<say "Richard Black" "You should have stayed up there, with your corrupt friends on the Council!" "scornful">>
@@ -162,7 +162,7 @@ Time… I need some time to think all of this over. Leave, plea
 
 :: A3 Richard Black Talk 2b [dialogue act3 char-Richard Black] {"position":"570,1850","size":"100,100"}
 <<say "Richard Black" "Stop!?" "fuming">>
-<<stage "Sir Richard hauls his hefty frame to its feet and staggers towards you. You drag yourself to your feet and seek safety on the other side of the workstation.">>
+<<stage "Sir Richard hauls his hefty frame upright and staggers towards you. You drag yourself to your feet and seek safety on the other side of the workstation.">>
 <<say "Richard Black" "You'd like nothing more, wouldn't you?" "fuming">>
 <<stage "Sir Richard lunges at you accross the tabletop, sending a cluster of beakers crashing to the floor. You lurch back once more.">>
 <<say "Richard Black" "You want to see this place a bleached-out underwater wasteland, stripped of life, love and culture, whilst you sit up there cackling along with your corrupt friends on the Council!" "scornful">>
@@ -252,7 +252,7 @@ Time… I need some time to think all of this over. Leave, plea
 <</choices>>
 
 
-:: A3 Richard Black Talk 3b [dialogue act3 char-Richard Black] {"position":"570,1850","size":"100,100"}
+:: A3 Richard Black Talk 3d [dialogue act3 char-Richard Black] {"position":"570,1850","size":"100,100"}
 <<stage "Sir Richard slams his hand onto the workstation and sweeps off another set of glass beakers with one furious motion. Glass shatters all around.">>
 <<say "Richard Black" "Such impudence!" "fury">>
 <<stage "Sir Richard storms around the edge of the Research Station, never taking his gaze from you. You mirror scurry back in the opposite direction, trampling through the broken glass to maintain a safe distance.">>
