@@ -238,7 +238,7 @@ Time… I need some time to think all of this over. Leave, plea
 <<stage "All at once, Sir Richard leaps to his right, grasping the controls of a modified coraltech console. With the flick of a few switches, the console has hummed into life.">>
 <<say "Richard Black" "But I can't let it destroy what we have built." "blunt">>
 <<stage "Sir Richard yanks the large coral lever to the left and the whole Research Station begins to rumble. Outside of the viewport you see a gigantic coral dish turning towards Seayssal.">>
-<<say "Richard Black" "It's right, we do need to change. We do need to expose the corruption and contamination. But not like this.">>
+<<say "Richard Black" "It's right, we do need to change. To expose the corruption and contamination. But not like this.">>
 <<stage "The dish locks into place with a crunch. The Research Station becomes still, once more. Sir Richard's gloved hand hovers over a large button.">>
 <<say "Richard Black" "This bleaching ends now, beast!" "booming">>
 <<stage "All too late you realise what is about to happen. You lunge forwards towards Sir Richard, but his hand comes down.">>
@@ -257,16 +257,16 @@ Time… I need some time to think all of this over. Leave, plea
 <<say "Richard Black" "Such impudence!" "fury">>
 <<stage "Sir Richard storms around the edge of the Research Station, never taking his gaze from you. You mirror scurry back in the opposite direction, trampling through the broken glass to maintain a safe distance.">>
 <<say "Richard Black" "To be tarred as a madman, in the world of the insane!" "accusatory">>
-<<say "Richard Black" "A world of shady backroom deals. The relentless pursuit of coral-tech. The endless pollution, ignored in the name of progress. That is the world of you and your precious Council! Mine is the world of nature! Ecology! Culture! And by being willing to do anything in my power to save this world... That signifies that I must be out of my mind!? Pah!" "indignant">>
-<<stage "Sir Richard catches something in the Research Station viewport. A look of intense focus washes over is craggy features.">>
+<<say "Richard Black" "A world of shady backroom deals. The relentless pursuit of coral-tech. Endless pollution, overlooked in the name of progress. That is the world of you and your precious Council! Mine is the world of nature! Ecology! Culture! And by being willing to do anything in my power to save this world... well, to someone as spineless as you, it must appear insane!" "indignant">>
+<<stage "Sir Richard catches something in the Research Station viewport. A look of intense focus washes over his craggy features.">>
 <<stage "You turn to look out of the viewport and see the looming figure of Seayssal gliding back towards the expansive window.">>
-<<say "Richard Black" "M mind has never been more clear. I shall do what must be done." "growling">>
+<<say "Richard Black" "My mind has never been more clear. I shall do what must be done." "growling">>
 <<stage "Seayssal peers in at you with one of their vast eyes, and all you can feel is fear.">>
 <<say "Richard Black" "Sometimes I long to switch places with the beast. That I could be the one cursing this land for its sins. Bleaching it clean and then starting again!" "manic">>
 <<stage "All at once, Sir Richard leaps to his right, grasping the controls of a modified coraltech console. With the flick of a few switches, the console has hummed into life.">>
 <<say "Richard Black" "But I can't let it destroy what I have built, here." "fearful">>
 <<stage "Sir Richard yanks the large coral lever to the left and the whole Research Station begins to rumble. Outside of the viewport you see a gigantic coral dish turning towards Seayssal.">>
-<<say "Richard Black" "We do need to change! Expose the corruption and contamination! But this is not the way!">>
+<<say "Richard Black" "We do need to change! To expose the corruption and contamination! But this is not the way!">>
 <<stage "The dish locks into place with a crunch. The Research Station becomes still, once more. Sir Richard's gloved hand hovers over a large button.">>
 <<say "Richard Black" "Beast! Your bleaching days are through!" "booming">>
 <<stage "All too late you realise what is about to happen. You lunge forwards towards Sir Richard, but his hand comes down.">>
