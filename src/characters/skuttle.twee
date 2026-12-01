@@ -138,6 +138,8 @@ Skuttle initially has  a very low trust score of the Player, in the same way tha
 <<reply "Um... You?" "A4 Skuttle Talk 4b" 5>>
 <</choices>>
 
+
+:: A4 Skuttle Talk 3b [dialogue act4 char-Skuttle] {"position":"570,1850","size":"100,100"}
 <<stage "CLANGCLANGCLANG!">>
 <<stage "You recoil at the sound of pots and pans crashing to the floor from within the shack.">>
 <<say "Skuttle" "Exactly! You wouldn't. YOU COULDN'T!" "excited">>
