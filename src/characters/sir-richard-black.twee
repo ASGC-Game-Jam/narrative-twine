@@ -138,8 +138,8 @@ Time… I need some time to think all of this over. Leave, plea
 
 
 :: A3 Richard Black Talk 1 [dialogue act3 char-Richard Black] {"position":"570,1850","size":"100,100"}
-<<stage "All of a sudden a mighty force crashes into your flank, sending you sprawling to the floor of the Research Station.">>
-<<stage "You feel hot, heaving breaths on the back of your neck, and a heavy weight pinning you to the floor. Mustering all your remaining strength, you raise your right arm and force the attacker off of your back. Twisting around onto your back, you find yourself face-to-face with a familiar visage: brows furrowed, nostrils flared, teeth clenched in a furious grimace.">>
+<<stage "All of a sudden a mighty force crashes into your back, sending you sprawling to the floor of the Research Station.">>
+<<stage "You feel hot, heaving breaths on the back of your neck, and a great heft pinning you to the floor. Mustering all your remaining strength, you raise your right arm and force the attacker off of your back. Twisting around onto your back, you find yourself face-to-face with a familiar visage: brows furrowed, nostrils flared, teeth clenched in a furious grimace.">>
 <<say "Richard Black" "You!" "fuming">>
 <<stage "You pry yourself away from Sir Richard and scrabble back against a workstation.">>
 <<choices>>
