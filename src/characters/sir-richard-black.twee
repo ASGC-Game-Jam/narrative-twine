@@ -193,7 +193,7 @@ Time… I need some time to think all of this over. Leave, plea
 <<stage "You can't let this happen. You sprint accross the room, aiming directly at Sir Richard's flank.">>
 <<choices>>
 <<reply "[SHOUT] Stop! Seayssal is not responsible for this!" "A3 Richard Black Talk 4" 5>>
-<<reply "[TACKLE SIR RICHARD]" "A3 Richard Black Talk 4" -5>>
+<<reply "[TACKLE SIR RICHARD]" "A3 Richard Black Talk 5" -5>>
 <</choices>>
 
 
@@ -221,7 +221,7 @@ Time… I need some time to think all of this over. Leave, plea
 <<stage "You can't let this happen. You sprint accross the room, aiming directly at Sir Richard's flank.">>
 <<choices>>
 <<reply "[SHOUT] Stop! Seayssal is not responsible for this!" "A3 Richard Black Talk 4" 5>>
-<<reply "[TACKLE SIR RICHARD]" "A3 Richard Black Talk 4" -5>>
+<<reply "[TACKLE SIR RICHARD]" "A3 Richard Black Talk 5" -5>>
 <</choices>>
 
 
