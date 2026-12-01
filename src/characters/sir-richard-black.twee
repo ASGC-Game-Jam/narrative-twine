@@ -145,6 +145,7 @@ Time… I need some time to think all of this over. Leave, plea
 <<choices>>
 <<reply "Sir Richard! I've been looking for you!" "A3 Richard Black Talk 2a" 5>>
 <<reply "Sir Richard! You need to stop!" "A3 Richard Black Talk 2b" -5>>
+<</choices>>
 
 
 :: A3 Richard Black Talk 2a [dialogue act3 char-Richard Black] {"position":"570,1850","size":"100,100"}
@@ -156,6 +157,7 @@ Time… I need some time to think all of this over. Leave, plea
 <<choices>>
 <<reply "Richard, we're on your side! They sent me to find you!" "A3 Richard Black Talk 3a">>
 <<reply "You've lost your mind!" "A3 Richard Black Talk 3b" >>
+<</choices>>
 
 
 :: A3 Richard Black Talk 2b [dialogue act3 char-Richard Black] {"position":"570,1850","size":"100,100"}
@@ -192,6 +194,7 @@ Time… I need some time to think all of this over. Leave, plea
 <<choices>>
 <<reply "[SHOUT] Stop! Seayssal is not responsible for this!" "A3 Richard Black Talk 4" 5>>
 <<reply "[TACKLE SIR RICHARD]" "A3 Richard Black Talk 4" -5>>
+<</choices>>
 
 
 :: A3 Richard Black Talk 3b [dialogue act3 char-Richard Black] {"position":"570,1850","size":"100,100"}
@@ -219,6 +222,7 @@ Time… I need some time to think all of this over. Leave, plea
 <<choices>>
 <<reply "[SHOUT] Stop! Seayssal is not responsible for this!" "A3 Richard Black Talk 4" 5>>
 <<reply "[TACKLE SIR RICHARD]" "A3 Richard Black Talk 4" -5>>
+<</choices>>
 
 
 :: A3 Richard Black Talk 3c [dialogue act3 char-Richard Black] {"position":"570,1850","size":"100,100"}
@@ -245,6 +249,7 @@ Time… I need some time to think all of this over. Leave, plea
 <<choices>>
 <<reply "[SHOUT] Stop! Seayssal is not responsible for this!" "A3 Richard Black Talk 4" 5>>
 <<reply "[TACKLE SIR RICHARD]" "A3 Richard Black Talk 5" -5>>
+<</choices>>
 
 
 :: A3 Richard Black Talk 3b [dialogue act3 char-Richard Black] {"position":"570,1850","size":"100,100"}
@@ -272,6 +277,7 @@ Time… I need some time to think all of this over. Leave, plea
 <<choices>>
 <<reply "[SHOUT] Stop! Seayssal is not responsible for this!" "A3 Richard Black Talk 4" 5>>
 <<reply "[TACKLE SIR RICHARD]" "A3 Richard Black Talk 5" -5>>
+<</choices>>
 
 
 :: A3 Richard Black Talk 4 [dialogue act3 char-Richard Black] {"position":"570,1850","size":"100,100"}
@@ -280,6 +286,7 @@ Time… I need some time to think all of this over. Leave, plea
 <<stage "Sir Richard pulls out a small brass orb, with an embedded gyrocompass. He holds it tenderly as he stares down into it.">>
 <<choices>>
 <<reply "Seayssal has nothing to do with the bleaching! You're killing an innocent being!" "A3 Richard Black Talk 4b">>
+<</choices>>
 
 
 :: A3 Richard Black Talk 4b [dialogue act3 char-Richard Black] {"position":"570,1850","size":"100,100"}
@@ -291,6 +298,7 @@ Time… I need some time to think all of this over. Leave, plea
 <<say "Richard Black" "And just LISTEN!!!" "overcome">>
 <<choices>>
 <<reply "[TACKLE SIR RICHARD]" "A3 Richard Black Talk 5">>
+<</choices>>
 
 
 :: A3 Richard Black Talk 5 [dialogue act3 char-Richard Black] {"position":"570,1850","size":"100,100"}
