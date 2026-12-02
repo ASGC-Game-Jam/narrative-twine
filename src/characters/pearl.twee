@@ -90,7 +90,7 @@ Pearl: The last folks that came through said that the Colossus was only a few bl
 :: A2 Meet Pearl 1 [dialogue act2 char-Pearl]
 <<stage "You enter a small enclosed space that functions as District 3's general store. It seems like this was once a well stocked shop, based on the amount of shelves and signage, but there are now a lot of empty spots and baskets where product used to be. The door to the back room is open and you can see a few Atlanteans huddled around a pot, pouring soup into their mugs.">>
 
-<<stage "A bell rings as you enter and you see a short, plump Jellyfolk Atlantean come out of the back room.>>  
+<<stage "A bell rings as you enter and you see a short, plump Jellyfolk Atlantean float out of the back room.">>  
 <<say "Pearl" "Welcome to General Goods and Gears! What can - oh my. Please forgive me, I wasn't expecting you to be a non-Atlantean.">>
 <<stage "Her bubbly personality comes through even from that short welcome and you instantly feel like you've found a safe space and someone you can trust.">>
 <<choices>>
