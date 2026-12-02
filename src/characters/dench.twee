@@ -129,7 +129,7 @@ Dench (panicked): Wh-what are you talking about? Of course I’m right, I-I saw 
 <<say "Dench" "Carry on.">>
 
 <<set _dlgT += 0.9>>\
-<div class="dlg-line" @style="'animation-delay:' + \_dlgT + 's'">\\
+<div class="dlg-line" @style="'animation-delay:' + \_dlgT + 's'">\
 //Conversation over. Dench's trust is now <<print $trust["Dench"]>>.//
 [[Back to Act 2|Act 2]]
 </div>
