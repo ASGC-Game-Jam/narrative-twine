@@ -137,9 +137,8 @@ Polyp: Do you know what the Bleaching is? My mom says it makes someone very sick
 <<set _dlgT += 0.9>>\
 <div class="dlg-line" @style="'animation-delay:' + _dlgT + 's'">\
 //Conversation over. Polyp's trust is now <<print $trust["Polyp"]>>.//
-
 [[Back to Act 2|Act 2]]
-
+</div>
 
 [[Back to Codex|Codex]]
 
