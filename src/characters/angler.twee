@@ -80,4 +80,46 @@ Angler (muttering): Only half as much this week…! I need to find a better lead
 
 [[Back to Codex|Codex]]
 
+/*Meet Angler in Act 2*/
 
+:: A2 Meet Angler [character act2 char-Angler]
+!District 3
+//Act 2, District 3//
+
+<<set _dlgWho to "Angler">><<set _dlgT to -0.7>>\
+<div id="dlg"><<include "A2 Meet Angler 1">></div>
+
+:: A2 Meet Angler 1 [dialogue act2 char-Angler]
+<<stage "Further on, you spot another Merfolk Atlantean wearing a red sash, who you assume to also be a member of the Citizen's Watch. You brace for more condescension.">>
+<<say "Angler" "Hi there, you must be the human we've been warned about.">>
+<<stage "You don't hear any condescension but notice that his smile doesn't quite reach his eyes.">>
+<<say "Angler" "Pleased to make your acquaintance.">>
+<<choices>>
+<<reply "You seem much friendlier than the last Citizen's Watch member I met." "A2 Meet Angler 2">>
+<</choices>>
+
+:: A2 Meet Angler 2 [dialogue act2 char-Angler]
+<<stage "He chuckles.">>
+<<say "Angler" "Ah, you must be referring to Dench. The rest of us are entirely more approachable, I assure you. I've told him he's making the rest of us look bad, but what can ya do, he's my boss, y'know?">>
+<<stage "He lifts his left arm up in a shrug and you notice that his right arm is missing.">>
+<<choices>>
+<<reply "I get it; I've had bosses like that before too." "A2 Meet Angler 3">>
+<</choices>>
+
+:: A2 Meet Angler 3 [dialogue act2 char-Angler]
+<<say "Angler" "Even if Dench did not make a good first impression, he does mean well. It really is dangerous here and having a stranger around could cause a commotion.">>
+<<choices>>
+<<reply "Understood. I won't overstay my welcome." "A2 Meet Angler 4">>
+<</choices>>
+
+:: A2 Meet Angler 4 [dialogue act2 char-Angler]
+<<say "Angler" "Your cooperation is much appreciated. We're just trying to keep these folks safe and there are only so many of us to watch out for everyone here. I hope you find all those parts you need!"
+<<stage "As you watch him swim away, you can't shake the feeling that you're being watched as well and decide to get moving before Dench confronts you about loitering.>>
+   
+<<set _dlgT += 0.9>>\
+<div class="dlg-line" @style="'animation-delay:' + _dlgT + 's'">\
+//Conversation over. Angler's trust is now <<print $trust["Angler"]>>.//
+[[Back to Act 2|Act 2]]
+</div>
+
+[[Back to Codex|Codex]]
