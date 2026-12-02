@@ -105,7 +105,7 @@ Dench (panicked): Wh-what are you talking about? Of course I’m right, I-I saw 
 <</choices>>
 
 :: A2 Meet Dench 3 [dialogue act2 char-Pearl]
-<<Dench interrupts before you finish your sentence, voice dripping with scorn.>>
+<<stage "Dench interrupts before you finish your sentence, voice dripping with scorn.">>
 <<say "Dench" "I've met Sir Richard and that human wouldn't know how to build a gear. Even Sabelle is more knowledgeable. Better leave the building to the professionals, sweetheart.">>
 <<choices>>
 <<reply "Actually, Sabelle is the one who is going to build it. I'm just gathering the necessary parts. Also, I worked with Richard and several of his inventions have proven to be useful." "A2 Meet Dench 4">>
