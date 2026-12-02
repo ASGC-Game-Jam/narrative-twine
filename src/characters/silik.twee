@@ -56,7 +56,7 @@ Home Faction - They feared and distrusted him when he lived with him, and easily
 
 ''Speech Patterns:'' Silik is an uneducated but generally intelligent individual, so he would be witty and would ask good questions. He repeats words that he wants to put emphasis on, not having the full vocabulary to properly express himself at times.
 
-''Dialogue Sample:''
+''Line Sample:''
 <<say "Silik" "The way you seek is to the south… you shouldn’t go. *cough cough* Too dangerous for one like you.">>
 
 <<say "Silik" "No no, that’s mine. Please, do not touch, I have little.">>

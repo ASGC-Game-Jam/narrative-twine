@@ -60,7 +60,7 @@ Spiritual - Aishui is a god that has many Koralean followers including Gumboh. S
 
 ''Speech Patterns:'' Will launch into long stories or ramble about a topic if given the chance. He doesn’t use a lot of fancy, eloquent words.
 
-''Dialogue Sample:''
+''Line Sample:''
 <<say "Aishui" "Have you seen this type of seashell before? Look at its shape and color! Have you ever seen something so beautiful before? Did you know this seashell was first found…">>
 <<say "Aishui" "What’s this called? How can you have fun with it?">>
 <<say "Aishui" "Careful now, my wrath is as endless and unyielding as the ocean’s waves.">>

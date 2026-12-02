@@ -61,7 +61,7 @@ Angler - King Lareas denies that Esveas escaped from him because he didn’t ret
 
 ''Speech Patterns:'' Pseudo-archaic speech. Will use flowery, poetic language to sound more grandiose and educated. Will interrupt others to bring the conversation back to him. He likes to hear the sound of his own voice so he is rarely ever brief when speaking. Manipulatively sweet.
 
-''Dialogue Sample:''
+''Line Sample:''
 <<say "King Lareas" "My dearest Esveas, so long we have been parted. Will the tides never have mercy on me and carry you back into my waiting arms?">>
 <<say "King Lareas" "How dare you return here without even a hint of his whereabouts! Why do I pay you so handsomely if your efforts remain this meaningless?!">>
 <<say "King Lareas" "The Bleaching will smite all those that dare defy their king. Not even you, my dear advisors, will remain unaffected.">>

@@ -63,7 +63,7 @@ Skuttle initially has  a very low trust score of the Player, in the same way tha
 ''Speech Patterns:'' They are sceptical, fatalistic and, when pressed, a little sarcastic. They keep their answers brief and blunt, until they are provoked and blurt out what’s really on their mind. Due to their former life as a mail-person their speech is grounded in the sayings and colloquialisms of the local people, and some post delivery specific turns of phrase.
 
 
-''Dialogue Sample''
+''Line Sample''
 
 <<say "Skuttle" "Were you followed!? Spotted!? Clocked!? Trailed!? Stalked!? Spied!? Seen in situ!? Sent by THEM!???" "frantic">>
 
