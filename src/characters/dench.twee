@@ -101,7 +101,7 @@ Dench (panicked): Wh-what are you talking about? Of course I’m right, I-I saw 
 <<stage "He smirks and puffs out his chest.">>
 <<say "Dench" "That's ridiculous. No machine can stop this; it's spread way too far. We can only protect those who haven't yet fallen ill. Have you been sent here to be our savior then, full of all this knowledge on how to stop the Bleaching?">>
 <<choices>>
-<<reply "Oh, no, I was merely given Sir Richard's schematic --" "A2 Meet Dench 3">>
+<<reply "Oh, no, I was merely given Sir Richard's schematic-" "A2 Meet Dench 3">>
 <</choices>>
 
 :: A2 Meet Dench 3 [dialogue act2 char-Pearl]
