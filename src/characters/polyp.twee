@@ -79,8 +79,6 @@ Polyp: Do you know what the Bleaching is? My mom says it makes someone very sick
 
 ''Sample Scene:''
 
-[[Meet Polyp|A2 Meet Polyp]]
-
 /* Dialogue for meeting Polyp */
 
 :: A2 Polyp Talk [character act2 char-Polyp]
