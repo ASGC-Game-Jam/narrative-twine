@@ -106,7 +106,7 @@ Dench (panicked): Wh-what are you talking about? Of course I’m right, I-I saw 
 
 :: A2 Meet Dench 3 [dialogue act2 char-Pearl]
 <<stage "Dench interrupts before you finish your sentence, voice dripping with scorn.">>
-<<say "Dench" "I've met Sir Richard and that human wouldn't know how to build a gear. Even Sabelle is more knowledgeable. Better leave the building to the professionals, sweetheart.">>
+<<say "Dench" "I've met Sir Richard and that human wouldn't know how to invent a gear. Even Sabelle is more knowledgeable. You had better leave that to the professionals, sweetheart." "condescending">>
 <<choices>>
 <<reply "Actually, Sabelle is the one who is going to build it. I'm just gathering the necessary parts. Also, I worked with Richard and several of his inventions have proven to be useful." "A2 Meet Dench 4">>
 <</choices>>
@@ -121,7 +121,7 @@ Dench (panicked): Wh-what are you talking about? Of course I’m right, I-I saw 
 <<stage " ">>
 <<say "Dench" "Make it quick; the Citizen Watch is patrolling the area so I'll know if you linger too long. It's dangerous out here and we wouldn't want something tragic to befall you, now would we..">>
 <<choices>>
-<<reply "Well then it's a good thing you'll be watching, isn't it? I feel safer already." "A2 Meet Dench 6">>
+<<reply "Then it's a good thing you'll be watching. I feel safer already." "A2 Meet Dench 6">>
 <</choices>>
 
 :: A2 Meet Dench 6 [dialogue act2 char-Pearl]
