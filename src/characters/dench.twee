@@ -79,4 +79,59 @@ Dench (panicked): Wh-what are you talking about? Of course I’m right, I-I saw 
 
 [[Back to Codex|Codex]]
 
+/*Meet Dench in Act 2*/
 
+:: A2 Meet Dench [character act2 char-Dench]
+!District 3
+//Act 2, District 3//
+
+<<set _dlgWho to "Dench">><<set _dlgT to -0.7>>\
+<div id="dlg"><<include "A2 Meet Dench 1">></div>
+
+:: A2 Meet Dench 1 [dialogue act2 char-Pearl]
+<<stage "You're swimming along, minding your own business, when you suddenly hear an angry voice behind you.">>
+<<say "Dench" "Hold it right there, by order of the Citizen's Watch.">>
+<<stage "You slowly turn around, hands above your head, hoping this indication of surrender is universal. A lanky Merfolk Atlantean with a heavy, furrowed brow is staring at you.">>
+<<say "Dench" "You're not Atlantean. I saw you come out of the store; are you in league with Pearl? We will not stand for the harboring of Bleached.">>
+<<choices>>
+<<reply "In league with.. no, I'm just looking for parts to build a machine that will combat the spreading illness." "A2 Meet Dench 2">>
+<</choices>>
+
+:: A2 Meet Dench 2 [dialogue act2 char-Pearl]
+<<stage "He smirks and puffs out his chest.">>
+<<say "Dench" "That's ridiculous. No machine can stop this; it's spread way too far. We can only protect those who haven't yet fallen ill. Have you been sent here to be our savior then, full of all this knowledge on how to stop the Bleaching?">>
+<<choices>>
+<<reply "Oh, no, I was merely given Sir Richard's schematic --" "A2 Meet Dench 3">>
+<</choices>>
+
+:: A2 Meet Dench 3 [dialogue act2 char-Pearl]
+<<Dench interrupts before you finish your sentence, voice dripping with scorn.>>
+<<say "Dench" "I've met Sir Richard and that human wouldn't know how to build a gear. Even Sabelle is more knowledgeable. Better leave the building to the professionals, sweetheart.">>
+<<choices>>
+<<reply "Actually, Sabelle is the one who is going to build it. I'm just gathering the necessary parts. Also, I worked with Richard and several of his inventions have proven to be useful." "A2 Meet Dench 4">>
+<</choices>>
+
+:: A2 Meet Dench 4 [dialogue act2 char-Pearl]
+<<say "Dench" "Well, I guess we'll just take your word for it then, savior." "derisive">>
+<<choices>>
+<<reply "Look, I have the King's permission to be here. I'm not trying to cause any trouble. I just want to find my parts and I'll be on my way." "A2 Meet Dench 5">>
+<</choices>>
+
+:: A2 Meet Dench 5 [dialogue act2 char-Pearl]
+<<stage " ">>
+<<say "Dench" "Make it quick; the Citizen Watch is patrolling the area so I'll know if you linger too long. It's dangerous out here and we wouldn't want something tragic to befall you, now would we..">>
+<<choices>>
+<<reply "Well then it's a good thing you'll be watching, isn't it? I feel safer already." "A2 Meet Dench 6">>
+<</choices>>
+
+:: A2 Meet Dench 6 [dialogue act2 char-Pearl]
+<<stage "He huffs and waves his arm as if to shoo you away.">>
+<<say "Dench" "Carry on.">>
+
+<<set _dlgT += 0.9>>\
+<div class="dlg-line" @style="'animation-delay:' + \_dlgT + 's'">\\
+//Conversation over. Dench's trust is now <<print $trust["Dench"]>>.//
+[[Back to Act 2|Act 2]]
+</div>
+
+[[Back to Codex|Codex]]
