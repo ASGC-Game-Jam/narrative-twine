@@ -75,15 +75,17 @@ Polyp (upset): I miss Ebbi a lot. We used to find really cool spiral shells and 
 
 Polyp: Do you know what the Bleaching is? My mom says it makes someone very sick. She also says it makes the coral mean. Does it make people like you mean? You don’t look mean to me, just weird.
 
+[[Back to Codex|Codex]]
 
 ''Sample Scene:''
 
 [[Meet Polyp|A2 Meet Polyp]]
 
+/* Dialogue for meeting Polyp */
+
 :: A2 Polyp Talk [character act2 char-Polyp]
 !Near the defeated Colossus
 //Act 2//
-
 <<set _dlgWho to "Polyp">>
 <div id="dlg"><<include "A2 Polyp Talk 1">></div>
 
