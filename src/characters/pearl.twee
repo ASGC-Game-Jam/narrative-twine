@@ -1,4 +1,4 @@
-:: A2 Pearl [character act2 todo char-Pearl] {"position":"1090,530","size":"100,100"}
+:: A2 Meet Pearl [character act2 todo char-Pearl] {"position":"1090,530","size":"100,100"}
 <<meet "Pearl">>
 //Act 2, Districts 3 and 4//
 
@@ -75,6 +75,64 @@ Pearl: Do you need anything? I don’t have much food left in stock, but I do st
 
 Pearl: The last folks that came through said that the Colossus was only a few blocks away now. I want to stay as long as I can, but…no, no trembling ground is going to scare me off. I’ll stay right here until the last possible moment, and I won’t leave anyone behind.
 
+
+[[Back to Codex|Codex]]
+
+/*Meet Pearl in Act 2*/
+
+:: A2 Meet Pearl [character act2 char-Pearl]
+!D3 General Store
+//Act 2, D3 General Store//
+
+<<set _dlgWho to "Pearl">><<set _dlgT to -0.7>>\
+<div id="dlg"><<include "A2 Meet Pearl 1">></div>
+
+:: A2 Meet Pearl 1 [dialogue act2 char-Pearl]
+<<stage "You enter a small enclosed space that functions as District 3's general store. It seems like this was once a well stocked shop, based on the amount of shelves and signage, but there are now a lot of empty spots and baskets where product used to be. The door to the back room is open and you can see a few Atlanteans huddled around a pot, pouring soup into their mugs.">>
+
+<<stage "A bell rings as you enter and you see a short, plump Jellyfolk Atlantean come out of the back room.>>  
+<<say "Pearl" "Welcome to General Goods and Gears! What can - oh my. Please forgive me, I wasn't expecting you to be a non-Atlantean.">>
+<<stage "Her bubbly personality comes through even from that short welcome and you instantly feel like you've found a safe space and someone you can trust.">>
+<<choices>>
+<<reply "Hello! Wow, this place seems so warm and inviting!" "A3 Meet Pearl 2">>
+<</choices>>
+
+:: A2 Meet Pearl 2 [dialogue act2 char-Pearl]
+<<stage "She smiles wider - a genuine smile that crinkles the corners of her eyes and beams. As she speaks, a jolly laugh slips through occasionally.">>
+<<say "Pearl" "Well isn't that just the kindest thing to say. I'm so glad the ambiance lives up to my intention, hahaha! Were you looking for something in particular? I must warn you that my supplies are running low so there's a limit on some items.">>
+<<choices>>
+<<reply "This is probably a long shot, but I have a list of parts I need to find for a machine Sabelle is building. You don't happen to have anything on this list, do you?" "A3 Meet Pearl 3">>
+<</choices>>
+
+:: A2 Meet Pearl 3 [dialogue act2 char-Pearl]
+<<stage "She looks over the list and shakes her head.">>
+<<say "Pearl" "I'm afraid I don't have any of these. When did Sabelle take on an apprentice?">>
+<<choices>>
+<<reply "Oh, I'm not their apprentice. We found a schematic for a machine that could help with the illness that's spreading, in my friend, Richard's research station. Sabelle agreed to help build it if I can track down the parts." "A3 Meet Pearl 4">>
+<</choices>>
+
+:: A2 Meet Pearl 4 [dialogue act2 char-Pearl]
+<<say "Pearl" "Ooh I see. Was that research station perhaps in District 1? Do you know how things are faring there?">>
+<<stage "She floats further away from the doorway to the back room and motions for you to follow.">>
+<<say "Pearl" "Communication has been cut off ever since the Bleaching spread and I don't even know if Kelp is alright - my brother, he runs the general store in District 1. I try to put on a brave face for the community, but I'm really starting to worry.">>
+<<choices>>
+<<reply "I'm sorry, I haven't seen your brother." "A3 Meet Pearl 5">>
+<</choices>>
+
+:: A2 Meet Pearl 5 [dialogue act2 char-Pearl]
+<<say "Pearl" "I haven't even heard from my supplier; that's why my stock is running low, you see. When my supplies run dry, I won't be able to continue helping those affected by all this.">>
+<<choices>>
+<<reply "I don't think you should lose hope yet. It is pretty bad there, but I believe in Richard and if he thought this machine was the answer, I trust that it will work." "A3 Meet Pearl 6">>
+<</choices>>
+
+:: A2 Meet Pearl 6 [dialogue act2 char-Pearl]
+<<say "Pearl" "Thank you, dear. It's reassuring to see some optimism. I'm sure the community will appreciate hearing about this and knowing that something is being done about the situation.">>
+<<stage "You say goodbye and take your leave, now feeling even more pressure to find the needed parts as quickly as possible.">>
+<<set _dlgT += 0.9>>\
+<div class="dlg-line" @style="'animation-delay:' + _dlgT + 's'">\
+//Conversation over. Pearl's trust is now <<print $trust["Pearl"]>>.//
+[[Back to Act 2|Act 2]]
+</div>
 
 [[Back to Codex|Codex]]
 
