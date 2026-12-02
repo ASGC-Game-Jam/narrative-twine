@@ -113,8 +113,8 @@ Angler (muttering): Only half as much this week…! I need to find a better lead
 <</choices>>
 
 :: A2 Meet Angler 4 [dialogue act2 char-Angler]
-<<say "Angler" "Your cooperation is much appreciated. We're just trying to keep these folks safe and there are only so many of us to watch out for everyone here. I hope you find all those parts you need!"
-<<stage "As you watch him swim away, you can't shake the feeling that you're being watched as well and decide to get moving before Dench confronts you about loitering.>>
+<<say "Angler" "Your cooperation is much appreciated. We're just trying to keep these folks safe and there are only so many of us to watch out for everyone here. I hope you find all those parts you need!">>
+<<stage "As you watch him swim away, you can't shake the feeling that you're being watched as well and decide to get moving before Dench confronts you about loitering.">>
    
 <<set _dlgT += 0.9>>\
 <div class="dlg-line" @style="'animation-delay:' + _dlgT + 's'">\
