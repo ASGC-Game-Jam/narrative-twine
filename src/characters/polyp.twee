@@ -76,6 +76,69 @@ Polyp (upset): I miss Ebbi a lot. We used to find really cool spiral shells and 
 Polyp: Do you know what the Bleaching is? My mom says it makes someone very sick. She also says it makes the coral mean. Does it make people like you mean? You don’t look mean to me, just weird.
 
 
+''Sample Scene:''
+
+[[Meet Polyp|A2 Meet Polyp]]
+
+:: A2 Polyp Talk [character act2 char-Polyp]
+!Near the defeated Colossus
+//Act 2//
+
+<<set _dlgWho to "Polyp">>
+<div id="dlg"><<include "A2 Polyp Talk 1">></div>
+
+
+:: A2 Polyp Talk 1 [dialogue act2 char-Polyp]
+
+<<stage "You find a child looking around the fallen colossus, as if he has lost something.">>
+<<stage "They raise their eyes and, with a start, find you observing them.">>
+<<say "Polyp" "W-who are you? Are you s-sick, too? Y-you don't look sick, but you l-look weird…" "fearful">>
+<<choices>>
+<<reply "Don't be afraid. I'm not sick, but I must wear this outfit because I'm human and can't breathe underwater." "A2 Polyp Talk 2" +5>>
+<<reply "Don't be afraid, I won't hurt you. But what are you doing here? It's dangerous." "A2 Polyp Talk 3" +5>>
+<</choices>>
+
+
+:: A2 Polyp Talk 2 [dialogue act2 char-Polyp]
+
+<<say "Polyp" "You are 'ruman'?">>
+<<say "Polyp" "What's 'ruman'?">>
+<<say "Polyp" "Did you come from the outside?">>
+<<say "Polyp" "What's it like, tell me, tell me!!" "excited">>
+<<choices>>
+<<reply "Wow, slow down, kid! First, what are you doing here? It's dangerous to be out alone, especially so near this thing." "A2 Polyp Talk 3">>
+<</choices>>
+
+
+:: A2 Polyp Talk 3 [dialogue act2 char-Polyp]
+
+<<say "Polyp" "I'm looking for my best friend, Ebbi…">>
+<<say "Polyp" "He disappeared when the big, mean monster appeared" "sad">>
+<<say "Polyp" "Uncle Loch says Ebbi is gone, but I don't believe him!" "determined">>
+<<say "Polyp" "I will find Ebbi!" "determined">>
+<<choices>>
+<<reply "I could help you find him. I'll keep you safe, and you can tell me stories about the city. How about it?" "A2 Polyp Talk 4" +5>>
+<</choices>>
+
+
+:: A2 Polyp Talk 4 [dialogue act2 char-Polyp]
+
+<<stage "The child's eyes shine, and you can't help but smile at his youthful optimism. In times like these, everyone needed some of that.">>
+<<say "Polyp" "Thank you, thank you, 'ruman'!" "excited">>
+<<say "Polyp" "I'll do it, I'll tell you lots of stories!">>
+<<say "Polyp" "Oh, my name is Polyp!">>
+<<choices>>
+<<reply "Nice to meet you, Polyp. Now, let's find your friend!" "A2 Polyp Talk 4">>
+<</choices>>
+
+
+<<set _dlgT += 0.9>>\
+<div class="dlg-line" @style="'animation-delay:' + _dlgT + 's'">\
+//Conversation over. Polyp's trust is now <<print $trust["Polyp"]>>.//
+
+[[Back to Act 2|Act 2]]
+
+
 [[Back to Codex|Codex]]
 
 
