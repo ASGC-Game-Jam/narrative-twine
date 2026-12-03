@@ -1,8 +1,6 @@
 :: A3 Abol [character act3 todo char-Abol] {"position":"1480,890","size":"100,100"}
 <<meet "Abol">>
-//Act 3, District 4 Workshop//
-
-/* Bio: CHARACTER REQUEST, no bio. Repairs the manta ray ornithopter. */
+//Act 3, Diyon Workshop//
 
 TODO: scene for Abol in Act 3.
 
@@ -11,12 +9,12 @@ TODO: scene for Abol in Act 3.
 * <<link "Lose trust (-10)" `passage()`>><<trust "Brother 2" -10>><</link>>
 
 [[Abol|Codex Abol]]
-[[Back to District 4 Workshop|A3 District 4 Workshop]]
+[[Back to Diyon Workshop|A3 Diyon Workshop]]
 
 
 :: Codex Abol [codex char-Abol todo] {"position":"2260,1370","size":"100,100"}
 !Abol
-''Where:'' District 4: Suburbia
+''Where:'' Diyon
 ''Appears in:'' [[Act 3|A3 Brother 2]]
 <<if $trust["Abol"] isnot undefined>>''Trust:'' <<print $trust["Abol"]>><</if>>
 ''Description:'' NPC - spiky, cantankerous, absent-minded
@@ -41,9 +39,9 @@ However, the tides of time and familiarity have turned the brothers bitter towar
 
 ''Relationships''
 
-''Abol'' - Abol’s brother of 75 years, a fast and relentless partner who complemented Abol’s technical work. Sadly, years of working together has turned the brothers bitter and their current relationship consists mainly of bickering, heckling and name-calling.
+''Abol'' - Abol’s brother of 75 years, a fast and relentless partner who complemented Abol’s technical work. Sadly, years of working together have turned the brothers bitter and their current relationship consists mainly of bickering, heckling and name-calling.
 
-''Aishui'' - Willun and Abol are familiars of Aishui as he passes through the neighbourhood from time to time. Currently they are both very pissed off at having been bound together on account of Aishui’s mischievous scheme.
+''Aishui'' - Willun and Abol are familiars of Aishui as he passes through the neighbourhood from time to time. Currently, they are both very pissed off at having been bound together on account of Aishui’s mischievous scheme.
 
 ''Sabelle'' - Abol discovered Sabelle secretly using the brothers’ workshop a few years ago, as they had been forbidden from practicing invention due to their age and social status. Abol saw the talent that Sabelle possesses and agreed to turn a blind eye to them using the brothers’ workshop whenever they needed. The brothers are both currently a little hurt that Sabelle has conspired with Aisgui to bind them together.
 
@@ -55,7 +53,7 @@ However, the tides of time and familiarity have turned the brothers bitter towar
 
 ''World Knowledge''
 
-Abol was always the brains behind the company. He has a great textbook knowledge of the technology that has developed in the wider ocean, and a slightly broader horizon than his brother. He can explain things very well, and has more sensitivity to the other folk of the Atlantis, who often visit when they need things fixed. His knowledge is currently hindered by the fact he doesn’t currently know which brother he is.
+Abol was always the brains behind the company. He has a great textbook knowledge of the technology that has developed in the wider ocean, and a slightly broader horizon than his brother. He can explain things very well, and has more sensitivity to the other folk of the Koralis, who often visit when they need things fixed. His knowledge is currently hindered by the fact he doesn’t currently know which brother he is.
 
 
 ''Goal and Obstacle''
