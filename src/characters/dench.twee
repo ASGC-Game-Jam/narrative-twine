@@ -1,8 +1,6 @@
 :: A2 Dench [character act2 todo char-Dench] {"position":"1090,650","size":"100,100"}
 <<meet "Dench">>
-//Act 2, Districts 3 and 4//
-
-/* Bio: Bullheaded, xenophobic fishmonger who founded and leads the Citizen Watch. Very low trust, quick to violence. */
+//Act 2, Thresan and Diyon//
 
 TODO: scene for Dench in Act 2.
 
@@ -11,12 +9,11 @@ TODO: scene for Dench in Act 2.
 * <<link "Lose trust (-10)" `passage()`>><<trust "Dench" -10>><</link>>
 
 [[Dench|Codex Dench]]
-[[Back to Districts 3 and 4|A2 Districts 3 and 4]]
-
+[[Back to Thresan and Diyon|A2 Thresan and Diyon]]
 
 :: Codex Dench [codex char-Dench] {"position":"2260,1010","size":"100,100"}
 !Dench
-''Where:'' Mid-level district
+''Where:'' Thresan
 ''Appears in:'' [[Act 2|A2 Dench]]
 <<if $trust["Dench"] isnot undefined>>''Trust:'' <<print $trust["Dench"]>><</if>>
 
@@ -26,17 +23,17 @@ TODO: scene for Dench in Act 2.
 
 ''Gender:'' Male (He/Him) 
 
-''Origin:'' Merfolk Atlantean
+''Origin:'' Merfolk Koralean
 
 ''Occupation:'' Fishmonger
 
 ''Faction (if any):'' Citizen Watch
 
-''Resident of the district:'' District 3
+''Resident of the district:'' Thresan
 
 ''Physical description:'' 
 
-Dench is thinner and taller than other Atlanteans, looking as a whole rather sallow. His scales are a dull, burnt sienna, with the occasional white scale breaking up the othrwise plain coloration. He has a heavy brow and intense, dark blue eyes, and tends to smile with only one side of his mouth pulled up. His clothing is simple, a top woven from netting, well-fitted but not bespoke, save for a bright red sash made from a single strip of kelp that marks him as a member of the Citizen Watch.
+Dench is thinner and taller than other Koraleans, looking as a whole rather sallow. His scales are a dull, burnt sienna, with the occasional white scale breaking up the othrwise plain coloration. He has a heavy brow and intense, dark blue eyes, and tends to smile with only one side of his mouth pulled up. His clothing is simple, a top woven from netting, well-fitted but not bespoke, save for a bright red sash made from a single strip of kelp that marks him as a member of the Citizen Watch.
 
 ''Overview:'' 
 
@@ -48,7 +45,7 @@ Then, when the Bleaching began, and the bulwarks went up, he saw the opportunity
 
 • Angler - Dench’s second in command in the Watch. He seems more reasonable than Dench, and Dench does actually listen to him, mainly because he lets Dench stay in the limelight.
 • Pearl - The General Store Owner. Dench sees her as an obstacle to his goals, and is often looking for a good opportunity to accuse her of being Bleached or drawing in Bleached Coral creatures.
-• Sir Richard Black - Dench claims to know Sir Richard, or to at least have seen him as he passed through. He also claims to have fought him once. These are all out and out lies.
+• Sir Richard Black - Dench claims to know Sir Richard, or to at least have seen him as he passed through. He also claims to have fought him once. These are all out lies.
 • Citizen’s Watch - Founder and Head, at current
 
 ''World knowledge:'' 
@@ -57,7 +54,7 @@ Dench has some knowledge of the world both within and outside the city, largely 
 
 ''Goal & Obstacle:'' 
 
-Dench’s goal is to elevate his social standing and keep it elevated. He will do anything short of actually killing someone with his own hands in order to achieve that goal. Actual work towards solving the Bleach, or building unity not built on the fear of it impedes this goal, and he is quick to stamp it out wherever he hears of it. He is stubborn and near impossible to persuade, as helping the MC would be detrimental to his current role.
+Dench’s goal is to elevate his social standing and keep it elevated. He will do anything short of actually killing someone with his own hands in order to achieve that goal. Actual work towards solving the Bleaching, or building unity not built on the fear of it impedes this goal, and he is quick to stamp it out wherever he hears of it. He is stubborn and near impossible to persuade, as helping the MC would be detrimental to his current role.
 
 ''Initial perception of the Player Character:'' 
 
@@ -70,7 +67,7 @@ Dench’s initial impression of the MC is very low, but not yet at its lowest po
 
 ''Line Sample:''
 
-Dench: Strangers have been travelling among us! Hiding themselves in our homes, our communities! How are we to know they aren’t spreading the Bleach at this very moment!?
+Dench: Strangers have been travelling among us! Hiding themselves in our homes, our communities! How are we to know they aren’t spreading the Bleaching at this very moment!?
 
 Dench (infuriated): You’re calling me a liar? You think anybody would believe you, stranger?
 
@@ -82,8 +79,8 @@ Dench (panicked): Wh-what are you talking about? Of course I’m right, I-I saw 
 /*Meet Dench in Act 2*/
 
 :: A2 Meet Dench [character act2 char-Dench]
-!District 3
-//Act 2, District 3//
+!Thresan
+//Act 2, Thresan//
 
 <<set _dlgWho to "Dench">><<set _dlgT to -0.7>>\
 <div id="dlg"><<include "A2 Meet Dench 1">></div>
@@ -91,10 +88,10 @@ Dench (panicked): Wh-what are you talking about? Of course I’m right, I-I saw 
 :: A2 Meet Dench 1 [dialogue act2 char-Pearl]
 <<stage "You're swimming along, minding your own business, when you suddenly hear an angry voice behind you.">>
 <<say "Dench" "Hold it right there, by order of the Citizen's Watch.">>
-<<stage "You slowly turn around, hands above your head, hoping this indication of surrender is universal. A lanky Merfolk Atlantean with a heavy, furrowed brow is staring at you.">>
-<<say "Dench" "You're not Atlantean. I saw you come out of the store; are you in league with Pearl? We will not stand for the harboring of Bleached.">>
+<<stage "You slowly turn around, hands above your head, hoping this indication of surrender is universal. A lanky Koralean with a heavy, furrowed brow is staring at you.">>
+<<say "Dench" "You're not Koralean. I saw you come out of the store; are you in league with Pearl? We will not stand for harboring of the Bleached.">>
 <<choices>>
-<<reply "In league with.. no, I'm just looking for parts to build a machine that will combat the spreading illness." "A2 Meet Dench 2">>
+<<reply "In league with...no, I'm just looking for parts to build a machine that will combat the spreading illness." "A2 Meet Dench 2">>
 <</choices>>
 
 :: A2 Meet Dench 2 [dialogue act2 char-Pearl]
@@ -119,7 +116,7 @@ Dench (panicked): Wh-what are you talking about? Of course I’m right, I-I saw 
 
 :: A2 Meet Dench 5 [dialogue act2 char-Pearl]
 <<stage " ">>
-<<say "Dench" "Make it quick; the Citizen Watch is patrolling the area so I'll know if you linger too long. It's dangerous out here and we wouldn't want something tragic to befall you, now would we..">>
+<<say "Dench" "Make it quick; the Citizen Watch is patrolling the area so I'll know if you linger too long. It's dangerous out here and we wouldn't want something tragic to befall you, now would we...">>
 <<choices>>
 <<reply "Then it's a good thing you'll be watching. I feel safer already." "A2 Meet Dench 6">>
 <</choices>>
