@@ -20,7 +20,6 @@ TODO: scene for Dr. Longshore in Act 1.
 ''Where:'' Luxial
 ''Appears in:'' [[Act 1|A1 Dr. Longshore]]
 <<if $trust["Dr. Longshore"] isnot undefined>>''Trust:'' <<print $trust["Dr. Longshore"]>><</if>>
-
 ''Description:'' NPC - Arrogant, intelligent, secluded
 
 ''Age:'' 50s
