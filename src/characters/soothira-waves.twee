@@ -1,8 +1,6 @@
 :: A4 Soothira Waves [character act4 todo char-SoothiraWaves] {"position":"1870,770","size":"100,100"}
 <<meet "Soothira Waves">>
-//Act 4, District 1 Spa//
-
-/* Bio: Peaceful, softspoken, and wise 14-year-old with robes made of green kelp. Atlantis' foremost wellness guru. Medium trust at first.*/
+//Act 4, Luxial Spa//
 
 TODO: scene for Soothira Waves in Act 4.
 
@@ -10,13 +8,13 @@ TODO: scene for Soothira Waves in Act 4.
 * <<link "Earn trust (+10)" `passage()`>><<trust "Soothira Waves" 10>><</link>>
 * <<link "Lose trust (-10)" `passage()`>><<trust "Soothira Waves" -10>><</link>>
 
-[[Wellness Retreat Guru|Codex Wellness Retreat Guru]]
-[[Back to Wellness Retreat|A4 Wellness Retreat]]
+[[Soothira Waves|Codex Soothira Waves]]
+[[Back to Healing Foam|A4 Healing Foam]]
 
-:: Codex Wellness Retreat Guru [codex char-SoothiraWaves] {"position":"2390,1490","size":"100,100"}
+:: Codex Soothira Waves [codex char-SoothiraWaves] {"position":"2390,1490","size":"100,100"}
 !Soothira Waves
 
-''Where:'' District 1 Spa
+''Where:'' Luxial Spa
 
 ''Appears in:'' [[Act 4|A4 Soothira Waves]]
 
@@ -36,18 +34,18 @@ TODO: scene for Soothira Waves in Act 4.
 
 ''Physical Description:'' A slim body clad in a robe-like outfit made with green kelp. Scales line the sides of her neck, down her back, and around her hips while leaving her belly noticeably bare. Her tailfin bears a soothing shade of lavender that brightens when hit with light. She wears a crown of colorful seashells on her head. Her vivid orange hair is as long as Serena’s, only she refuses to “restrict its flow” with ties. Soothira’s tail bears thick lavender scales that reach up to the tailfin. Her posture and entire physical demeanor almost always exudes peace and contentment.
 
-''Overview:'' Soothira Waves carries within her a simple mindset: heal yourself and others in order to heal your world. It is this mindset that has guided her every act as Atlantis’ foremost wellness guru, fostering within herself a seemingly unshakable sense of inner peace. Soothira runs her spa in District 1. In that establishment, she helps her clients find peace and fulfillment in their lives through all manner of healthy (and sometimes esoteric) methods. But while Soothira comes from a well-off family, she does not scoff at helping clients from the lower districts (those few who can reach District 1 anyway) and her prices are always fair. In her mind, making her services excessively expensive would deny merfolk wellness, something she will never abide by, no matter how many times her parents insist on bumping up the prices. Prior to the bleaching disease’s appearance, Soothira also worked in a wellness retreat all the way down in District 5. But the bulwarks dividing the districts have kept her away from that establishment, much to her dismay.
+''Overview:'' Soothira Waves carries within her a simple mindset: heal yourself and others in order to heal your world. It is this mindset that has guided her every act as Koralis’ foremost wellness guru, fostering within herself a seemingly unshakable sense of inner peace. Soothira runs her spa in Luxial. In that establishment, she helps her clients find peace and fulfillment in their lives through all manner of healthy (and sometimes esoteric) methods. But while Soothira comes from a well-off family, she does not scoff at helping clients from the lower districts (those few who can reach District 1 anyway) and her prices are always fair. In her mind, making her services excessively expensive would deny merfolk wellness, something she will never abide by, no matter how many times her parents insist on bumping up the prices. Prior to the Bleaching's appearance, Soothira also worked in a wellness retreat all the way down in Umbryss. But the bulwarks dividing the districts have kept her away from that establishment, much to her dismay.
 
 ''Relationships:''
 //Serena Waves// - Soothira loves her sister unconditionally and will always welcome her into her spa free of charge, especially if she is in need of guidance. She’ll sometimes add in a few choice medicinal sea-based herbs into Serena’s first-aid kit.
 
-//PC (Player Character)// - Soothira welcomes them with open arms upon their first encounter, for her intuition tells her that they are not a threat. She goes on to help them see the Bleaching problem from a wellness angle while giving them a safe space to recover and reflect on their mission.
+//MC (Main Character)// - Soothira welcomes them with open arms upon their first encounter, for her intuition tells her that they are not a threat. She goes on to help them see the Bleaching problem from a wellness angle while giving them a safe space to recover and reflect on their mission.
 
 ''Connections:'' N/A
 
-''World Knowledge:'' Through her extensive work with her clients, Soothira has learned a great deal about the ongoings of District 1. Of course, her rules as a wellness guru forbid her from revealing confidential client info. But if the situation is dire enough, then she has some wiggle room to work with…
+''World Knowledge:'' Through her extensive work with her clients, Soothira has learned a great deal about the ongoings of Luxial. Of course, her rules as a wellness guru forbid her from revealing confidential client info. But if the situation is dire enough, then she has some wiggle room to work with…
 
-''Goal & Obstacle:'' Soothira, like her sister, wants to cure the Bleaching disease for the sake of all merfolk. But she is unsure of what is causing people to get infected in the first place. So she has focused her efforts on improving the spiritual, mental, and emotional health of her clients, hoping that gives them some measure of relief. Her other major goal is to reconnect with the wellness retreat in District 5. Now if only she could get past those bulwarks…
+''Goal & Obstacle:'' Soothira, like her sister, wants to cure the Bleaching disease for the sake of all Koraleans. But she is unsure of what is causing people to get infected in the first place. So she has focused her efforts on improving the spiritual, mental, and emotional health of her clients, hoping that gives them some measure of relief. Her other major goal is to reconnect with the wellness retreat in Umbryss. Now if only she could get past those bulwarks…
 
 ''Initial perceptions of the Player Character:'' She does not view the player character with suspicion or fear from the moment she locks eyes on them. In her mind, they are simply a soul seeking aid in fulfilling an important task and she sees no reason to deny them the aid she can give.
 
@@ -65,16 +63,16 @@ TODO: scene for Soothira Waves in Act 4.
 
 :: A4 Soothira Waves Talk [character act4 char-Soothira Waves]
 
-!Spa in District 1
+!Spa in Luxial
 //Act 4, Meeting Soothira Waves//
 
 <<set _dlgWho to "Soothira Waves">><<set _dlgT to -0.7>>\
 <div id="dlg"><<include "A4 Soothira Waves Talk 1">></div>
 
 :: A4 Soothira Waves Talk 1 [dialogue act4 char-Soothira Waves]
-<<stage "You walk through the doors of the spa and immediately recognize the tranquil atmosphere of the entrance lobby. The walls are lined with decorative coral and small sea anemone stand on the long desk where merfolk workers are helping visitors. The lightining provided by the ceiling lights is at that comfortable level between being bright and dim. You take a moment to take in the scenery, only to be distracted by the door to the right of the desk being opened. A young merfolk woman with robes made of green kelp is guiding a merfolk man by his hands while wearing the most peaceful grin you had ever seen on anyone before.">>
+<<stage "You walk through the doors of the spa and immediately recognize the tranquil atmosphere of the entrance lobby. The walls are lined with decorative coral and small sea anemone stand on the long desk where Koralean workers are helping visitors. The lighting provided by the ceiling lights is at that comfortable level between being bright and dim. You take a moment to take in the scenery, only to be distracted by the door to the right of the desk being opened. A young Koralean woman with robes made of green kelp is guiding a Koralean man by his hands while wearing the most peaceful grin you had ever seen on anyone before.">>
 <<say "Soothira Waves" "I'm glad to have helped you better understand your anger. Always remember to be with that anger whenever it rises, instead of letting it rule over you." "gentle">>
-<<stage "The seemingly natural inner peace that this girl was exuding reminds you of those humans back home who adhere to peace and love. She hugs the merfolk man with a soothing grip and ushers him to the front door.">>
+<<stage "The seemingly natural inner peace that this girl was exuding reminds you of those humans back home who adhere to peace and love. She hugs the Koralean man with a soothing grip and ushers him to the front door.">>
 <<say "Soothira Waves" "May you find the peace you deserve, sea-soul." "hopeful">>
 <<stage "Once the man swims by you and leaves, the girl greets you with a respectful bow.">>
 <<say "Soothira Waves" "Welcome to my humble spa, surface-dweller. I am Soothira Waves. What troubles bring you to my door?" "welcoming">>
@@ -83,7 +81,7 @@ TODO: scene for Soothira Waves in Act 4.
 <<choices>>
 <<reply "Your spa was recommended to me by Serena Waves." "A4 Soothira Waves Talk 2a" 10>>
 <<reply "Did a Sir Richard Black visit your spa at some point?" "A4 Soothira Waves Talk 2b" -5>>
-<<reply "What do you know about the Bleaching Disease?" "A4 Soothira Waves Talk 2c" 5>>
+<<reply "What do you know about the Bleaching?" "A4 Soothira Waves Talk 2c" 5>>
 <</choices>>
 <</timed>>
 
@@ -96,7 +94,7 @@ TODO: scene for Soothira Waves in Act 4.
 <<timed 2s t8n>>
 <<choices>>
 <<reply "I am looking for Sir Richard Black. Have you seen him?" "A4 Soothira Waves Talk 2b" -5>>
-<<reply "I keep hearing about and seeing the Bleaching Disease. Do you know more about it?" "A4 Soothira Waves Talk 2c" 5>>
+<<reply "I keep hearing about and seeing the Bleaching. Do you know more about it?" "A4 Soothira Waves Talk 2c" 5>>
 <</choices>>
 <</timed>>
 
@@ -111,11 +109,11 @@ TODO: scene for Soothira Waves in Act 4.
 <</timed>>
 
 :: A4 Soothira Waves Talk 2c [dialogue act4 char-Soothira Waves]
-<<stage "Soothira lets out a sight sigh and gestures to the merfolk who are either floating or sitting on chairs in waiting with her right hand.">>
-<<say "Soothira Waves" "It is a terrible plight on the body. Its very existence in our society weighs heavy on our minds. Merfolk like Serena focus on tending to the body, which has helped." "calm sadness">>
+<<stage "Soothira lets out a sight sigh and gestures to the Koraleans who are either floating or sitting on chairs in waiting with her right hand.">>
+<<say "Soothira Waves" "It is a terrible plight on the body. Its very existence in our society weighs heavy on our minds. Koraleans like Serena focus on tending to the body, which has helped." "calm sadness">>
 <<stage "Her warm smile returns in full force, hope filling her eyes.">>
 <<say "Soothira Waves" "Thus it falls on to fish like me to help these poor souls find peace within themselves, in spite of the infection that plagues us all. It seems like my efforts have improved my clients' well-being these days, but I wonder if there's more to it than that..." "hopeful">>
-<<stage "Her words cause your mind to practically spin with thought. Sir Richard must be stopped, yes, but is there something about the Bleaching Disease that both you and him are missing?">>
+<<stage "Her words cause your mind to practically spin with thought. Sir Richard must be stopped, yes, but is there something about the Bleaching that both you and him are missing?">>
 <<timed 2s t8n>>
 <<choices>>
 <<reply "A man named Sir Richard Black is in great danger. If you know anything about where he might be going..." "A4 Soothira Waves Talk 3a" 10>>
@@ -125,7 +123,7 @@ TODO: scene for Soothira Waves in Act 4.
 
 :: A4 Soothira Waves Talk 3a [dialogue act4 char-Soothira Waves]
 <<stage "For a second, you worry that Soothira does not believe you. Her widened eyes and sure nod cast those worries away.">>
-<<say "Soothira Waves" "I can recognize if someone is lying, surface-dweller. You are not lying... Follow me." "determined">>
+<<say "Soothira Waves" "I can recognize if someone is lying, surface-dweller. You are not lying...follow me." "determined">>
 <<stage "You nod at her in kind and follow her through the door next to the desk, glad to have an ally in the chase.">>
 <<timed 2s t8n>>
 <<choices>>
@@ -137,11 +135,11 @@ TODO: scene for Soothira Waves in Act 4.
 <<stage "Your question pushes her to be lost in thought for three seconds before realization widens her eyes.">>
 <<say "Soothira Waves" "I'll admit, I have been deeply focused on the emotional, spiritual, and mental health of those under my care. But I think..." "thoughtful">>
 <<stage "She turns her head to gaze at the door next to the desk in silence, as if she were pondering an important choice. She does this for three more seconds before refocusing on you with a calm focused gaze.">>
-<<say "Soothira Waves" "Have you seen any hint of the disease improving on the bodies of merfolk?" "calm">>
-<<stage "You think about your journey through Atlantis up to this point.">>
+<<say "Soothira Waves" "Have you seen any hint of the disease improving on the bodies of Koraleans?" "calm">>
+<<stage "You think about your journey through Koralis up to this point.">>
 <<timed 2s t8n>>
 <<choices>>
-<<reply "Wait... I did see improvement. It was subtle and I only saw this in a few merfolk, but..." "A4 Soothira Waves Talk 4" 10>>
+<<reply "Wait...I did see improvement. It was subtle and I only saw this in a few Koraleans, but..." "A4 Soothira Waves Talk 4" 10>>
 <<reply "I don't think I did, but if there's a chance..." "A4 Soothira Waves Talk 4" 5>>
 <</choices>>
 <</timed>>
