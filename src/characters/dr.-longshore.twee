@@ -14,10 +14,53 @@ TODO: scene for Dr. Longshore in Act 1.
 
 :: Codex Dr. Longshore [codex char-Dr. Longshore todo] {"position":"2390,650","size":"100,100"}
 !Dr. Longshore
+
+''Point of Contact:'' Katherine Rothrock
+
 ''Where:'' Luxial
-''Appears in:'' [[Act 1|A1 DDr. Longshore]]
+''Appears in:'' [[Act 1|A1 Dr. Longshore]]
 <<if $trust["Dr. Longshore"] isnot undefined>>''Trust:'' <<print $trust["Dr. Longshore"]>><</if>>
 
+''Description:'' NPC - Arrogant, intelligent, secluded
+
+''Age:'' 50s
+
+''Gender:'' Nonbinary
+
+''Origin:'' Underwater creature
+
+''Occupation:'' Virologist
+
+''Faction:'' Luxial's Koralean Researchers
+
+''Physical Description:'' Thick sea glass spectacles sit on the bridge of Dr. Longshore’s nose. Beyond that are the turtleneck-like sweaters, many-pocketed pants, and long coats one would normally associate with a scientist. Because Dr. Longshore is a virologist, they also wear a face mask and gloves at all times so as to protect themself from any potential infection. They hold themself tall, typically with arms crossed, because they know they’re smart and one of Atlantis’ leading researchers in virology. Overall, people tend to think of them as “annoying, but you have to admit they know what they’re doing.”
+
+''Overview:'' Dr. Longshore is the lead virologist in Atlantis. From humble student origins to where they are today, Dr. Longshore got there by hard work, determination, and many, many hours spent studying, even long after they stopped receiving grades because of their studying. They became a university researcher shortly after graduating and used that research to propel themself through their PhD. Receiving their PhD led to Dr. Longshore doing more virology research, increasing public understanding of disease, and earning respect in the field of science. When news of the coral bleaching disease reached them, Dr. Longshore packed up shop and moved to Atlantis to be at the heart of the issue. They won’t leave until they figure out what’s causing the disease and how to fix it. They aren’t so necessarily influential as they are someone who knows what they’re doing. Every shred of research into and evidence of the coral bleaching disease comes under their scrutiny to parse what is actually useful versus baseless nothing. Dr. Longshore carries spare masks and gloves with them on the off chance that they might require a mask or glove change. They also carry a notebook and pencil to record notes, observations, and questions they have about anything related to their current virology research. The thing about being such a highly respected, self-made virologist, however, is that Dr. Longshore has become arrogant over the years. Working with others is more a chore than a task of collaboration for the greater good, which often reflects in how they work with the research assistant they begrudgingly accepted when they moved to Atlantis.
+
+''Relationships:''
+Research Assistant 
+
+''Connections:''
+Luxial's Koralean Researchers
+
+''World Knowledge:'' Dr. Longshore knows a lot about the world around them. The study of virology isn’t the only thing they’ve dedicated themself to, after all. In order to understand virology, one must understand the world and the factors that go into a disease’s formation. They’ll study anything from official academic textbooks to newspaper clippings recounting an event; anything goes, but only because everything is considered against all of the other evidence to work out what is helpful and what is mere speculation. They are nothing if not thorough in their research.
+
+''Goal & Obstacle:'' Their ultimate goal is to figure out what’s causing the bleaching disease and how to counteract it. The main thing keeping them from achieving this goal is a lack of proper research into it. The Player, by virtue of going to interact with the bleaching disease, can procure the research Dr. Longshore needs to bring an end to the disease, though they’re neither easy to talk to nor easy to persuade when it comes to sharing their research notes in a less than official capacity.
+
+''Initial Perception of the Player Character:'' Dr. Longshore is initially skeptical of the Player because of the outsider knowledge they bring to Atlantis—outsider knowledge they have little to no way to corroborate. They also see the Player as somewhat “beneath” them as an outsider and someone who hasn’t spent a lot of time within Atlantis and studying the coral bleaching disease from within it. Dr. Longshore would initially dislike the Player, but this score could be improved by the Player corroborating their research and/or bringing new research subjects to them in relation to the bleaching disease.
+
+''Vocal Qualities:'' Low, flat
+
+''Speech Patterns:'' Technical terms where applicable, curt and brief
+
+''Line Sample:''
+<<say "Dr. Longshore" "You’re still here? You’re disrupting my research.">>
+
+<<say "Dr. Longshore" "Yes, those observations would be excellent…for someone at a kindergarten level.">>
+
+<<say "Dr. Longshore" "The locals have been calling it the “Bleaching Disease,” which is crass, but…apt.">>
+
+<<say "Dr. Longshore" "You just grabbed some of the coral? With your bare hands?">>
 
 [[Back to Codex|Codex]]
 
