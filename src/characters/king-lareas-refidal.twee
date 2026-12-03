@@ -1,8 +1,6 @@
 :: A1 King Lareas Refidal [character act1 todo char-KingLareasRefidal] {"position":"700,410","size":"100,100"}
 <<meet "King Lareas Refidal">>
-//Act 1, District 1//
-
-/* Bio: STUB. Narcissist king who manipulates Aishui and pushes hydropunk tech for wealth and power. */
+//Act 1, Luxial//
 
 TODO: scene for King Lareas Refidal in Act 1.
 
@@ -11,14 +9,14 @@ TODO: scene for King Lareas Refidal in Act 1.
 * <<link "Lose trust (-10)" `passage()`>><<trust "King Lareas Refidal" -10>><</link>>
 
 [[King Lareas Refidal|Codex King Lareas Refidal]]
-[[Back to District 1|A1 District 1]]
+[[Back to Luxial|A1 Luxial]]
 
 
 :: Codex King Lareas Refidal [codex char-KingLareasRefidal todo] {"position":"2390,410","size":"100,100"}
 !King Lareas Refidal
 ''Point of Contact:'' Caitlin Eger
 
-''Where:'' King Lareas lives in District 1 in the wealthiest part of the district with the rest of the royal family and royal council.
+''Where:'' King Lareas lives in Luxial in the wealthiest part of the district with the rest of the royal family and royal council.
 
 ''Appears in:'' [[Act 1|A1 King Lareas Refidal]], Act 2 (Referenced), [[Act 4|A4 King Lareas Refidal]]
 
@@ -36,7 +34,7 @@ TODO: scene for King Lareas Refidal in Act 1.
 
 ''Faction:'' N/A
 
-''Physical Description:'' King Lareas is a handsome and regal orca merfolk with “hair” reminiscent of a leafy seadragon’s leaf-like appendages. These appendages are white on the tips due to the Bleaching and the Bleaching is also evident across his body in several areas. King Lareas wears elaborate, regal attire which doubly serves the purpose of hiding as much evidence of the Bleaching as he can. The only reason why he is even concerned about the Bleaching is for the sake of his vanity. Upon his head lies a prominent crown mixed with hydrotech (steampunk elements) and Ofwegen Crown of Light (which beautifully reflects the sunlight present in District 1). King Lareas uses his physical appearance to hide the insecurity and loneliness he feels. If he looks better than everyone else, then he is better than everyone else and they should all be aware of that. Surely then someone, most importantly Esveas, will love him.
+''Physical Description:'' King Lareas is a handsome and regal orca merfolk with “hair” reminiscent of a leafy seadragon’s leaf-like appendages. These appendages are white on the tips due to the Bleaching and the Bleaching is also evident across his body in several areas. King Lareas wears elaborate, regal attire which doubly serves the purpose of hiding as much evidence of the Bleaching as he can. The only reason why he is even concerned about the Bleaching is for the sake of his vanity. Upon his head lies a prominent crown mixed with hydrotech (steampunk elements) and Ofwegen Crown of Light (which beautifully reflects the sunlight present in Luxial). King Lareas uses his physical appearance to hide the insecurity and loneliness he feels. If he looks better than everyone else, then he is better than everyone else and they should all be aware of that. Surely then someone, most importantly Esveas, will love him.
 
 ''Overview:'' Lareas was born to Queen Corelia and King Refal. Queen Corelia despised Lareas as he represented everything she hated about her life: the unwanted marriage to King Refal, the loss of her family when she moved into the royal chambers, the loss of her beloved girlfriend, Refily, and a child she never wanted to have. She refused any part in raising him and King Refal was never a present father, only seeing him as a progression of his lineage. Both Queen Corelia and King Refal have long since passed, but growing up without the love of his mother and father have had detrimental and lasting impacts on his life which is seen in how he rules over the citizens of Koralis and his priorities in life. He has contracted the Bleaching disease due to the stress of ruling and the search for his “lover.” This in turn causes many Koraleans to contract the disease due to the stress of their ruler having it and not knowing the cure or what will happen to the future of Koralis, especially since King Lareas currently has no heir. 
 
