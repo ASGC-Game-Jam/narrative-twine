@@ -1,21 +1,21 @@
 :: Act 4 [act act4] {"position":"1610,170","size":"100,100"}
 <img class="art" src="img/district-5.jpg" alt="District 5">
-!Act 4: District 5
+!Act 4: Umbryss
 
-The desert district. Silik and Skuttle, Sabelle's device upgrade, a reunion with Castella at the Wellness Retreat, and the final confrontation with Sir Richard Black.
+The desert district. Silik and Skuttle, Sabelle's device upgrade, a reunion with Castella at Healing Foam, and the final confrontation with Sir Richard Black.
 
 <<set $act to 4>>
 
 !!Plot beats
 //Length: 1 hour. Intensity: high. Difficulty: medium.//
-* ''Climax:'' District 5 is a desolate underwater desert with a manta ray stable, mostly evacuated and full of coral creatures. Some residents are badly Bleached and some barely touched. At a calm wellness retreat (a former farming town) the MC realizes stress is linked to how severe the Bleaching gets. Castella and Sabelle reunite with the MC; with the Leviathan as the final piece, they upgrade the device so it can restore bleached coral. Local characters: Silik, Skuttle, the retreat's guru and its pragmatic manager.
-* ''Climactic Moment:'' The MC catches Sir Richard preparing to destroy the power plant and subdue the Leviathan. They clash. The MC presents evidence that the Leviathan isn't the cause, and Sir Richard confirms the Bleaching is driven by stress, global warming and pollution, spiraling as fear spreads. He fled the MC believing them part of the corrupt Council faction that, with corrupt Atlanteans, traded Coraltech for hydropunk designs, profited, and covered it up.
+* ''Climax:'' Umbryss is a desolate underwater desert with a manta ray stable, mostly evacuated and full of coral creatures. Some residents are badly Bleached and some barely touched. At a calm wellness retreat (a former farming town) the MC realizes stress is linked to how severe the Bleaching gets. Castella and Sabelle reunite with the MC; with Seayssal as the final piece, they upgrade the device so it can restore bleached coral. Local characters: Silik, Skuttle, Ranhuma, and Soothira Waves.
+* ''Climactic Moment:'' The MC catches Sir Richard preparing to destroy the power plant and subdue Seayssal. They clash. The MC presents evidence that Seayssal isn't the cause, and Sir Richard confirms the Bleaching is driven by stress, global warming and pollution, spiraling as fear spreads. He fled the MC believing them part of the corrupt Council faction that, with corrupt Koraleans, traded Acrotech for Hydrotech designs, profited, and covered it up.
 * ''Boss fight:'' A huge coral creature and waves of smaller ones interrupt, targeting Sir Richard for wounding the Leviathan. If the MC has convinced him, he fights alongside the MC; otherwise he fights the MC with hydropunk and Coraltech tools.
 
 !!Locations
-* [[District 5 Wastes|A4 District 5 Wastes]]
+* [[Umbryss Wastes|A4 Umbryss Wastes]]
 * [[Sabelle's Forge|A4 Sabelle's Forge]]
-* [[Wellness Retreat|A4 Wellness Retreat]]
+* [[Healing Foam|A4 Healing Foam]]
 * [[Final Confrontation|A4 Final Confrontation]]
 
 !!Example scene
@@ -28,9 +28,9 @@ The desert district. Silik and Skuttle, Sabelle's device upgrade, a reunion with
 [[Go to the Endings|Endings]]
 
 
-:: A4 District 5 Wastes [location act4 todo] {"position":"1740,290","size":"100,100"}
-<img class="art" src="img/district-5.jpg" alt="District 5">
-!District 5 Wastes
+:: A4 Umbryss Wastes [location act4 todo] {"position":"1740,290","size":"100,100"}
+<img class="art" src="img/district-5.jpg" alt="Umbryss">
+!Umbryss Wastes
 //Act 4//
 
 The abandoned zones and Skuttle's bunker.
@@ -58,8 +58,8 @@ Sabelle upgrades the device.
 [[Back to Act 4|Act 4]]
 
 
-:: A4 Wellness Retreat [location act4 todo] {"position":"1740,650","size":"100,100"}
-!Wellness Retreat
+:: A4 Healing Foam [location act4 todo] {"position":"1740,650","size":"100,100"}
+!Healing Foam
 //Act 4//
 
 Reunion with Castella.
@@ -68,7 +68,7 @@ Reunion with Castella.
 
 !!Here
 * [[Castella|A4 Castella]]
-* [[Wellness Retreat Guru|A4 Wellness Retreat Guru]]
+* [[Soothira Waves|A4 Soothira Waves]]
 * [[Ranhuma|A4 Ranhuma]]
 
 [[Back to Act 4|Act 4]]
