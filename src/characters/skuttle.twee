@@ -1,8 +1,6 @@
 :: A4 Skuttle [character act4 todo char-Skuttle] {"position":"1870,410","size":"100,100"}
 <<meet "Skuttle">>
-//Act 4, District 5 Wastes//
-
-/* Bio: Paranoid former mail carrier (they/them) hiding in a bunker. Quest: collect thank-you letters from each district. Could unlock fast travel. */
+//Act 4, Umbryss Wastes//
 
 TODO: scene for Skuttle in Act 4.
 
@@ -11,12 +9,12 @@ TODO: scene for Skuttle in Act 4.
 * <<link "Lose trust (-10)" `passage()`>><<trust "Skuttle" -10>><</link>>
 
 [[Skuttle|Codex Skuttle]]
-[[Back to District 5 Wastes|A4 District 5 Wastes]]
+[[Back to Umbryss Wastes|A4 Umbryss Wastes]]
 
 
 :: Codex Skuttle [codex char-Skuttle] {"position":"2260,1490","size":"100,100"}
 !Skuttle
-''Where:'' District 5: Desert
+''Where:'' Umbryss Desert
 ''Appears in:'' [[Act 4|A4 Skuttle]]
 <<if $trust["Skuttle"] isnot undefined>>''Trust:'' <<print $trust["Skuttle"]>><</if>>
 ''Description:'' NPC - paranoid, jittery, fatalistic
@@ -31,19 +29,19 @@ TODO: scene for Skuttle in Act 4.
 
 ''Overview'' 
 
-Skuttle was the well-respected postal worker of the city, in the days before the Bleaching came. It was not just a job, it was their very essence and a responsibility that they were proud to hold. A member of no faction, Skuttle would traverse the city delivering messages, resources, gifts to each and every district, building up a knowledge of the City’s hidden tunnels and passageways. But as the bleaching disease descended, the messages they were to deliver turned to threats and misinformation. Skuttle was bleached themselves and quickly became poisoned with insecurity, paranoia and fear. As the bulwarks came up, the need for a mail service vanished and Skuttle retreated to the farthest reaches of District 5, to live alone as a paranoiac prepper in a makeshift shelter. Under constant stress and anxiety, Skuttle’s condition has worsened and they can no longer leave their shelter.
+Skuttle was the well-respected postal worker of the city, in the days before the Bleaching came. It was not just a job, it was their very essence and a responsibility that they were proud to hold. A member of no faction, Skuttle would traverse the city delivering messages, resources, gifts to each and every district, building up a knowledge of the City’s hidden tunnels and passageways. But as the Bleaching descended, the messages they were to deliver turned to threats and misinformation. Skuttle was bleached themselves and quickly became poisoned with insecurity, paranoia and fear. As the bulwarks came up, the need for a mail service vanished and Skuttle retreated to the farthest reaches of Umbryss, to live alone as a paranoiac prepper in a makeshift shelter. Under constant stress and anxiety, Skuttle’s condition has worsened and they can no longer leave their shelter.
 
 
 ''Relationships''
 
-''Aishui'' - When Aishui first arrived to Atlantis, Skuttle was the first person to help him settle. Using their knowledge of the city folk and layout, Skuttle helped Aishui to make his first connections and stay safe.
+''Aishui'' - When Aishui first arrived to Koralis, Skuttle was the first person to help him settle. Using their knowledge of the city folk and layout, Skuttle helped Aishui to make his first connections and stay safe.
 
 ''Other Relationships'' - Skuttle’s former relationships are evidenced by the letters found in each of the districts. Addressed to Skuttle, and thanking them for specific ways in which their deliveries have helped the citizens of the city, the letters are used to relieve Skuttle’s stress and bring them out of hiding.
 
 
 ''World Knowledge''
 
-Skuttle has a deep knowledge of the city folk and the structural layout of Atlantis, garnered through decades of physical experience delivering goods and mail.
+Skuttle has a deep knowledge of the city folk and the structural layout of Koralis, garnered through decades of physical experience delivering goods and mail.
 
 
 ''Goal and Obstacle''
@@ -55,7 +53,7 @@ Scattered around each district of the city, the Player can find hidden letters w
 
 ''Initial perception of the Player Character''
 
-Skuttle initially has  a very low trust score of the Player, in the same way that Skuttle has low trust score of everyone and everything. They are convinced that the only way to survive is by relying on yourself and nobody else. This trust score can be improved by completing Skuttle’s quest.
+Skuttle initially has a very low trust score of the Player, in the same way that Skuttle has low trust score of everyone and everything. They are convinced that the only way to survive is by relying on yourself and nobody else. This trust score can be improved by completing Skuttle’s quest.
 
 
 ''Vocal Profile:'' Skuttle has a high pitched voice delivered in erratic staccato.
@@ -82,15 +80,15 @@ Skuttle initially has  a very low trust score of the Player, in the same way tha
 /*Meet Skuttle in Act 4*/
 
 :: A4 Skuttle Talk [character act4 char-Skuttle] {"position":"440,1850","size":"100,100"}
-!District 5 Wastes
-//Act 5, Wastes//
+!Umbryss Wastes
+//Act 5, Umbryss//
 
 <<set _dlgWho to "Skuttle">><<set _dlgT to -0.7>>\
 <div id="dlg"><<include "A4 Skuttle Talk 1">></div>
 
 
 :: A4 Skuttle Talk 1 [dialogue act4 char-Skuttle] {"position":"570,1850","size":"100,100"}
-<<stage "You approach the tiny shack with caution. As you get closer you see the hodge-podge of corrugated iron, timber planks, rotted netting and discarded plastics from whihc this makeshift shelter has been assembled. As you reach out to touch the rusted metal exterior, a slat in the iron facade is yanked open with a metallic screech. A pair of eyes stare back intensely at you.">>
+<<stage "You approach the tiny shack with caution. As you get closer you see the hodge-podge of corrugated iron, timber planks, rotted netting and discarded plastics from which this makeshift shelter has been assembled. As you reach out to touch the rusted metal exterior, a slat in the iron facade is yanked open with a metallic screech. A pair of eyes stare back intensely at you.">>
 <<say "Skuttle" "Stop right there!" "commanding">>
 <<stage "You flinch back, and do as the nasal voice commands.">>
 <<say "Skuttle" "Who sent you!?">>
@@ -117,7 +115,7 @@ Skuttle initially has  a very low trust score of the Player, in the same way tha
 
 :: A4 Skuttle Talk 2b [dialogue act4 char-Skuttle] {"position":"570,1850","size":"100,100"}
 <<say "Skuttle" "HA! That's a good one! What business would the Oceanography Council have sending someone down here?">>
-<<stage "It's a fair question, one whose answer seems to get more elusive the more  you discover about this city.">>
+<<stage "It's a fair question, one whose answer seems to get more elusive the more you discover about this city.">>
 <<say "Skuttle" "Ok, so we've established you're a no good liar. But try to answer this one honestly: Were you followed!? Spotted!? Clocked!? Trailed!? Stalked!? Spied!? Seen in situ!? Sent by THEM!???" "frantic">>
 <<stage "You struggle to remember. It's been such a long and exhausting journey so far.">>
 <<choices>>
@@ -168,7 +166,7 @@ Skuttle initially has  a very low trust score of the Player, in the same way tha
 <div class="dlg-line" @style="'animation-delay:' + _dlgT + 's'">\
 //Conversation over. Skuttle's trust is now <<print $trust["Skuttle"]>>.//
 [[Talk to Skuttle again|A3 Skuttle Talk]]
-[[Back to District 5 Wastes|A3 District 5 Wastes]]
+[[Back to Umbryss Wastes|A3 Umbryss Wastes]]
 [[Back to Act 4|Act 4]]
 </div>
 
@@ -188,7 +186,7 @@ Skuttle initially has  a very low trust score of the Player, in the same way tha
 <div class="dlg-line" @style="'animation-delay:' + _dlgT + 's'">\
 //Conversation over. Skuttle's trust is now <<print $trust["Skuttle"]>>.//
 [[Talk to Skuttle again|A4 Skuttle Talk]]
-[[Back to District 5 Wastes|A4 District 5 Wastes]]
+[[Back to Umbryss Wastes|A4 Umbryss Wastes]]
 [[Back to Act 4|Act 4]]
 </div>
 
