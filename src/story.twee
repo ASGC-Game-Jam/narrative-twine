@@ -1,5 +1,5 @@
 :: StoryTitle
-Atlantis Acts Scaffold
+Koralis Acts Scaffold
 
 :: StoryData
 {
@@ -170,9 +170,9 @@ $(document).one("pointerdown keydown", function () {
 
 :: Start {"position":"50,170","size":"100,100"}
 <img class="art" src="img/title-bg.jpg" alt="Project Atlantis title art">
-!Atlantis: District Simulation (scaffold)
+!Koralis: District Simulation (scaffold)
 
-Atlantis is sealing itself off district by district as the Bleaching spreads. The Oceanography Council has sent you down to find their missing contact, Sir Richard Black.
+Koralis is sealing itself off district by district as the Bleaching spreads. The Oceanography Council has sent you down to find their missing contact, Sir Richard Black.
 
 This file is scaffolding. Each act has a hub, each hub links to its locations, and each location links to the characters who appear there. Passages tagged `todo` need writing.
 
@@ -202,30 +202,30 @@ TODO: confirm district numbering. Several bios use "slums", "mid-level" and "wea
 :: Codex [codex] {"position":"2260,170","size":"100,100"}
 !Character Codex
 
-* [[MC|Codex MC]]
-* [[Sir Richard Black|Codex Sir Richard Black]]
-* [[Seayssal|Codex Seayssal]]
-* [[King Lareas Refidal|Codex King Lareas Refidal]]
-* [[Aishui|Codex Aishui]]
-* [[Castella|Codex Castella]]
-* [[Serena Waves|Codex Serena Waves]]
-* [[Dr. Longshore|Codex Dr. Longshore]]
-* [[Sabelle|Codex Sabelle]]
-* [[Omelia|Codex Omelia]]
-* [[Polyp|Codex Polyp]]
-* [[Pearl|Codex Pearl]]
-* [[Dench|Codex Dench]]
-* [[Angler|Codex Angler]]
-* [[Gerold Granite|Codex Gerold Granite]]
-* [[Eelis|Codex Eelis]]
-* [[Gumboh|Codex Gumboh]]
-* [[Willun|Codex Willun]]
 * [[Abol|Codex Abol]]
-* [[Silik|Codex Silik]]
-* [[Skuttle|Codex Skuttle]]
-* [[Wellness Retreat Guru|Codex Wellness Retreat Guru]]
-* [[Ranhuma|Codex Ranhuma]]
+* [[Aishui|Codex Aishui]]
+* [[Angler|Codex Angler]]
+* [[Castella|Codex Castella]]
+* [[Dench|Codex Dench]]
+* [[Dr. Longshore|Codex Dr. Longshore]]
+* [[Eelis|Codex Eelis]]
 * [[Elvira|Codex Elvira]]
+* [[Gerold Granite|Codex Gerold Granite]]
+* [[Gumboh|Codex Gumboh]]
+* [[King Lareas Refidal|Codex King Lareas Refidal]]
+* [[MC|Codex MC]]
+* [[Omelia|Codex Omelia]]
+* [[Pearl|Codex Pearl]]
+* [[Polyp|Codex Polyp]]
+* [[Ranhuma|Codex Ranhuma]]
+* [[Sabelle|Codex Sabelle]]
+* [[Seayssal|Codex Seayssal]]
+* [[Serena Waves|Codex Serena Waves]]
+* [[Silik|Codex Silik]]
+* [[Sir Richard Black|Codex Sir Richard Black]]
+* [[Skuttle|Codex Skuttle]]
+* [[Soothira Waves|Codex Soothira Waves]]
+* [[Willun|Codex Willun]]
 
 <<return>>
 
