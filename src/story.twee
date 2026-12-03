@@ -186,12 +186,12 @@ This file is scaffolding. Each act has a hub, each hub links to its locations, a
 :: Districts [map todo] {"position":"180,170","size":"100,100"}
 !Districts
 
-* ''District 1'': the palace and the scientists. King Lareas, Serena Waves, the virologist.
-* ''District 2'': Aishui's approach. (Ranhuma's bio also places him here.)
-* ''District 3'': the Golden Oyster, Pearl's store, the slums (Gumboh, Eelis, Sabelle).
-* ''District 4'': mid-level district; the brothers' workshop.
-* ''District 5'': the desert; Skuttle's bunker, Silik, the Wellness Retreat, the final confrontation.
-* ''The Hook'': the cave where the leviathan is first seen.
+* ''Luxial'': the palace and the scientists. King Lareas, Serena Waves, Dr. Longshore.
+* ''Ryman'': Aishui's approach. (Ranhuma's bio also places him here.)
+* ''Thresan'': the Golden Oyster, Pearl's store, the slums (Gumboh, Eelis, Sabelle).
+* ''Diyon'': mid-level district; the brothers' workshop.
+* ''Umbryss'': the desert; Skuttle's bunker, Silik, Healing Foam, the final confrontation.
+* ''The Hook'': the cave where Seayssal is first seen.
 * ''The Wilds'': outside the bulwarks; research station, Sabelle's Power Washer.
 
 TODO: confirm district numbering. Several bios use "slums", "mid-level" and "wealthy region" instead of numbers.
