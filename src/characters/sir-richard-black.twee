@@ -1,8 +1,6 @@
 :: A3 Sir Richard Black [character act3 todo char-SirRichardBlack] {"position":"1480,290","size":"100,100"}
 <<meet "Sir Richard Black">>
-//Act 3, Wilds Research Station//
-
-/* Bio: Brilliant, paranoid, paternal. 55-year-old knighted human explorer who discovered Atlantis. Believes the leviathan causes the Bleaching and will kill a god to stop it. Carries James's brass compass. */
+//Act 3, The Wilds Research Station//
 
 TODO: scene for Sir Richard Black in Act 3.
 
@@ -11,14 +9,12 @@ TODO: scene for Sir Richard Black in Act 3.
 * <<link "Lose trust (-10)" `passage()`>><<trust "Sir Richard Black" -10>><</link>>
 
 [[Sir Richard Black|Codex Sir Richard Black]]
-[[Back to Wilds Research Station|A3 Wilds Research Station]]
+[[Back to The Wilds Research Station|A3 The Wilds Research Station]]
 
 
 :: A4 Sir Richard Black [character act4 todo char-SirRichardBlack] {"position":"1870,1010","size":"100,100"}
 <<meet "Sir Richard Black">>
 //Act 4, Final Confrontation//
-
-/* Bio: Brilliant, paranoid, paternal. 55-year-old knighted human explorer who discovered Atlantis. Believes the leviathan causes the Bleaching and will kill a god to stop it. Carries James's brass compass. */
 
 TODO: scene for Sir Richard Black in Act 4.
 
@@ -29,10 +25,9 @@ TODO: scene for Sir Richard Black in Act 4.
 [[Sir Richard Black|Codex Sir Richard Black]]
 [[Back to Final Confrontation|A4 Final Confrontation]]
 
-
 :: Codex Sir Richard Black [codex char-SirRichardBlack] {"position":"2390,290","size":"100,100"}
 !Sir Richard Black
-''Where:'' Near the city entrance; final boss in District 5
+''Where:'' Near the city entrance; final boss in Umbryss
 ''Appears in:'' [[Act 3|A3 Sir Richard Black]], [[Act 4|A4 Sir Richard Black]]
 <<if $trust["Sir Richard Black"] isnot undefined>>''Trust:'' <<print $trust["Sir Richard Black"]>><</if>>
 
@@ -48,39 +43,38 @@ TODO: scene for Sir Richard Black in Act 4.
 
 ''Origin:'' Human
 
-''Occupation:'' Nautical explorer and Contact for the Oceanography council 
+''Occupation:'' Nautical explorer and Contact for the Oceanography Council 
 
 
-''Faction:'' Black is a human with connection to the Oceanography council, along with contact at some point with every faction in the civilization, something he made a point of doing.
+''Faction:'' Black is a human with connection to the Oceanography Council, along with contact at some point with every faction in the civilization, something he made a point of doing.
 
 
 ''Physical Description:'' Sir Richard Black is a visually gruff character, broad shouldered, chiseled, with a large and bushy Hungarian handlebar mustache that covers his mouth. Masculine in body type, and caucasian. His brown short hair is combed neatly to the side and full. He takes care of himself, as control is important to him and that is something easily controlled. 
-	Even for his age, he is physically fit. He dresses in a utilitarian manner, focusing on function over form. This probably has him in his own diving suit most of the time depending on the layout of the underwater city. He is closed off and usually keeps his arms crossed to represent that. The way he often holds himself in relation to others is thoughtful. His eyebrows are furrowed in thought more often than not.
+	Even for his age, he is physically fit. He dresses in a utilitarian manner, focusing on function over form. This probably has him in his own diving suit most of the time depending on the layout of Koralis. He is closed off and usually keeps his arms crossed to represent that. The way he often holds himself in relation to others is thoughtful. His eyebrows are furrowed in thought more often than not.
 	The vibe he puts out is the thoughtful giant, gentle with one hand and protectively harsh with the other.
 
  
-''Overview:'' Sir Richard Black is a knighted and celebrated scientist among scientists in the expeditionary ocean exploration community. Having led dozens of submarine missions in his youth, he was the first to discover, along with his crew, the underwater civilization. He never returned from that voyage, electing to stay with the civilization. Sir Black recognized the importance of the connection between humans and these new peoples, and decided to establish as the contact for humanity there and then in coordination with the oceanography council. He had good relations with nearly every faction, being a kind and engaging person. Similarly, he was nothing but cooperative with the council and never gave them cause for concern or a reason to doubt his abilities as contact and researcher. 
-	Working with the underwater civilization was, ultimately, his life dream come true and the peak of his ambitions at that point in his life. He is one of the strongest voices that humanity cannot be trusted with the knowledge of the underwater civilization, and they must be protected by the council.
-	When the Bleaching disease began cropping up, Sir Richard Black first took it upon himself to try to manage the situation and figure out what was going on. He comes to believe that the leviathan is responsible, as is. 
+''Overview:'' Sir Richard Black is a knighted and celebrated scientist among scientists in the expeditionary ocean exploration community. Having led dozens of submarine missions in his youth, he was the first to discover, along with his crew, Koralis. He never returned from that voyage, electing to stay with the civilization. Sir Black recognized the importance of the connection between humans and these new peoples, and decided to establish as the contact for humanity there and then in coordination with the Oceanography Council. He had good relations with nearly every faction, being a kind and engaging person. Similarly, he was nothing but cooperative with the council and never gave them cause for concern or a reason to doubt his abilities as contact and researcher. 
+	Working with the Koraleans was, ultimately, his life dream come true and the peak of his ambitions at that point in his life. He is one of the strongest voices that humanity cannot be trusted with the knowledge of Koralis, and they must be protected by the council.
+	When the Bleaching began cropping up, Sir Richard Black first took it upon himself to try to manage the situation and figure out what was going on. He comes to believe that Seayssal is responsible, as is. 
 
- He pulled back from the factions after the king rejected all reason that Richard presented, interacting with only a select few, mostly others that are trying to save the city, still trying to find answers and protect the underwater people.
+ He pulled back from the factions after the king rejected all reason that Richard presented, interacting with only a select few, mostly others that are trying to save the city, still trying to find answers and protect Koraleans.
 
-	Additionally, he cut contact with the oceanography council believing that there is a corrupt faction that has expededited the bleaching by not taking things seriously on purpose.
-	He carries with him his diving gear and a single heirloom that brings him good luck. It is a small brass orb with a clear upperhalf that shows the internal gyrocompass that points true north. He stares at it when alone and not wanting to be lost in his own thoughts. It was a gift from his late husband that died before he found the underwater civilization in a submarine mission gone wrong. It has engraved on the brass bottom: “EQUUS CALIDUS ANIMIS”. The brass compass also has a heating element in it that warms the hands when held tightly.
+	Additionally, he cut contact with the Oceanography Council believing that there is a corrupt faction that has expededited the bleaching by not taking things seriously on purpose.
+	He carries with him his diving gear and a single heirloom that brings him good luck. It is a small brass orb with a clear upperhalf that shows the internal gyrocompass that points true north. He stares at it when alone and not wanting to be lost in his own thoughts. It was a gift from his late husband that died before he found Koralis in a submarine mission gone wrong. It has engraved on the brass bottom: “EQUUS CALIDUS ANIMIS”. The brass compass also has a heating element in it that warms the hands when held tightly.
 	Richard Black thinks of the civilization as his adopted children in a sense, like he has taken on their responsibility as guardian and is internally utterly terrified of powerlessly losing them in the same way as he did his husband. This can drive his paranoia to the point that he becomes distrustful in everyone but himself. “He had said the submarine mission was a bad idea, if only his late husband had listened, they would be in the city together. Everyone just needs to listen to him.”
 	Nobody is listening, so he has to do it himself.
 
 ''Relationships:'' • Dead husband that passed away in an exploration submarine mission years ago. His name was James. Richard holds a lot of regret in not exercising authority at the time and stopping the mission he had a bad feeling about, but James had convinced him it would be fine at the time.
-• Oceanography council as the contact for humanity with the underwater city. 
-• Doctor Castella (An NPC with a different bio). She is his remaining major point of contact with the underwater civilization’s people and source of information for current events and bleaching plague progress outside of his own investigations. Richard views her as a daughter even if he can’t admit it to himself, out loud or inside his heart. Part of the reason Castella has such open reign to move around the city is the knowledge that getting in her way invites the ire of Sir Richard Black
-The main character is a close friend after years of contact with each other through the reports. Richard Black believes that the MC is just as much to blame as the rest of the oceanography council for things getting as terribly far as they are.
+• Oceanography Council as the contact for humanity with Koralis. 
+• Doctor Castella (An NPC with a different bio). She is his remaining major point of contact with the Koralis' people and source of information for current events and Bleaching progress outside of his own investigations. Richard views her as a daughter even if he can’t admit it to himself, out loud or inside his heart. Part of the reason Castella has such open reign to move around the city is the knowledge that getting in her way invites the ire of Sir Richard Black.
+The main character is a close friend after years of contact with each other through the reports. Richard Black believes that the MC is just as much to blame as the rest of the Oceanography Council for things getting as terribly far as they are.
 
-''World Knowledge:'' 	Richard is extremely well informed about the world around him. Not only was a highly educated scientist in the human world, but he keeps his ear to the ground and digs for information in the underwater world as much as he possibly can. He is a well of information though there are plenty of mysteries he can’t untangle (as is the role of the PC) 
+''World Knowledge:'' Richard is extremely well informed about the world around him. Not only was a highly educated scientist in the human world, but he keeps his ear to the ground and digs for information in Koralis as much as he possibly can. He is a well of information though there are plenty of mysteries he can’t untangle (as is the role of the MC). 
  
+''Goal & Obstacle:''  Richard’s main goal is to foster the growth and prosperity of Koralis while learning and recording everything that he can about their culture and history. The Bleaching is an existential threat to that goal. He is willing to do whatever it takes to protect Koraleans and their home, even if it means betraying their beliefs and killing their god.
 
-''Goal & Obstacle:''  Richard’s main goal is to foster the growth and prosperity of the underwater civilization while learning and recording everything that he can about their culture and history. The bleaching disease is an existential threat to that goal. He is willing to do whatever it takes to protect the underwater species and their home, even if it means betraying their beliefs and killing their god.
-
-''Initial Perception of the Player Character:'' The player character is a close friend that Richard Black wants to believe in but can’t bring himself to consciously do so because he suspects that the player character might be implicated in the possible corruption of the oceanography council.
+''Initial Perception of the Player Character:'' The player character is a close friend that Richard Black wants to believe in but can’t bring himself to consciously do so because he suspects that the player character might be implicated in the possible corruption of the Oceanography Council.
 
 ''Vocal Qualities:'' 1. Deep voice, controlled in a lower energy sense. Gruff is the best way to describe it. Lots of thoughtful “Hmmm”’s.
 2. Richard speaks with a large and educated vocabulary, but doesn’t speak any more than he needs to. He doesn’t speak like a caveman, but he won’t go into anything resembling a stereotypical scientist rant.
@@ -102,7 +96,7 @@ I know what I’m doing, I always know what I’m doing. Think for once in your 
 (Apologetic) 
 You were right.
 
-[PC]
+[MC]
 What? I suspect I misheard you.
 
 [Richard Black]
@@ -111,27 +105,25 @@ I suspect you might have, I’m not repeating myself.
 
 [Richard Black] 
 (Excited) 
-This is brilliant… it changes the very foundations of every theory we have. We’ll have to start over with these findings. Where did you get this!?
+This is brilliant…it changes the very foundations of every theory we have. We’ll have to start over with these findings. Where did you get this!?
 —
 
 [Richard Black] 
 (Supportive) 
-Kid… There isn’t a thing you can’t accomplish if you try. I promise you, I would be the first to make sure you knew if you’d fail.
+Kid…There isn’t a thing you can’t accomplish if you try. I promise you, I would be the first to make sure you knew if you’d fail.
 —
 
 [Richard Black] 
 (Vulnerable) 
-Time… I need some time to think all of this over. Leave, plea
-
+Time…I need some time to think all of this over. Leave, please.
 
 [[Back to Codex|Codex]]
-
 
 /*Meet Sir Richard Black in Act 3*/
 
 :: A3 Richard Black Talk [character act3 char-Richard Black] {"position":"440,1850","size":"100,100"}
-!Wilds Research Station
-//Act 3, Wilds Research Station//
+!The Wilds Research Station
+//Act 3, The Wilds Research Station//
 
 <<set _dlgWho to "Richard Black">><<set _dlgT to -0.7>>\
 <div id="dlg"><<include "A3 Richard Black Talk 1">></div>
@@ -176,18 +168,18 @@ Time… I need some time to think all of this over. Leave, plea
 <<stage "Sir Richard lets out a chuckle, dripping with venom.">>
 <<say "Richard Black" "Well, you're only half lying, at least. I have no doubt they sent you to find me." "acerbic">>
 <<stage "Sir Richard works his way around the edge of the Research Station, never taking his gaze from you. You mirror his movements in the opposite direction, not wanting him to get too close.">>
-<<say "Richard Black" "Find me and stop me from exposing the truth! All the shady backroom deals. Our world's relentless pursuit of coral-tech. The endless pollution, disregarded in the name of progress. The profits, gouged out from a dying world. A world that you never truly cared about. Not like me. Not like..." "grave">>
+<<say "Richard Black" "Find me and stop me from exposing the truth! All the shady backroom deals. Our world's relentless pursuit of Acrotech. The endless pollution, disregarded in the name of progress. The profits, gouged out from a dying world. A world that you never truly cared about. Not like me. Not like..." "grave">>
 <<stage "Sir Richard catches something in the Research Station viewport. A wry smile spreads imperceptibly at the base of his moustache.">>
-<<stage "You turn to look out of the viewport and see the looming figure of Seayssal gliding back towards the expansive window. Their eye peers in at you and all you can feel is sadness and hurt.">>
+<<stage "You turn to look out of the viewport and see the looming figure of Seayssal gliding back towards the expansive window. Its eye peers in at you and all you can feel is sadness and hurt.">>
 <<say "Richard Black" "You know, I hold no hatred toward this beautiful creature. If our roles were reversed I would do the same. Curse this land of greed and destruction. Bleach it clean and start again." "softening">>
-<<stage "All at once, Sir Richard leaps to his right, grasping the controls of a modified coraltech console. With the flick of a few switches, the console has hummed into life.">>
+<<stage "All at once, Sir Richard leaps to his right, grasping the controls of a modified Acrotech console. With the flick of a few switches, the console has hummed into life.">>
 <<say "Richard Black" "But I can't let it destroy what we have built." "blunt">>
 <<stage "Sir Richard yanks the large coral lever to the left and the whole Research Station begins to rumble. Outside of the viewport you see a gigantic coral dish turning towards Seayssal.">>
 <<say "Richard Black" "It's right, we do need to change. We do need to expose the corruption and contamination. But we need more time.">>
 <<stage "The dish locks into place with a crunch. The Research Station becomes still, once more. Sir Richard's gloved hand hovers over a large button.">>
 <<say "Richard Black" "Brace yourself!" "commanding">>
 <<stage "All too late you realise what is about to happen. You lunge forwards towards Sir Richard, but his hand comes down.">>
-<<stage "An apocalyptic boom resonates from the dish, sending you flying across the research station. You hear Seayssal let out an aguished wail that resonates throughout the ocean.">>
+<<stage "An apocalyptic boom resonates from the dish, sending you flying across the research station. You hear Seayssal let out an anguished wail that resonates throughout the ocean.">>
 <<stage "With ringing in your ears, you pull yourself from the debris of scattered papers, spattered chemicals, shattered glass. You look across the Research Station and see Sir Richard moving the dish into position for another blow. He lingers over the button.">>
 <<say "Richard Black" "Sorry, old friend." "compassionate">>
 <<stage "You can't let this happen. You sprint accross the room, aiming directly at Sir Richard's flank.">>
@@ -202,20 +194,20 @@ Time… I need some time to think all of this over. Leave, plea
 <<say "Richard Black" "On the contrary! I have never seen so clearly!" "defiant">>
 <<stage "Sir Richard works his way around the edge of the Research Station, never taking his gaze from you. You mirror his movements in the opposite direction, shuffling through the broken glass to maintain your space.">>
 <<say "Richard Black" "And where is your mind in all this?" "accusatory">>
-<<say "Richard Black" "Lost in the shady backroom deals. The old world's relentless pursuit of coral-tech. The endless pollution, disregarded in the name of progress. That is the world that your precious Council seeks to protect! Mine is the world of nature! Ecology! Culture! And if you don't understand by now, I will do anything in my power to save this world." "grave">>
+<<say "Richard Black" "Lost in the shady backroom deals. The old world's relentless pursuit of Acrotech. The endless pollution, disregarded in the name of progress. That is the world that your precious Council seeks to protect! Mine is the world of nature! Ecology! Culture! And if you don't understand by now, I will do anything in my power to save this world." "grave">>
 <<stage "Sir Richard catches something in the Research Station viewport. A wry smile spreads imperceptibly at the base of his moustache.">>
 <<stage "You turn to look out of the viewport and see the looming figure of Seayssal gliding back towards the expansive window.">>
 <<say "Richard Black" "Yes, my mind is clear. I shall do what must be done." "growling">>
-<<stage "Seayssal peers in at you with one of their vast eyes, and all you can feel is sadness and hurt.">>
+<<stage "Seayssal peers in at you with one of its vast eyes, and all you can feel is sadness and hurt.">>
 <<say "Richard Black" "You know, I don't blame it. Why not curse this land of greed and destruction. Bleach it clean and start again." "hardening">>
-<<stage "All at once, Sir Richard leaps to his right, grasping the controls of a modified coraltech console. With the flick of a few switches, the console has hummed into life.">>
+<<stage "All at once, Sir Richard leaps to his right, grasping the controls of a modified Acrotech console. With the flick of a few switches, the console has hummed into life.">>
 <<say "Richard Black" "But I can't let it destroy what we have built." "blunt">>
 <<stage "Sir Richard yanks the large coral lever to the left and the whole Research Station begins to rumble. Outside of the viewport you see a gigantic coral dish turning towards Seayssal.">>
 <<say "Richard Black" "It's right, we do need to change. We do need to expose the corruption and contamination. But not like this.">>
 <<stage "The dish locks into place with a crunch. The Research Station becomes still, once more. Sir Richard's gloved hand hovers over a large button.">>
 <<say "Richard Black" "This bleaching ends now!" "booming">>
 <<stage "All too late you realise what is about to happen. You lunge forwards towards Sir Richard, but his hand comes down.">>
-<<stage "An apocalyptic boom resonates from the dish, sending you flying across the research station. You hear Seayssal let out an aguished wail that resonates throughout the ocean.">>
+<<stage "An apocalyptic boom resonates from the dish, sending you flying across the research station. You hear Seayssal let out an anguished wail that resonates throughout the ocean.">>
 <<stage "With ringing in your ears, you pull yourself from the debris of scattered papers, spattered chemicals, shattered glass. You look across the Research Station and see Sir Richard moving the dish into position for another blow. He lingers over the button.">>
 <<say "Richard Black" "I'm sorry." "compassionate">>
 <<stage "You can't let this happen. You sprint accross the room, aiming directly at Sir Richard's flank.">>
@@ -229,20 +221,20 @@ Time… I need some time to think all of this over. Leave, plea
 <<stage "Sir Richard lets out a raspy scoff.">>
 <<say "Richard Black" "I have no doubt they sent you to find me! But you stand on the side of corruption and I will never stand with you again!" "bitter">>
 <<stage "Sir Richard works his way around the edge of the Research Station, never taking his gaze from you. You mirror his movements in the opposite direction, shuffling through the broken glass to maintain your space.">>
-<<say "Richard Black" "All the shady backroom deals. The old world's relentless pursuit of coral-tech. The endless pollution, disregarded in the name of progress. That's your world! Mine is the world of nature! Ecology! Culture! And if you don't understand by now, I will do anything in my power to save this world." "grave">>
+<<say "Richard Black" "All the shady backroom deals. The old world's relentless pursuit of Acrotech. The endless pollution, disregarded in the name of progress. That's your world! Mine is the world of nature! Ecology! Culture! And if you don't understand by now, I will do anything in my power to save this world." "grave">>
 <<stage "Sir Richard catches something in the Research Station viewport. A wry smile spreads imperceptibly at the base of his moustache.">>
 <<stage "You turn to look out of the viewport and see the looming figure of Seayssal gliding back towards the expansive window.">>
 <<say "Richard Black" "I shall do what must be done. No matter how hard it may be..." "earnest">>
-<<stage "Seayssal peers in at you with one of their vast eyes, and all you can feel is sadness and hurt.">>
+<<stage "Seayssal peers in at you with one of its vast eyes, and all you can feel is sadness and hurt.">>
 <<say "Richard Black" "You know, I don't blame it. Why not curse this land of greed and destruction. Bleach it clean and start again." "hardening">>
-<<stage "All at once, Sir Richard leaps to his right, grasping the controls of a modified coraltech console. With the flick of a few switches, the console has hummed into life.">>
+<<stage "All at once, Sir Richard leaps to his right, grasping the controls of a modified Acrotech console. With the flick of a few switches, the console has hummed into life.">>
 <<say "Richard Black" "But I can't let it destroy what we have built." "blunt">>
 <<stage "Sir Richard yanks the large coral lever to the left and the whole Research Station begins to rumble. Outside of the viewport you see a gigantic coral dish turning towards Seayssal.">>
 <<say "Richard Black" "It's right, we do need to change. To expose the corruption and contamination. But not like this.">>
 <<stage "The dish locks into place with a crunch. The Research Station becomes still, once more. Sir Richard's gloved hand hovers over a large button.">>
-<<say "Richard Black" "This bleaching ends now, beast!" "booming">>
+<<say "Richard Black" "This Bleaching ends now, beast!" "booming">>
 <<stage "All too late you realise what is about to happen. You lunge forwards towards Sir Richard, but his hand comes down.">>
-<<stage "An apocalyptic boom resonates from the dish, sending you flying across the research station. You hear Seayssal let out an aguished wail that resonates throughout the ocean.">>
+<<stage "An apocalyptic boom resonates from the dish, sending you flying across the research station. You hear Seayssal let out an anguished wail that resonates throughout the ocean.">>
 <<stage "With ringing in your ears, you pull yourself from the debris of scattered papers, spattered chemicals, shattered glass. You look across the Research Station and see Sir Richard moving the dish into position for another blow. He lingers over the button.">>
 <<say "Richard Black" "I'm sorry." "compassionate">>
 <<stage "You can't let this happen. You sprint accross the room, aiming directly at Sir Richard's flank.">>
@@ -257,20 +249,20 @@ Time… I need some time to think all of this over. Leave, plea
 <<say "Richard Black" "Such impudence!" "fury">>
 <<stage "Sir Richard storms around the edge of the Research Station, never taking his gaze from you. You mirror scurry back in the opposite direction, trampling through the broken glass to maintain a safe distance.">>
 <<say "Richard Black" "To be tarred as a madman, in the world of the insane!" "accusatory">>
-<<say "Richard Black" "A world of shady backroom deals. The relentless pursuit of coral-tech. Endless pollution, overlooked in the name of progress. That is the world of you and your precious Council! Mine is the world of nature! Ecology! Culture! And by being willing to do anything in my power to save this world... well, to someone as spineless as you, it must appear insane!" "indignant">>
+<<say "Richard Black" "A world of shady backroom deals. The relentless pursuit of Acrotech. Endless pollution, overlooked in the name of progress. That is the world of you and your precious Council! Mine is the world of nature! Ecology! Culture! And by being willing to do anything in my power to save this world... well, to someone as spineless as you, it must appear insane!" "indignant">>
 <<stage "Sir Richard catches something in the Research Station viewport. A look of intense focus washes over his craggy features.">>
 <<stage "You turn to look out of the viewport and see the looming figure of Seayssal gliding back towards the expansive window.">>
 <<say "Richard Black" "My mind has never been more clear. I shall do what must be done." "growling">>
-<<stage "Seayssal peers in at you with one of their vast eyes, and all you can feel is fear.">>
+<<stage "Seayssal peers in at you with one of its vast eyes, and all you can feel is fear.">>
 <<say "Richard Black" "Sometimes I long to switch places with the beast. That I could be the one cursing this land for its sins. Bleaching it clean and then starting again!" "manic">>
-<<stage "All at once, Sir Richard leaps to his right, grasping the controls of a modified coraltech console. With the flick of a few switches, the console has hummed into life.">>
+<<stage "All at once, Sir Richard leaps to his right, grasping the controls of a modified Acrotech console. With the flick of a few switches, the console has hummed into life.">>
 <<say "Richard Black" "But I can't let it destroy what I have built, here." "fearful">>
 <<stage "Sir Richard yanks the large coral lever to the left and the whole Research Station begins to rumble. Outside of the viewport you see a gigantic coral dish turning towards Seayssal.">>
 <<say "Richard Black" "We do need to change! To expose the corruption and contamination! But this is not the way!">>
 <<stage "The dish locks into place with a crunch. The Research Station becomes still, once more. Sir Richard's gloved hand hovers over a large button.">>
-<<say "Richard Black" "Beast! Your bleaching days are through!" "booming">>
+<<say "Richard Black" "Beast! Your Bleaching days are through!" "booming">>
 <<stage "All too late you realise what is about to happen. You lunge forwards towards Sir Richard, but his hand comes down.">>
-<<stage "An apocalyptic boom resonates from the dish, sending you flying across the research station. You hear Seayssal let out an aguished wail that resonates throughout the ocean.">>
+<<stage "An apocalyptic boom resonates from the dish, sending you flying across the research station. You hear Seayssal let out an anguished wail that resonates throughout the ocean.">>
 <<stage "With ringing in your ears, you pull yourself from the debris of scattered papers, spattered chemicals, shattered glass. You look across the Research Station and see Sir Richard moving the dish into position for another blow. He lingers over the button.">>
 <<say "Richard Black" "This ends, now!" "assertive">>
 <<stage "You can't let this happen. You sprint accross the room, aiming directly at Sir Richard's flank.">>
@@ -285,7 +277,7 @@ Time… I need some time to think all of this over. Leave, plea
 <<say "Richard Black" "What?" "perplexed">>
 <<stage "Sir Richard pulls out a small brass orb, with an embedded gyrocompass. He holds it tenderly as he stares down into it.">>
 <<choices>>
-<<reply "Seayssal has nothing to do with the bleaching! You're killing an innocent being!" "A3 Richard Black Talk 4b">>
+<<reply "Seayssal has nothing to do with the Bleaching! You're killing an innocent being!" "A3 Richard Black Talk 4b">>
 <</choices>>
 
 
@@ -306,6 +298,6 @@ Time… I need some time to think all of this over. Leave, plea
 <div class="dlg-line" @style="'animation-delay:' + _dlgT + 's'">\
 //Conversation over. Sir Richard Black's trust is now <<print $trust["Skuttle"]>>.//
 [[Talk to Sir Richard Black again|A3 Richard Black Talk]]
-[[Back to Wilds Research Station|A3 Wilds Research Station]]
+[[Back to The Wilds Research Station|A3 The Wilds Research Station]]
 [[Back to Act 3|Act 3]]
 </div>
