@@ -2,8 +2,6 @@
 <<meet "Sabelle">>
 //Act 2, The Wilds Workshop//
 
-/* Bio: Industrious, ingenious, eager 20-year-old inventor (they/them) from the slums with goggles and a homemade gauntlet. Built Seayssal's tail fin. */
-
 TODO: More dialogue options and trust settings for Sabelle scene in Act 2.
 
 /* TODO: dialogue branches */
@@ -13,12 +11,9 @@ TODO: More dialogue options and trust settings for Sabelle scene in Act 2.
 [[Sabelle|Codex Sabelle]]
 [[Back to The Wilds Workshop|A2 The Wilds Workshop]]
 
-
 :: A4 Sabelle [character act4 todo char-Sabelle] {"position":"1870,530","size":"100,100"}
 <<meet "Sabelle">>
 //Act 4, Sabelle's Forge//
-
-/* Bio: Industrious, ingenious, eager 20-year-old inventor (they/them) from the slums with goggles and a homemade gauntlet. Built Seayssal's tail fin. */
 
 TODO: scene for Sabelle in Act 4.
 
@@ -28,7 +23,6 @@ TODO: scene for Sabelle in Act 4.
 
 [[Sabelle|Codex Sabelle]]
 [[Back to Sabelle's Forge|A4 Sabelle's Forge]]
-
 
 :: Codex Sabelle [codex char-Sabelle] {"position":"2260,770","size":"100,100"}
 !Sabelle
@@ -42,13 +36,13 @@ TODO: scene for Sabelle in Act 4.
 
 ''Gender:'' Non-binary (they/them)
 
-''Origin:'' Atlantean
+''Origin:'' Koralean
 
 ''Occupation:'' Inventor 
 
 ''Faction:'' Though Sabelle has tried to join inventor guilds, they haven’t had success yet.
 
-''Resides:'' District 4.
+''Resides:'' Diyon.
 
 ''Physical description:''
 
@@ -57,7 +51,7 @@ They have a bit of a “rogue-ish” behaviour, usually hunched when idle or wor
 
 ''Overview:''
 
-A young Atlantean from the poorer regions, Sabelle dreams of becoming an inventor like the ones whose creations have inspired wonder in them. Refused by mentors due to their social status and young age, and unable to pay for proper equipment, they scavenge for parts they can use to assemble their own tools and ingredients for their various experiments. It's during one of these expeditions that Sabelle finds an uncommon source of power.
+A young Koralean from the poorer regions, Sabelle dreams of becoming an inventor like the ones whose creations have inspired wonder in them. Refused by mentors due to their social status and young age, and unable to pay for proper equipment, they scavenge for parts they can use to assemble their own tools and ingredients for their various experiments. It's during one of these expeditions that Sabelle finds an uncommon source of power.
 
 Sabelle’s wish to create comes from two places: they wish to make life easier, especially for people like their family, and to be remembered for their inventions; to make a difference. These two desires can sometimes conflict and contradict one another, especially once Sabelle gets invested in a line of investigation. They’ll make excuses for themselves, claiming it’s for the best for everyone, but in truth, they’re chasing their personal dreams.
 
@@ -74,7 +68,7 @@ Sabelle didn’t have the chance for in-depth study or consistent schooling, so 
 They’re curious about the world beyond their city, and they know there are more civilisations out there, thanks to Captain Acropora, but they don’t know anything about this world.
 
 ''Goal & Obstacle:''
-Sabelle wants to invent something so unique and brilliant that it will make them one of the most renowned inventors in the history of their people. But… they don’t know yet what this marvellous invention could be, so they keep scouring for parts andassembling different gears and pieces, hoping to find that spark of inspiration that will lead them towards greatness. When the plague begins, that inspiration comes: they want to be the one who will cure everyone [and, pending plot/world-building decisions, perhaps the one to harness the power of the eldritch being, which might not cure people but also make them stronger].
+Sabelle wants to invent something so unique and brilliant that it will make them one of the most renowned inventors in the history of their people. But…they don’t know yet what this marvellous invention could be, so they keep scouring for parts and assembling different gears and pieces, hoping to find that spark of inspiration that will lead them towards greatness. When the Bleaching begins, that inspiration comes: they want to be the one who will cure everyone [and, pending plot/world-building decisions, perhaps the one to harness the power of the eldritch being, which might not cure people but also make them stronger].
 Their lack of monetary resources has been an obstacle to their goal, as they don’t have access to certain materials, be it tools or studies, and one can’t always find good pieces when scavenging.
 Whether they’re easy to persuade or not depends on the subject: because Sabelle has that eagerness to learn things and become who they want to be, they can be persuaded rather easily if someone offers them a way to those things e.g. an artefact or element they haven’t seen or studied before. But they’re wary of people, so they won’t so easily trust promises or anything based purely on words.
 
@@ -98,10 +92,6 @@ SABELLE: (about stealing from the rich) They won’t even notice if I grab a thi
 
 [[Back to Codex|Codex]]
 
-
-
-
-
 /*Meet Sabelle in Act 2*/
 
 :: A2 Meet Sabelle [character act2 char-Sabelle]
@@ -112,7 +102,7 @@ SABELLE: (about stealing from the rich) They won’t even notice if I grab a thi
 <div id="dlg"><<include "A2 Meet Sabelle 1">></div>
 
 :: A2 Meet Sabelle 1 [dialogue act2 char-Sabelle]
-<<stage "You enter a comfortably cluttered workshop. There are all manner of tools, gadgets, and an assortment of parts on every surface and on pegboards covering the walls. A 'fish-type Atlantean' is busy tinkering with something complex looking, their various belts and chains clinking as they move. They reach for tools without needing to search and you get the impression that while their workshop may look messy to some, they know exactly where everything is. They don't stop working when you enter so you clear your throat to try to get their attention.">>
+<<stage "You enter a comfortably cluttered workshop. There are all manner of tools, gadgets, and an assortment of parts on every surface and on pegboards covering the walls. A 'fish-type Koralean' is busy tinkering with something complex looking, their various belts and chains clinking as they move. They reach for tools without needing to search and you get the impression that while their workshop may look messy to some, they know exactly where everything is. They don't stop working when you enter so you clear your throat to try to get their attention.">>
 <<say "Sabelle" "Give me a moment, I've almost got this..one more time should do the trick. There!">>
 <<stage "When they do look up and push their goggles up to their head to reveal their face, you see their previous enthusiasm for finishing their task turn into wariness.">>
 <<say "Sabelle" "I haven't seen you before. What are you doing here?">>
@@ -157,13 +147,13 @@ SABELLE: (about stealing from the rich) They won’t even notice if I grab a thi
 
 :: A2 Meet Sabelle 7 [dialogue act2 char-Sabelle]
 <<stage "Sabelle looks at you and you almost see the gears turing in their head as they reply.">>
-<<say "Sabelle" "If you help, it may be possible..yes.. They won't trade with me, but you seem fancy enough.">>
+<<say "Sabelle" "If you help, it may be possible..yes..they won't trade with me, but you seem fancy enough.">>
 <<choices>>
 <<reply "Great, just tell me where to go!" "A2 Meet Sabelle 8">>
 <</choices>>
 
 :: A2 Meet Sabelle 8 [dialogue act2 char-Sabelle]
-<<say "Sabelle" "But even if you get the parts..for this tool to work, we'll need the 'special coral' and city leaders won't share that with just anyone.">>
+<<say "Sabelle" "But even if you get the parts..for this tool to work, we'll need acropora and city leaders won't share that with just anyone.">>
 <<choices>>
 <<reply "I'm willing to try! I can be pretty convincing." "A2 Meet Sabelle 9">>
 <</choices>>
