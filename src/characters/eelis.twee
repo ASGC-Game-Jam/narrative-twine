@@ -1,8 +1,6 @@
 :: A3 Eelis [character act3 todo char-Eelis] {"position":"1480,530","size":"100,100"}
 <<meet "Eelis">>
-//Act 3, District 3 Slums//
-
-/* Bio: Slippery, skeptical 20-year-old merman thief. Hides an early Bleaching mark. Protects Serena; partners with Sabelle. */
+//Act 3, Thresan Slums//
 
 TODO: scene for Eelis in Act 3.
 
@@ -11,12 +9,12 @@ TODO: scene for Eelis in Act 3.
 * <<link "Lose trust (-10)" `passage()`>><<trust "Eelis" -10>><</link>>
 
 [[Eelis|Codex Eelis]]
-[[Back to District 3 Slums|A3 District 3 Slums]]
+[[Back to Thresan Slums|A3 Thresan Slums]]
 
 :: Codex Eelis [codex char-Eelis] {"position":"2390,1130","size":"100,100"}
 !Eelis
 
-''Where:'' Slums
+''Where:'' Thresan Slums
 
 ''Appears in:'' [[Act 3|A3 Eelis]]
 
@@ -34,9 +32,9 @@ TODO: scene for Eelis in Act 3.
 
 ''Faction:'' N/A
 
-''Physical Description:'' A lanky young merman with ragged clothing that is torn in places, short green seaweed hair, and a small slightly ripped white covering on his tailfin. A tiny hint of the bleaching disease can just barely be seen poking out from the tip of his tailfin where the rip is. Eelis has eyes as green as his hair and a long old cut along his back that his shirt keeps out of sight. Attached to his belt are pouches containing all kinds of items fit for a thief or escape artist, including a bunch of little marbles, smoke bombs, and squid ink. On the front of his neck is a black eel tattoo. He’ll often be navigating the alleys, streets, and rooftops of the slums with his honed swimming skills
+''Physical Description:'' A lanky young Koralean with ragged clothing that is torn in places, short green seaweed hair, and a small slightly ripped white covering on his tailfin. A tiny hint of the Bleaching can just barely be seen poking out from the tip of his tailfin where the rip is. Eelis has eyes as green as his hair and a long old cut along his back that his shirt keeps out of sight. Attached to his belt are pouches containing all kinds of items fit for a thief or escape artist, including a bunch of little marbles, smoke bombs, and squid ink. On the front of his neck is a black eel tattoo. He’ll often be navigating the alleys, streets, and rooftops of the slums with his honed swimming skills.
 
-''Overview:'' A man who has lived in the slums all his life, Eelis knows every step of every back alley in the city. Thanks to this knowledge and his years of honed sneaking skills, he can slip through the barricades, pilfer any food or currency he can get his hands on, and leave with no one being the wiser. Of course, if he does get caught by police or the more dangerous cityfolk, he has his silver tongue and sharp reflexes to get him out of a jam. He does all of this not so much for the sake of causing trouble or being cruel, but for the sake of surviving. This fact is given a grim undertone by the early signs of the bleaching disease on his tailfin, which he keeps hidden under a white covering every chance he gets. Eelis can be approachable to those who are willing to talk to him (if they can find him first). But the sting of betrayal will make him skeptical of newcomers, and most people in general, from the start. Regardless, if someone were to earn his trust, he may be willing to give them valuable info on the city’s underbelly.
+''Overview:'' A Koralean who has lived in the slums all his life, Eelis knows every step of every back alley in the city. Thanks to this knowledge and his years of honed sneaking skills, he can slip through the barricades, pilfer any food or currency he can get his hands on, and leave with no one being the wiser. Of course, if he does get caught by police or the more dangerous cityfolk, he has his silver tongue and sharp reflexes to get him out of a jam. He does all of this not so much for the sake of causing trouble or being cruel, but for the sake of surviving. This fact is given a grim undertone by the early signs of the Bleaching on his tailfin, which he keeps hidden under a white covering every chance he gets. Eelis can be approachable to those who are willing to talk to him (if they can find him first). But the sting of betrayal will make him skeptical of newcomers, and most people in general, from the start. Regardless, if someone were to earn his trust, he may be willing to give them valuable info on the city’s underbelly.
 
 ''Relationships:''
 
@@ -54,7 +52,7 @@ TODO: scene for Eelis in Act 3.
 
 ''Goal & Obstacle:'' Eelis’ goal is simple: survive the city long enough to find a way to thrive in it. If sees a chance to help an innocent person survive too, he just might take it. The city’s police, as well as the slums’ gangs and those guarding the barricades, are constant threats to his survival.
 
-''Initial perceptions of the Player Character:'' Eelis keeps a suspicious eye on the PC from the moment they first step into the city, wondering if this is a harmless visitor or a potential mark. He gets his answer when the PC tries to befriend Serena.
+''Initial perceptions of the Player Character:'' Eelis keeps a suspicious eye on the MC from the moment they first step into the city, wondering if this is a harmless visitor or a potential mark. He gets his answer when the MC tries to befriend Serena.
 
 ''Speech Pattern:'' Eelis vocal pitch is low when he’s conversing with someone, since more often than not, he’s on the down-low. His pitch goes up to the middle only when he is sure he’s in a private space. He’ll make that pitch go up high whenever he’s luring those who are chasing him into traps.
 
@@ -72,18 +70,18 @@ TODO: scene for Eelis in Act 3.
 
 :: A3 Eelis Talk [character act3 char-Eelis]
 
-!District 3 Slums
+!Thresan Slums
 //Act 3, Meeting Eelis//
 
-<<set _dlgWho to "Soothira Waves">><<set _dlgT to -0.7>>\
+<<set _dlgWho to "Eelis">><<set _dlgT to -0.7>>\
 <div id="dlg"><<include "A3 Eelis Talk 1">></div>
 
 :: A3 Eelis Talk 1 [dialogue act3 char-Eelis]
-<<stage "You walk through the slums with cautious steps, your eyes gleaming with concern for the nearby merfolk who are battling poverty with varying results. When you reach an out of the way quiet corner of the street, you decide to take a moment to ponder your next move.">>
+<<stage "You walk through the slums with cautious steps, your eyes gleaming with concern for the nearby Koraleans who are battling poverty with varying results. When you reach an out of the way quiet corner of the street, you decide to take a moment to ponder your next move.">>
 <<stage "Unbeknownst to you, a figure looms behind you from the shadows. It slowly swims up to your back, the outline of its head rising along with its hands...">>
 <<say "Eelis" "BOO!" "playfully jokey">>
-<<stage "You do a short hop that the oceanic pressure barely allows out of shock and fright. As you slowlly return to the ground, your mind recovers from the shock. With stable footing, you turn to face the prankster who startled you.">>
-<<stage "It's a young merman with tattered clothing, a tatoo on the side of his neck, and green seaweed hair. Of particular note to you is the white covering on his tailfin. He is currently laughing his tailfin off."
+<<stage "You do a short hop that the oceanic pressure barely allows out of shock and fright. As you slowly return to the ground, your mind recovers from the shock. With stable footing, you turn to face the prankster who startled you.">>
+<<stage "It's a young Koralean with tattered clothing, a tatoo on the side of his neck, and green seaweed hair. Of particular note to you is the white covering on his tailfin. He is currently laughing his tailfin off."
 <<say "Eelis" "Hahaha! I got ya' good, didn't I outsider?" "jovial">>
 <<stage "While this well-meaning prankster is calming down, you shake your head in your helmet while trying to think of how to best respond.">>
 <<timed 2s t8n>>
@@ -94,7 +92,7 @@ TODO: scene for Eelis in Act 3.
 <</timed>>
 
 :: A3 Eelis Talk 2a [dialogue act3 char-Eelis]
-<<stage "The merman lets out a short satisfied laugh.">>
+<<stage "The Koralean lets out a short satisfied laugh.">>
 <<say "Eelis" "Glad to see there's some good sports in your world." "approving">>
 <<stage "He bumps his chest with his right fist, his smirk alone exuding with pride.">>
 <<say "Eelis" "The name's Eelis. The slippery slumfish who's been watchin' ya' and I gotta say...">>
@@ -105,7 +103,7 @@ TODO: scene for Eelis in Act 3.
 <<stage "Eelis swims up to hover at your right side. He then leans over to your right ear and whispers with a devious smirk.">>
 <<say "Eelis" "I've also slipped through the bulwarks multiple times." "Devious">>
 <<stage "Your eyes go wide with shock over this news as you watch him swim back to his previous position before you, his smirk refusing to vanish.">>
-<<say "Eelis" "What can I say? I have my ways. I can get you the scoop on what goes down in the districts. That'll help ya' figure out how this Bleacbin' Disease works so we can cure that seahorse ink." "Cocky">>
+<<say "Eelis" "What can I say? I have my ways. I can get you the scoop on what goes down in the districts. That'll help ya' figure out how this Bleachin' Disease works so we can cure that seahorse ink." "Cocky">>
 <<stage "You are about to reply when Eelis adds with a chuckle.">>
 <<say "Eelis" "Just so we're clear: ya' don't get a choice in this." "Mischievous">>
 <<stage "He suddenly swims around you and back into the shadows before you can blink. He manages to call out to you before he is out of reach of your hearing.">>
@@ -113,7 +111,7 @@ TODO: scene for Eelis in Act 3.
 <<stage "You're not sure what exactly you did to get Eelis' attention in the first place and you hope that it wasn't anything negative.">>
 
 :: A3 Eelis Talk 2b [dialogue act3 char-Eelis]
-<<stage "The merman raises his hands up in a defensive manner.">>
+<<stage "The Koralean raises his hands up in a defensive manner.">>
 <<say "Eelis" "Take it easy, big fish. I'm sure you surface-dwellers are made of tougher scales than that." "somewhat nervous">>
 <<stage "After taking a quick breath to steady himself, he bumps his chest with his right fist, his smirk alone exuding with pride.">>
 <<say "Eelis" "The name's Eelis. The slippery slumfish who's been watchin' ya' and I gotta say...">>
@@ -124,7 +122,7 @@ TODO: scene for Eelis in Act 3.
 <<stage "Eelis swims up to hover at your right side. He then leans over to your right ear and whispers with a devious smirk.">>
 <<say "Eelis" "I've also slipped through the bulwarks multiple times." "Devious">>
 <<stage "Your eyes go wide with shock over this news as you watch him swim back to his previous position before you, his smirk refusing to vanish.">>
-<<say "Eelis" "What can I say? I have my ways. I can get you the scoop on what goes down in the districts. That'll help ya' figure out how this Bleacbin' Disease works so we can cure that seahorse ink." "Cocky">>
+<<say "Eelis" "What can I say? I have my ways. I can get you the scoop on what goes down in the districts. That'll help ya' figure out how this Bleachin' Disease works so we can cure that seahorse ink." "Cocky">>
 <<stage "You are about to reply when Eelis adds with a chuckle.">>
 <<say "Eelis" "Just so we're clear: ya' don't get a choice in this." "Mischievous">>
 <<stage "He suddenly swims around you, gives your helmet a quick slap with his tail fin, and slips back into the shadows before you can blink. He manages to call out to you before he is out of reach of your hearing.">>
