@@ -1,6 +1,6 @@
 :: A2 Polyp [character act2 todo char-Polyp] {"position":"1090,410","size":"100,100"}
 <<meet "Polyp">>
-//Act 2, Districts 3 and 4//
+//Act 2, Thresan and Diyon//
 
 /* Bio: Curious, lonely 8-year-old who lost contact with his slum friend Ebbi when the bulwarks went up. Quest: find Ebbi. */
 
@@ -11,12 +11,12 @@ TODO: scene for Polyp in Act 2.
 * <<link "Lose trust (-10)" `passage()`>><<trust "Polyp" -10>><</link>>
 
 [[Polyp|Codex Polyp]]
-[[Back to Districts 3 and 4|A2 Districts 3 and 4]]
+[[Back to Thresan and Diyon|A2 Thresan and Diyon]]
 
 
 :: Codex Polyp [codex char-Polyp] {"position":"2260,890","size":"100,100"}
 !Polyp
-''Where:'' Mid-level district
+''Where:'' Diyon
 ''Appears in:'' [[Act 2|A2 Polyp]]
 <<if $trust["Polyp"] isnot undefined>>''Trust:'' <<print $trust["Polyp"]>><</if>>
 
@@ -26,13 +26,13 @@ TODO: scene for Polyp in Act 2.
 
 ''Gender:'' Male (He/Him) 
 
-''Origin:'' Merfolk Atlantean
+''Origin:'' Merfolk Koralean
 
 ''Occupation:'' Unemployed (Child)
 
 ''Faction (if any):'' N/A
 
-''Resident of the district:'' District 4
+''Resident of the district:'' Diyon
 
 ''Physical description:'' 
 
@@ -40,13 +40,13 @@ Polyp is small, even smaller than other children his age, though not by much, an
 
 ''Overview:'' 
 
-Polyp is a typical child, by both Atlantean and human standards. He lives as an only child with both his parents, a cook and a craftsman. Energetic, playful, and curious, he led a very typical and happy life before the Bleaching, dreaming of exploring the world outside the city.
+Polyp is a typical child, by both Koralean and human standards. He lives as an only child with both his parents, a cook and a craftsman. Energetic, playful, and curious, he led a very typical and happy life before the Bleaching, dreaming of exploring the world outside the city.
 
-Polyp used to be best friends with a child in District 3. They spent their days running through the city and making mischief. Then the Bleached Coral creatures started to appear and wreak havoc, and Polyp was forced to stay inside, losing all contact with his friend. He hasn’t gotten a straight answer out of any of the adults, whose attitudes range from telling Polyp to forget his friend and stay inside to telling Polyp that his friend is probably long gone. While an adult might realize that the either case comes from adults who are scared and poorly trying to protect Polyp both physically and mentally, Polyp is too young to understand that, and doesn’t know what to believe, struggling with trust and loneliness. He’s discovered a way to sneak out of his home, where his parents are sheltering in place, in order to search for his friend Ebbi.
+Polyp used to be best friends with a child in Thresan. They spent their days running through the city and making mischief. Then the Bleached Coral creatures started to appear and wreak havoc, and Polyp was forced to stay inside, losing all contact with his friend. He hasn’t gotten a straight answer out of any of the adults, whose attitudes range from telling Polyp to forget his friend and stay inside to telling Polyp that his friend is probably long gone. While an adult might realize that the either case comes from adults who are scared and poorly trying to protect Polyp both physically and mentally, Polyp is too young to understand that, and doesn’t know what to believe, struggling with trust and loneliness. He’s discovered a way to sneak out of his home, where his parents are sheltering in place, in order to search for his friend Ebbi.
 
 ''Relationships & Connections:'' 
 
-• Ebbi - Polyp’s best friend of the same age group, lives in District 3. Lost contact when the Colossus appeared. 
+• Ebbi - Polyp’s best friend of the same age group, lives in Thresan. Lost contact when the Colossus appeared. 
 • Brinne - Polyp’s mother. She is very afraid of the Bleaching and the Bleached Coral and the harm it could bring to her family, and has grown more strict with Polyp as a result. 
 • “Uncle” Loch - One of Polyp’s neighbors. Conspiracy-minded and aggressive, the primary adult telling Polyp that his friend is gone, and to forget about him..
 
