@@ -2,21 +2,21 @@
 <img class="art" src="img/city-plaza.jpg" alt="A city plaza in Atlantis">
 !Act 1: Arrival
 
-The MC arrives to find Sir Richard Black missing. First research station, District 1's scientists, Aishui near District 2, and a glimpse of the leviathan in the Hook.
+The MC arrives to find Sir Richard Black missing. First research station, Luxial's scientists, Aishui near Ryman, and a glimpse of Seayssal in the hook.
 
 <<set $act to 1>>
 
 !!Plot beats
 //Length: 2 hours. Intensity: high. Difficulty: low.//
-* ''Hook:'' Sir Richard Black, the Council's contact with Atlantis, has gone missing after acting erratically. The MC, his close friend, insists on going down to find him and the source of the Bleaching. The bulwarks block the submarine routes, so the MC descends through a cave. Near the end the MC startles a huge leviathan (Seayssal), which bolts and collapses the cave behind them, cutting off the way home.
-* ''Inciting Event:'' In opulent District 1 the authorities arrest the MC for trespassing and for possibly conspiring with Sir Richard, now a suspect in a theft of Atlantean Coraltech. The King orders the MC to track Sir Richard down (a misdirection), grants access to Districts 1 and 2, and brushes off questions about the illness. Signs of the Bleaching grow toward crowded District 2, where the MC meets the sea god Aishui playing with dolphins. Aishui was looking for Sir Richard, begs the MC to find the cause and a cure, and warns that bleached coral is turning into hostile creatures, which is why the bulwarks went up.
-* ''Key Event:'' At Sir Richard's first research station the MC meets Castella, assigned to sort his research. They find his Bleaching notes, samples and a schematic for a device that can drive back bleached coral, strong enough for the Coral Colossus, but it needs parts and engineers from Districts 3 and 4.
-* ''First Plot Point:'' The MC works to get the rival scientists of snobbish District 1 and collectivist District 2 to collaborate. They produce a treatment that doesn't scale and doesn't explain the cause. The MC uses this success to get through the bulwarks to Districts 3 and 4. Castella stays to organize the treatment and will meet the MC at Sabelle's workshop in the Wilds. Clues suggest Sir Richard went rogue against the Council; the MC defends him but starts to doubt.
+* ''Hook:'' Sir Richard Black, the Council's contact with Koralis, has gone missing after acting erratically. The MC, his close friend, insists on going down to find him and the source of the Bleaching. The bulwarks block the submarine routes, so the MC descends through a cave. Near the end the MC startles Seayssal, a huge leviathan, which bolts and collapses the cave behind them, cutting off the way home.
+* ''Inciting Event:'' In opulent Luxial, the authorities arrest the MC for trespassing and for possibly conspiring with Sir Richard, now a suspect in a theft of Koralean Acrotech. The King orders the MC to track Sir Richard down (a misdirection), grants access to Luxial and Ryman, and brushes off questions about the illness. Signs of the Bleaching grow toward crowded Ryman, where the MC meets the sea god, Aishui, playing with dolphins. Aishui was looking for Sir Richard, begs the MC to find the cause and a cure, and warns that bleached coral is turning into hostile creatures, which is why the bulwarks went up.
+* ''Key Event:'' At Sir Richard's first research station the MC meets Castella, assigned to sort his research. They find his Bleaching notes, samples and a schematic for a device that can drive back bleached coral, strong enough for the Coral Colossus, but it needs parts and engineers from Thresan and Diyon.
+* ''First Plot Point:'' The MC works to get the rival scientists of snobbish Luxial and collectivist Ryman to collaborate. They produce a treatment that doesn't scale and doesn't explain the cause. The MC uses this success to get through the bulwarks to Thresan and Diyon. Castella stays to organize the treatment and will meet the MC at Sabelle's workshop in The Wilds. Clues suggest Sir Richard went rogue against the Oceanography Council; the MC defends him but starts to doubt.
 
 !!Locations
 * [[First Research Station|A1 First Research Station]]
-* [[District 1|A1 District 1]]
-* [[Near District 2|A1 Near District 2]]
+* [[Luxial|A1 Luxial]]
+* [[Near Ryman|A1 Near Ryman]]
 * [[The Hook|A1 The Hook]]
 
 !!Example scene
@@ -51,9 +51,9 @@ Castella's station. She mentions an inventor, Sabelle.
 [[Back to Act 1|Act 1]]
 
 
-:: A1 District 1 [location act1 todo] {"position":"570,410","size":"100,100"}
-<img class="art" src="img/district-1.jpg" alt="District 1">
-!District 1
+:: A1 Luxial [location act1 todo] {"position":"570,410","size":"100,100"}
+<img class="art" src="img/district-1.jpg" alt="Luxial">
+!Luxial
 //Act 1//
 
 First Plot Point: the District 1/2 scientists. The King holds court here.
@@ -68,9 +68,9 @@ First Plot Point: the District 1/2 scientists. The King holds court here.
 [[Back to Act 1|Act 1]]
 
 
-:: A1 Near District 2 [location act1 todo] {"position":"570,770","size":"100,100"}
-<img class="art" src="img/district-2.jpg" alt="District 2">
-!Near District 2
+:: A1 Near Ryman [location act1 todo] {"position":"570,770","size":"100,100"}
+<img class="art" src="img/district-2.jpg" alt="Ryman">
+!Ryman
 //Act 1//
 
 The MC meets the sea god.
@@ -88,7 +88,7 @@ The MC meets the sea god.
 !The Hook
 //Act 1//
 
-A cave where the leviathan is seen for the first time.
+A cave where Seayssal is seen for the first time.
 
 /* TODO: location description and events */
 
