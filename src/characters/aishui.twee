@@ -1,8 +1,6 @@
 :: A1 Aishui [character act1 todo char-Aishui] {"position":"700,770","size":"100,100"}
 <<meet "Aishui">>
-//Act 1, Near District 2//
-
-/* Bio: Playful, protective, naive sea god with coral antlers. Raised by Seayssal; searching for a cure. Trusts the MC from the start. */
+//Act 1, Ryman//
 
 TODO: scene for Aishui in Act 1.
 
@@ -11,14 +9,13 @@ TODO: scene for Aishui in Act 1.
 * <<link "Lose trust (-10)" `passage()`>><<trust "Aishui" -10>><</link>>
 
 [[Aishui|Codex Aishui]]
-[[Back to Near District 2|A1 Near District 2]]
-
+[[Back to Near Ryman|A1 Near Ryman]]
 
 :: Codex Aishui [codex char-Aishui] {"position":"2260,530","size":"100,100"}
 !Aishui
 ''Point of Contact:'' Caitlin Eger
 
-''Where:'' Aishui lives in District 3. Equidistant from the wealthiest and the impoverished citizens of Koralis. He frequently travels between all of the districts and the caves, Wilds, and open ocean to visit Seayssal in its wandering. Seayssal and Aishui came to call Koralis home, 40 years before the game’s beginning, after Seayssal realized Aishui needed some place to call home and to be around others like him and not just latch himself onto it.
+''Where:'' Aishui lives in Thresan. Equidistant from the wealthiest and the impoverished citizens of Koralis. He frequently travels between all of the districts and the caves, The Wilds, and open ocean to visit Seayssal in its wandering. Seayssal and Aishui came to call Koralis home, 40 years before the game’s beginning, after Seayssal realized Aishui needed some place to call home and to be around others like him and not just latch himself onto it.
 
 ''Appears in:'' [[Act 1|A1 Aishui]], Act 3 (referenced), [[Act 4|A4 Aishui]]
 
