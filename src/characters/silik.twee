@@ -1,8 +1,6 @@
 :: A4 Silik [character act4 todo char-Silik] {"position":"1870,290","size":"100,100"}
 <<meet "Silik">>
-//Act 4, District 5 Wastes//
-
-/* Bio: Shifty exiled soldier showing Bleaching symptoms, apparently partly immune. Quests: bring back his pet, or convince him a cure exists. */
+//Act 4, Umbryss Wastes//
 
 TODO: scene for Silik in Act 4.
 
@@ -11,53 +9,53 @@ TODO: scene for Silik in Act 4.
 * <<link "Lose trust (-10)" `passage()`>><<trust "Silik" -10>><</link>>
 
 [[Silik|Codex Silik]]
-[[Back to District 5 Wastes|A4 District 5 Wastes]]
+[[Back to Umbryss Wastes|A4 Umbryss Wastes]]
 
 :: Codex Silik [codex char-Silik] {"position":"2390,1370","size":"100,100"}
 !Silik
 ''Point of Contact:'' Charlotte/Duncan Sullivan
 
-''Where:'' Abandoned zones, District 5
+''Where:'' Abandoned zones, Umbryss
 
 ''Appears in:'' [[Act 4|A4 Silik]]
 <<if $trust["Silik"] isnot undefined>>''Trust:'' <<print $trust["Silik"]>><</if>>
 
 ''Description:'' NPC - Shifty Exiled Leper
 
-''Age:'' Between young adult and middle aged for underwater species
+''Age:'' Between young adult and middle aged for Korealeans
 
 ''Gender:'' Male
 
 ''Origin:'' Underwater creature
 
-''Occupation:'' Currently in the cut off parts of the atlantean city outside but near the wellness center. A soldier or military style scout before exile. A leper-styled situation due to bleaching infection.
+''Occupation:'' Currently in the cut off parts of the Koralean city outside but near Healing Foam. A soldier or military style scout before exile. A leper-styled situation due to Bleaching.
 
-''Faction:'' Originally from District 3
+''Faction:'' Originally from Thresan
 
-''Physical Description:'' Silik keeps his back hunched and his hands nervously wringing in front of him. He wears what equates to rags for the underwater species and survival gear. He completely wraps up his body, including a helmet, to hide the signs of bleaching on his body and to, in his belief, stop any contagiousness he may have. He is twitchy, and overly intense with staring at someone talking to him. Silik goes very still when thinking heavily, and can go still to stay silent or to hide. He looks like a villain, or at least exceptionally negative, when he is in fact a generally kind person. Under the body coverings and helmet, he is scarred from birth defects that make him quite ugly. He isn’t a hunchback, but he learned to stay small and avoid attention since he was a child. 
+''Physical Description:'' Silik keeps his back hunched and his hands nervously wringing in front of him. He wears what equates to rags for Koraleans and survival gear. He completely wraps up his body, including a helmet, to hide the signs of Bleaching on his body and to, in his belief, stop any contagiousness he may have. He is twitchy, and overly intense with staring at someone talking to him. Silik goes very still when thinking heavily, and can go still to stay silent or to hide. He looks like a villain, or at least exceptionally negative, when he is in fact a generally kind person. Under the body coverings and helmet, he is scarred from birth defects that make him quite ugly. He isn’t a hunchback, but he learned to stay small and avoid attention since he was a child. 
  
-''Overview:'' Silik lives in the regions between factions, where many infected and untreated go to turn to coral. He scraps together survival, but doesn’t make clear how. The idea is that Silik has a level of immunity that could lead to a cure/defense/some answers. He is surviving by eating coral-based grime growing on piping or something of the like, something he can only get nutrition from because of the bleaching. Silik is focused entirely on his own survival, and is forcing himself not to think about the fact he isn’t progressing through the disease. Silik believes the progression will come soon, and it’s just slow for him for some reason. NOTABLE: While showing some symptoms of the bleaching disease, he has not degraded past the ‘become ill’ stage of the bleaching.
+''Overview:'' Silik lives in the regions between factions, where many infected and untreated go to turn to coral. He scraps together survival, but doesn’t make clear how. The idea is that Silik has a level of immunity that could lead to a cure/defense/some answers. He is surviving by eating coral-based grime growing on piping or something of the like, something he can only get nutrition from because of the bleaching. Silik is focused entirely on his own survival, and is forcing himself not to think about the fact he isn’t progressing through the disease. Silik believes the progression will come soon, and it’s just slow for him for some reason. NOTABLE: While showing some symptoms of the Bleaching, he has not degraded past the ‘become ill’ stage of the Bleaching.
 
 ''Relationships:'' 
 
-His pet - a typical kind for the underwater people: Silik loves his pet, the creature being the only being in the city that unconditionally loved him. He wasn’t given a chance to go get his pet when he was being exiled, so he left a message for his neighbors to take care of it, which he dearly hopes they’ve done. The PC could possibly skyrocket Silik’s opinion of the PC and his level of trust by getting the pet back to Silik outside of the faction territory. This would make him a staunch ally of the PC, due to his only loved one being returned to him, even in exile.
+His pet - a typical kind for Koraleans: Silik loves his pet, the creature being the only being in the city that unconditionally loved him. He wasn’t given a chance to go get his pet when he was being exiled, so he left a message for his neighbors to take care of it, which he dearly hopes they’ve done. The MC could possibly skyrocket Silik’s opinion of the MC and his level of trust by getting the pet back to Silik outside of the faction territory. This would make him a staunch ally of the MC, due to his only loved one being returned to him, even in exile.
 
 ''Connections:''
 
 Home Faction - They feared and distrusted him when he lived with him, and easily found the excuse to exile him.
 
-''World Knowledge:'' Silik is cut off from the civilization, only meeting those who are diseased and possibly too far gone with the bleaching to even speak with him. As such, he knows a lot about the spaces inbetween territories, such as paths and secrets and the like, and how the disease progresses. Both of these topics contain information he would be able to share.  
+''World Knowledge:'' Silik is cut off from the civilization, only meeting those who are diseased and possibly too far gone with the Bleaching to even speak with him. As such, he knows a lot about the spaces inbetween territories, such as paths and secrets and the like, and how the disease progresses. Both of these topics contain information he would be able to share.  
 
-''Goal & Obstacle:'' Silik’s main desire besides survival is to go home and be with his pet that is common to the underwater species. He asked neighbors to take care of his pet for him when he was being exiled, but that simple hope of seeing his pet again is what is driving him to hold on. He doesn’t do well with other people, being awkward and always seeming like he’s being shifty and a liar just because of his demeanor and speaking patterns. Overall, he is a reserved person that extends kindness at times in the form of help but doesn’t expose or risk himself. He doesn’t try to force others to take him back in.
+''Goal & Obstacle:'' Silik’s main desire besides survival is to go home and be with his pet that is common to Koraleans. He asked neighbors to take care of his pet for him when he was being exiled, but that simple hope of seeing his pet again is what is driving him to hold on. He doesn’t do well with other people, being awkward and always seeming like he’s being shifty and a liar just because of his demeanor and speaking patterns. Overall, he is a reserved person that extends kindness at times in the form of help but doesn’t expose or risk himself. He doesn’t try to force others to take him back in.
 
 ''Initial Perception of the Player Character:'' Silik would be wary of the PC, but not inherently negative or unhelpful. Trust and assistance would skyrocket with talking about a cure convincingly or returning his pet to him.
 
-''Vocal Qualities:'' His voice would be very raspy at medium pitch, and perhaps he would speak with a suspicious sounding lisp. Hacking cough from the bleaching would interrupt his speaking but he rolls past it like its only a hiccup.
+''Vocal Qualities:'' His voice would be very raspy at medium pitch, and perhaps he would speak with a suspicious sounding lisp. Hacking cough from the Bleaching would interrupt his speaking but he rolls past it like its only a hiccup.
 
 ''Speech Patterns:'' Silik is an uneducated but generally intelligent individual, so he would be witty and would ask good questions. He repeats words that he wants to put emphasis on, not having the full vocabulary to properly express himself at times.
 
 ''Line Sample:''
-<<say "Silik" "The way you seek is to the south… you shouldn’t go. *cough cough* Too dangerous for one like you.">>
+<<say "Silik" "The way you seek is to the south…you shouldn’t go. *cough cough* Too dangerous for one like you.">>
 
 <<say "Silik" "No no, that’s mine. Please, do not touch, I have little.">>
 
@@ -68,12 +66,11 @@ Home Faction - They feared and distrusted him when he lived with him, and easily
 ''Scenes:''
 [[Meet Silik|A4 Meet Silik]]
 
-
 :: A4 Meet Silik [character act4 char-Silik] {"position":"440,1850","size":"100,100"}
 /* Dialogue for meeting Silik in Act 4*/
 
 !The Wilds
-//Act 4, District 5//
+//Act 4, Umbryss//
 
 <<set _dlgWho to "Silik">><<set _dlgT to -0.7>>\
 <div id="dlg"><<include "A4 Meet Silik 1">></div>
@@ -94,8 +91,8 @@ Home Faction - They feared and distrusted him when he lived with him, and easily
 <<say "Silik" "Rude to intrude when not welcome.">>
 
 <<choices>>
-<<reply "That's why I knocked before entering. I need information about the bleaching." "A4 Meet Silik 3" -10>>
-<<reply "I'm sorry to barge in here. I'm looking for information about the bleaching." "A4 Meet Silik 4">>
+<<reply "That's why I knocked before entering. I need information about the Bleaching." "A4 Meet Silik 3" -10>>
+<<reply "I'm sorry to barge in here. I'm looking for information about the Bleaching." "A4 Meet Silik 4">>
 <</choices>>
 
 :: A4 Meet Silik 3 [dialogue act4 char-Silik]
