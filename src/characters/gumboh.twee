@@ -1,9 +1,7 @@
 :: A3 Gumboh [character act3 todo char-Gumboh] {"position":"1480,650","size":"100,100"}
 <img class="portrait" src="img/gumboh.jpg" alt="Gumboh">
 <<meet "Gumboh">>
-//Act 3, District 3 Slums//
-
-/* Bio: Warm, selfless community chef (they/them). Too weak to remember a key clue until fed. Quest: ingredients from every district. */
+//Act 3, Thresan Slums//
 
 TODO: scene for Gumboh in Act 3.
 
@@ -12,13 +10,12 @@ TODO: scene for Gumboh in Act 3.
 * <<link "Lose trust (-10)" `passage()`>><<trust "Gumboh" -10>><</link>>
 
 [[Gumboh|Codex Gumboh]]
-[[Back to District 3 Slums|A3 District 3 Slums]]
-
+[[Back to Thresan Slums|A3 Thresan Slums]]
 
 :: Codex Gumboh [codex char-Gumboh] {"position":"2260,1250","size":"100,100"}
 <img class="portrait" src="img/gumboh.jpg" alt="Gumboh">
 !Gumboh
-''Where:'' District 3 slums
+''Where:'' Thresan slums
 ''Appears in:'' [[Act 3|A3 Gumboh]]
 <<if $trust["Gumboh"] isnot undefined>>''Trust:'' <<print $trust["Gumboh"]>><</if>>
 ''Description:'' NPC - warm, nurturing, selfless
@@ -31,7 +28,7 @@ TODO: scene for Gumboh in Act 3.
 
 ''Overview'' 
 
-Gumboh is the head chef of the community kitchen in the Slums. Warm and nurturing, Gumboh has only two rules for their kitchen. One: Everyone is welcome in Gumboh's kitchen. Two: the neediest eat first. Gumboh sees society like a cooking pot full of diverse flavours, and laments what has happened to Atlantis since the Bleaching took hold. When times were good, Gumboh would source a vibrant array of ingredients from every district and culture present in the city, keeping the citizens of the slums healthy and happy with their famous stew. However, since the bulwarks went up, Gumboh can’t get the ingredients they need and so the townsfolk must survive on scant seaweed soup. With food so scarce, Gumboh will often give up their own portions to feed the needy. As a result, Gumboh no longer has the energy they once had and their memory is starting to fog.
+Gumboh is the head chef of the community kitchen in the Slums. Warm and nurturing, Gumboh has only two rules for their kitchen. One: Everyone is welcome in Gumboh's kitchen. Two: the neediest eat first. Gumboh sees society like a cooking pot full of diverse flavours, and laments what has happened to Koralis since the Bleaching took hold. When times were good, Gumboh would source a vibrant array of ingredients from every district and culture present in the city, keeping the citizens of the slums healthy and happy with their famous stew. However, since the bulwarks went up, Gumboh can’t get the ingredients they need and so the townsfolk must survive on scant seaweed soup. With food so scarce, Gumboh will often give up their own portions to feed the needy. As a result, Gumboh no longer has the energy they once had and their memory is starting to fog.
 
 
 ''Relationships''
@@ -48,7 +45,7 @@ Gumboh is the head chef of the community kitchen in the Slums. Warm and nurturin
 
 ''World Knowledge''
 
-Gumboh has spent their life in the kitchen: learning, cooking and chatting. They have an intricate knowledge of food and the natural resources that provide the ingredients.  As a central figure in the slum community, Gumboh is on top of all the local gossip at all times. Gumboh is happy to share their knowledge and insight.
+Gumboh has spent their life in the kitchen: learning, cooking and chatting. They have an intricate knowledge of food and the natural resources that provide the ingredients. As a central figure in the slum community, Gumboh is on top of all the local gossip at all times. Gumboh is happy to share their knowledge and insight.
 
 
 ''Goal and Obstacle''
@@ -87,7 +84,7 @@ Gumboh is, at heart, very trusting and open. They have a high trust rating from 
 /*Meet Gumboh in Act 3*/
 
 :: A3 Gumboh Talk [character act3 char-Gumboh] {"position":"440,1850","size":"100,100"}
-!District 3 Slums
+!Thresan Slums
 //Act 3, Gumboh's Kitchen//
 
 <<set _dlgWho to "Gumboh">><<set _dlgT to -0.7>>\
@@ -95,10 +92,10 @@ Gumboh is, at heart, very trusting and open. They have a high trust rating from 
 
 
 :: A3 Gumboh Talk 1 [dialogue act3 char-Gumboh] {"position":"570,1850","size":"100,100"}
-<<stage "The smell of boiled seaweed drifts across the kitchen, past a labyrinth of empty shelves. A large, hulking Merperson stands with their back to you, hunched over a gently bubbling cauldron.">>
+<<stage "The smell of boiled seaweed drifts across the kitchen, past a labyrinth of empty shelves. A large, hulking Koralean stands with their back to you, hunched over a gently bubbling cauldron.">>
 <<say "Gumboh" "Eelis? That you again?" "suspicious">>
 <<choices>>
-<<reply "Um, yep. That's me... Eelis." "A3 Gumboh Talk 2a" -5>>
+<<reply "Um, yep. That's me...Eelis." "A3 Gumboh Talk 2a" -5>>
 <<reply "It's not Eelis, no..." "A3 Gumboh Talk 2b" 5>>
 <</choices>>
 
@@ -108,7 +105,7 @@ Gumboh is, at heart, very trusting and open. They have a high trust rating from 
 <<say "Gumboh" "Oh. A trick." "hurt">>
 <<stage "They set down their ladle in the giant cauldron and fold their arms across their chest.">>
 <<choices>>
-<<reply "I'm sorry. I don't know what I was playing at. It's been... a long day" "A3 Gumboh Talk 3a" 5>>
+<<reply "I'm sorry. I don't know what I was playing at. It's been...a long day" "A3 Gumboh Talk 3a" 5>>
 <<reply "Cheer up! Can't you take a joke?" "A3 Gumboh Talk 3b" -5>>
 <</choices>>
 
@@ -116,7 +113,7 @@ Gumboh is, at heart, very trusting and open. They have a high trust rating from 
 :: A3 Gumboh Talk 2b [dialogue act3 char-Gumboh] {"position":"700,1910","size":"100,100"}
 <<stage "The giant cook turns around. As their eyes fall upon you, they break out into a warm smile.">>
 <<say "Gumboh" "Ah. You!" "intrigued">>
-<<stage "They set down their ladle in the giant cauldron, rest their hands on their waiste and peer at you with a curious smile.">>
+<<stage "They set down their ladle in the giant cauldron, rest their hands on their waist and peer at you with a curious smile.">>
 <<choices>>
 <<reply "You know who I am?" "A3 Gumboh Talk 4" >>
 <<reply "Always have been, always will be!" "A3 Gumboh Talk 4">>
@@ -175,15 +172,15 @@ Gumboh is, at heart, very trusting and open. They have a high trust rating from 
 :: A3 Gumboh Talk 6c [dialogue act3 char-Gumboh] {"position":"1350,1850","size":"100,100"}
 <<stage "Gumboh chuckles bashfully and returns to their cauldron.">>
 <<say "Gumboh" "Too kind. Seawood Soup is simple. Impossible to make it taste wrong!" "shyly">>
-<<say "Gumboh" "But, if every day is only Seawood Soup... It can make the flavour disappear." "upset">>
+<<say "Gumboh" "But, if every day is only Seawood Soup...it can make the flavour disappear." "upset">>
 <<choices>>
 <<reply "What do you mean?" "A3 Gumboh Talk 6d">>
 <</choices>>
 
 
 :: A3 Gumboh Talk 6d [dialogue act3 char-Gumboh] {"position":"1350,1850","size":"100,100"}
-<<say "Gumboh" "In Gumboh's kitchen we are proud to serve the best food from across all the ocean. So our people, humble people, eat the same as the Kings. Since the city become divided, it's impossible to find ingredients. Impossible to mix flavours. So... " "sadly">>
-<<say "Gumboh" "Every day. Seawood Soup And little of it.">>
+<<say "Gumboh" "In Gumboh's kitchen we are proud to serve the best food from across all the ocean. So our people, humble people, eat the same as the King. Since the city become divided, it's impossible to find ingredients. Impossible to mix flavours. So..." "sadly">>
+<<say "Gumboh" "Every day. Seawood Soup and little of it.">>
 <<choices>>
 <<reply "What if I can help? I could procure you ingredients from the other districts?" "A3 Gumboh Talk 6e" 5>>
 <</choices>>
@@ -195,7 +192,7 @@ Gumboh is, at heart, very trusting and open. They have a high trust rating from 
 <div class="dlg-line" @style="'animation-delay:' + _dlgT + 's'">\
 //Conversation over. Gumboh's trust is now <<print $trust["Gumboh"]>>.//
 [[Talk to Gumboh again|A3 Gumboh Talk]]
-[[Back to District 3 Slums|A3 District 3 Slums]]
+[[Back to Thresan Slums|A3 Thresan Slums]]
 [[Back to Act 3|Act 3]]
 </div>
 
@@ -212,7 +209,7 @@ Gumboh is, at heart, very trusting and open. They have a high trust rating from 
 
 :: A3 Gumboh Talk 6f [dialogue act3 char-Gumboh] {"position":"1350,1850","size":"100,100"}
 <<say "Gumboh" "It's not always been this way.">>
-<<say "Gumboh" "In Gumboh's kitchen we are proud to serve the best food from across all the ocean. So our people, humble people, eat the same as the Kings. Since the city become divided, it's impossible to find ingredients. Impossible to mix flavours. So... " "sadly">>
+<<say "Gumboh" "In Gumboh's kitchen we are proud to serve the best food from across all the ocean. So our people, humble people, eat the same as the Kings. Since the city become divided, it's impossible to find ingredients. Impossible to mix flavours. So..." "sadly">>
 <<say "Gumboh" "Seawood Soup every day. And little of it.">>
 <<choices>>
 <<reply "What if I can help? I could procure you ingredients from the other districts?" "A3 Gumboh Talk 6g">>
@@ -234,7 +231,7 @@ Gumboh is, at heart, very trusting and open. They have a high trust rating from 
 <div class="dlg-line" @style="'animation-delay:' + _dlgT + 's'">\
 //Conversation over. Gumboh's trust is now <<print $trust["Gumboh"]>>.//
 [[Talk to Gumboh again|A3 Gumboh Talk]]
-[[Back to District 3 Slums|A3 District 3 Slums]]
+[[Back to Thresan Slums|A3 Thresan Slums]]
 [[Back to Act 3|Act 3]]
 </div>
 
