@@ -1,8 +1,6 @@
 :: A3 Willun [character act3 todo char-Willun] {"position":"1480,770","size":"100,100"}
 <<meet "Willun">>
-//Act 3, District 4 Workshop//
-
-/* Bio: CHARACTER REQUEST, no bio. Repairs the manta ray ornithopter. */
+//Act 3, Diyon Workshop//
 
 TODO: scene for Brother 1 in Act 3.
 
@@ -11,12 +9,11 @@ TODO: scene for Brother 1 in Act 3.
 * <<link "Lose trust (-10)" `passage()`>><<trust "Brother 1" -10>><</link>>
 
 [[Willun|Codex Willun]]
-[[Back to District 4 Workshop|A3 District 4 Workshop]]
-
+[[Back to Diyon Workshop|A3 Diyon Workshop]]
 
 :: Codex Willun [codex char-Willun todo] {"position":"2390,1250","size":"100,100"}
 !Willun
-''Where:'' District 4: Suburbia
+''Where:'' Diyon: Suburbia
 ''Appears in:'' [[Act 3|A3 Willun]]
 <<if $trust["Willun"] isnot undefined>>''Trust:'' <<print $trust["Willun"]>><</if>>
 ''Description:'' NPC - sulky, snappy, absent-minded
@@ -55,7 +52,7 @@ However, the tides of time and familiarity have turned the brothers bitter towar
 
 ''World Knowledge''
 
-Willun was always single mindedly focused on work. They have a great physical knowledge of all things tech and can intuitively pick up on items from their feel and look. He is not so accomplished at explaining things verbally. He spent his life in District 4, and does not concern himself much with the wider city. His knowledge is currently hindered by the fact he doesn’t currently know which brother he is.
+Willun was always single mindedly focused on work. They have a great physical knowledge of all things tech and can intuitively pick up on items from their feel and look. He is not so accomplished at explaining things verbally. He spent his life in Diyon, and does not concern himself much with the wider city. His knowledge is currently hindered by the fact he doesn’t currently know which brother he is.
 
 
 ''Goal and Obstacle''
@@ -93,7 +90,7 @@ Both brothers are too invested in bickering to really pay too much attention to 
 /*Meet Willun in Act 3*/
 
 :: A3 Brothers Talk [character act3 char-Willun] {"position":"440,1850","size":"100,100"}
-!District 4 Workshop
+!Diyon Workshop
 //Act 3, Workshop//
 
 <<set _dlgWho to "Willun">><<set _dlgT to -0.7>>\
@@ -103,11 +100,11 @@ Both brothers are too invested in bickering to really pay too much attention to 
 :: A3 Brothers Talk 1 [dialogue act3 char-Willun] {"position":"570,1850","size":"100,100"}
 <<stage "You follow Sabelle and Aishui into the workshop. You were expecting the sound of sawing, drilling, soldering, sparks flying, yet your footsteps echo in a void. The only other thing you can hear is the sound of an argument from the end of the hall.">>
 <<stage "As you approach the din, Sabelle turns to you.">>
-<<say "Sabelle" "So, we do have a bit of a... Technical hitch." "wincing">>
+<<say "Sabelle" "So, we do have a bit of a...technical hitch." "wincing">>
 <<stage "You round the final workbench and stop in your tracks. Standing before you are two physically identical, lanky old mechanics, dressed up in messy overalls.">> 
 <<stage "You say two, but there may as well be one. Something, or someone has bound these two poor souls together side-by-side with some contraption made of coral and strong, binding seaweed. The two identical men form one kind of being, one on the left, one on the right. Right now, they are doubled-up, face-to-face, bickering and arguing.">>
 <<stage "Sabelle smiles coyly at you. Oh yeah, they are definitely responsible for this.">>
-<<say "Aishui" "This is Willun and Abol.  Atlantis' finest mechanics!" "genially">>
+<<say "Aishui" "This is Willun and Abol. Koralis' finest mechanics!" "genially">>
 <<say "Sabelle" "And crankiest twin brothers!" "whispered">>
 <<stage "The two identical, bickering old men haven't even registered your presence. You clear your throat.">>
 <<choices>>
@@ -128,7 +125,7 @@ Both brothers are too invested in bickering to really pay too much attention to 
 <<stage "They jab an identical accusatory finger at one another.">>
 <<say "Left Brother" "No you're not!" "furious">>
 <<say "Right Brother" "No you're not" "furious">>
-<<stage "Yeah... this is going to be trouble. The brothers get back to arguing.">>
+<<stage "Yeah...this is going to be trouble. The brothers get back to arguing.">>
 <<say "Sabelle" "Me and Aishui, we just wanted them to learn to get along, you know?" "whispered">>
 <<say "Aishui" "I asked Sabelle to design something that could keep them as close as possible. So they could put their differences aside." "hushed">>
 <<say "Sabelle" "I guess they put too many differences aside, because after a few days they forgot which brother they are!" "sniggering">>
@@ -137,7 +134,7 @@ Both brothers are too invested in bickering to really pay too much attention to 
 <<stage "You look closely at the pair. They really are identical. This isn't going to be easy, but here goes nothing. You raise your voice again.">>
 <<choices>>
 <<reply "Willun, you must be strong after all that... fixing." "A3 Brothers Talk 3a" >>
-<<reply "Abol... maybe I could pick your brains sometime, I hear you're a smart one." "A3 Brothers Talk 3b" >>
+<<reply "Abol...maybe I could pick your brains sometime, I hear you're a smart one." "A3 Brothers Talk 3b" >>
 <</choices>>
 
 :: A3 Brothers Talk 2b [dialogue act3 char-Willun] {"position":"570,1850","size":"100,100"}
@@ -147,7 +144,7 @@ Both brothers are too invested in bickering to really pay too much attention to 
 <<stage "They jab an identical accusatory finger at one another.">>
 <<say "Left Brother" "No I'm not!" "furious">>
 <<say "Right Brother" "No I'm not" "furious">>
-<<stage "Yeah... this is going to be trouble. The brothers get back to arguing.">>
+<<stage "Yeah...this is going to be trouble. The brothers get back to arguing.">>
 <<say "Sabelle" "Me and Aishui, we just wanted them to learn to get along, you know?" "whispered">>
 <<say "Aishui" "I asked Sabelle to design something that could keep them as close as possible. So they could put their differences aside." "hushed">>
 <<say "Sabelle" "I guess they put too many differences aside, because after a few days they forgot which brother they are!" "sniggering">>
@@ -155,8 +152,8 @@ Both brothers are too invested in bickering to really pay too much attention to 
 <<say "Sabelle" "If you can find some way to tell which one is which, we can get them to fix the Manta Ray Ornithopter. All we really know about them is that Willun was the hands-on brother, and Abol was the brains..." "whispered">>
 <<stage "You look closely at the pair. They really are identical. This isn't going to be easy, but here goes nothing. You raise your voice again.">>
 <<choices>>
-<<reply "Willun, you must be strong after all that... fixing." "A3 Brothers Talk 3a" >>
-<<reply "Abol... maybe I could pick your brains sometime, I hear you're a smart one." "A3 Brothers Talk 3b" >>
+<<reply "Willun, you must be strong after all that...fixing." "A3 Brothers Talk 3a" >>
+<<reply "Abol...maybe I could pick your brains sometime, I hear you're a smart one." "A3 Brothers Talk 3b" >>
 <</choices>>
 
 :: A3 Brothers Talk 3a [dialogue act3 char-Willun] {"position":"570,1850","size":"100,100"}
@@ -213,7 +210,7 @@ Both brothers are too invested in bickering to really pay too much attention to 
 <div class="dlg-line" @style="'animation-delay:' + _dlgT + 's'">\
 //Conversation over. Willun's trust is now <<print $trust["Willun"]>>.//
 [[Talk to Willun again|A3 Brothers Talk]]
-[[Back to District 4 Slums|A3 District 4 Workshop]]
+[[Back to Diyon Slums|A3 Diyon Workshop]]
 [[Back to Act 3|Act 3]]
 </div>
 
@@ -236,7 +233,7 @@ Both brothers are too invested in bickering to really pay too much attention to 
 <div class="dlg-line" @style="'animation-delay:' + _dlgT + 's'">\
 //Conversation over. Willun's trust is now <<print $trust["Willun"]>>.//
 [[Talk to Willun again|A3 Brothers Talk]]
-[[Back to District 4 Slums|A3 District 4 Workshop]]
+[[Back to Diyon Slums|A3 Diyon Workshop]]
 [[Back to Act 3|Act 3]]
 </div>
 
