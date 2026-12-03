@@ -1,6 +1,6 @@
 :: A2 Pearl [character act2 todo char-Pearl] {"position":"1090,530","size":"100,100"}
 <<meet "Pearl">>
-//Act 2, Districts 3 and 4//
+//Act 2, Thresan and Diyon//
 
 /* Bio: Upbeat jellyfolk shopkeeper who shelters people caught outside by the Colossus. Disapproves of Dench. Her supplier Sal is missing. */
 
@@ -11,12 +11,12 @@ TODO: scene for Pearl in Act 2.
 * <<link "Lose trust (-10)" `passage()`>><<trust "Pearl" -10>><</link>>
 
 [[Pearl|Codex Pearl]]
-[[Back to Districts 3 and 4|A2 Districts 3 and 4]]
+[[Back to Thresan and Diyon|A2 Thresan and Diyon]]
 
 
 :: Codex Pearl [codex char-Pearl] {"position":"2390,890","size":"100,100"}
 !Pearl
-''Where:'' District 3
+''Where:'' Thresan
 ''Appears in:'' [[Act 2|A2 Pearl]]
 <<if $trust["Pearl"] isnot undefined>>''Trust:'' <<print $trust["Pearl"]>><</if>>
 
@@ -26,13 +26,13 @@ TODO: scene for Pearl in Act 2.
 
 ''Gender:'' Female (She/Her) 
 
-''Origin:'' Jellyfolk Atlantean
+''Origin:'' Jellyfolk Koralean
 
 ''Occupation:'' General Store Shopkeep
 
 ''Faction (if any):'' N/A
 
-''Resident of the district:'' District 3
+''Resident of the district:'' Thresan
 
 ''Physical description:'' 
 
@@ -40,9 +40,9 @@ Pearl is a short, plump Jellyfolk female. Her skin is a soft purple with lime-gr
 
 ''Overview:'' 
 
-Pearl was originally born with her siblings in District 1, and apprenticed under her parents in their general store there. She had a good upbringing; a loving family, good education, plenty of friends. As her older brother was going to be taking over the main store, Pearl offered to move to District 3 and start a sister store there upon reaching adulthood. Expanding the business was a smart move, and Pearl lived comfortably, making connections within her new community and helping her family at the same time. She most enjoyed hearing the tales from travelers from both other districts and outside the city.
+Pearl was originally born with her siblings in Luxial, and apprenticed under her parents in their general store there. She had a good upbringing; a loving family, good education, plenty of friends. As her older brother was going to be taking over the main store, Pearl offered to move to Thresan and start a sister store there upon reaching adulthood. Expanding the business was a smart move, and Pearl lived comfortably, making connections within her new community and helping her family at the same time. She most enjoyed hearing the tales from travelers from both other districts and outside the city.
 
-However, when the Bleaching began, business dropped steeply. Pearl lost contact with her family in District 1, and she watched those warm, friendly connections she’d made die away. As she’s been lucky that her shop hasn’t been damaged yet by the Colossus, she has taken assisting anyone caught out on the street, either by giving them an indoor area to rest and regroup, or by offering supplies so that they can keep safe. With trade so disrupted, she isn’t sure exactly how long she can keep any of this up, or even if her family is safe in District 1.
+However, when the Bleaching began, business dropped steeply. Pearl lost contact with her family in Luxial, and she watched those warm, friendly connections she’d made die away. As she’s been lucky that her shop hasn’t been damaged yet by the Colossus, she has taken assisting anyone caught out on the street, either by giving them an indoor area to rest and regroup, or by offering supplies so that they can keep safe. With trade so disrupted, she isn’t sure exactly how long she can keep any of this up, or even if her family is safe in Luxial.
 
 ''Relationships & Connections:'' 
 
@@ -52,7 +52,7 @@ However, when the Bleaching began, business dropped steeply. Pearl lost contact 
 
 ''World knowledge:'' 
 
-Pearl was previously very well-informed, especially when it came to the goings on of Districts 1, 2, 3, and 4. However, with the chaos of the Bleaching and the search for Sir Richard Black, her information is spotty. She is better informed than most in her district, if only because she has interacted with more people as they seek shelter or supplies, but rumors only go so far.
+Pearl was previously very well-informed, especially when it came to the goings on of Luxial, Ryman, Thresan, and Diyon. However, with the chaos of the Bleaching and the search for Sir Richard Black, her information is spotty. She is better informed than most in her district, if only because she has interacted with more people as they seek shelter or supplies, but rumors only go so far.
 
 ''Goal & Obstacle:'' 
 
@@ -60,12 +60,12 @@ Pearl is trying to keep others safe and together, as best she can with the resou
 
 ''Initial perception of the Player Character:'' 
 
-Pearl is rather excited to meet the MC, having heard rumors of non-Atlanteans before the Colossus took up residence, and is inclined to being as helpful as possible.
+Pearl is rather excited to meet the MC, having heard rumors of non-Koraleans before the Colossus took up residence, and is inclined to being as helpful as possible.
 
 ''Speech patterns & Vocal profile:'' 
 
 1. Pearl speaks with a slightly deeper tone. She speaks slowly and calmly, and does not hide her emotions well.
-2. Pearl has a slightly elevated vocabulary compared to others in Districts 3 and 4, however she does try to mimic the speech patterns of her new community more than not. She tries to avoid any form of negative speech, and is exceedingly congenial.
+2. Pearl has a slightly elevated vocabulary compared to others in Thresan and Diyon, however she does try to mimic the speech patterns of her new community more than not. She tries to avoid any form of negative speech, and is exceedingly congenial.
 
 ''Line Sample:''
 
@@ -81,17 +81,17 @@ Pearl: The last folks that came through said that the Colossus was only a few bl
 /*Meet Pearl in Act 2*/
 
 :: A2 Meet Pearl [character act2 char-Pearl]
-!D3 General Store
-//Act 2, D3 General Store//
+!Thresan General Store
+//Act 2, Thresan General Store//
 
 <<set _dlgWho to "Pearl">><<set _dlgT to -0.7>>\
 <div id="dlg"><<include "A2 Meet Pearl 1">></div>
 
 :: A2 Meet Pearl 1 [dialogue act2 char-Pearl]
-<<stage "You enter a small enclosed space that functions as District 3's general store. It seems like this was once a well stocked shop, based on the amount of shelves and signage, but there are now a lot of empty spots and baskets where product used to be. The door to the back room is open and you can see a few Atlanteans huddled around a pot, pouring soup into their mugs.">>
+<<stage "You enter a small enclosed space that functions as Thresan's general store. It seems like this was once a well stocked shop, based on the amount of shelves and signage, but there are now a lot of empty spots and baskets where product used to be. The door to the back room is open and you can see a few Koraleans huddled around a pot, pouring soup into their mugs.">>
 
-<<stage "A bell rings as you enter and you see a short, plump Jellyfolk Atlantean float out of the back room.">>  
-<<say "Pearl" "Welcome to General Goods and Gears! What can - oh my. Please forgive me, I wasn't expecting you to be a non-Atlantean.">>
+<<stage "A bell rings as you enter and you see a short, plump Jellyfolk Koralean float out of the back room.">>  
+<<say "Pearl" "Welcome to General Goods and Gears! What can - oh my. Please forgive me, I wasn't expecting you to be a non-Koralean.">>
 <<stage "Her bubbly personality comes through even from that short welcome and you instantly feel like you've found a safe space and someone you can trust.">>
 <<choices>>
 <<reply "Hello! Wow, this place seems so warm and inviting!" "A2 Meet Pearl 2">>
@@ -108,13 +108,13 @@ Pearl: The last folks that came through said that the Colossus was only a few bl
 <<stage "She looks over the list and shakes her head.">>
 <<say "Pearl" "I'm afraid I don't have any of these. When did Sabelle take on an apprentice?">>
 <<choices>>
-<<reply "Oh, I'm not their apprentice. We found a schematic for a machine that could help with the illness that's spreading, in my friend, Richard's research station. Sabelle agreed to help build it if I can track down the parts." "A2 Meet Pearl 4">>
+<<reply "Oh, I'm not their apprentice. We found a schematic for a machine that could help with the Bleaching that's spreading in my friend Richard's research station. Sabelle agreed to help build it if I can track down the parts." "A2 Meet Pearl 4">>
 <</choices>>
 
 :: A2 Meet Pearl 4 [dialogue act2 char-Pearl]
-<<say "Pearl" "Ooh I see. Was that research station perhaps in District 1? Do you know how things are faring there?">>
+<<say "Pearl" "Ooh I see. Was that research station perhaps in Luxial? Do you know how things are faring there?">>
 <<stage "She floats further away from the doorway to the back room and motions for you to follow.">>
-<<say "Pearl" "Communication has been cut off ever since the Bleaching spread and I don't even know if Kelp is alright - my brother, he runs the general store in District 1. I try to put on a brave face for the community, but I'm really starting to worry.">>
+<<say "Pearl" "Communication has been cut off ever since the Bleaching spread and I don't even know if Kelp is alright - my brother, he runs the general store in Luxial. I try to put on a brave face for the community, but I'm really starting to worry.">>
 <<choices>>
 <<reply "I'm sorry, I haven't seen your brother." "A2 Meet Pearl 5">>
 <</choices>>
