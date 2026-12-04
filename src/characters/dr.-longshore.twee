@@ -70,11 +70,13 @@ Luxial's Koralean Researchers
 
 /* Dialogue for meeting Dr. Longshore in Act 1*/
 
-<<set _dlgWho to "Dr. Longshore">><<set _dlgT to -0.7>>\
-<div id="dlg"><<include "A1 Meet Dr. Longshore 1">></div>
+:: A1 Meet Dr. Longshore [character act1 char-Dr. Longshore]
 
 !Outside Koralis Luxial research lab
 //Act 1, Dr. Longshore’s Lab//
+
+<<set _dlgWho to "Dr. Longshore">><<set _dlgT to -0.7>>\
+<div id="dlg"><<include "A1 Meet Dr. Longshore 1">></div>
 
 :: A1 Meet Dr. Longshore 1 [dialogue act1 char-Dr. Longshore]
 <<stage "A scientist stands hunched over a table scouring through research notes as you approach. After a long minute of them seemingly ignoring your presence, you clear your throat.">>
