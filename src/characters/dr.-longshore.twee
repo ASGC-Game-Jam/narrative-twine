@@ -68,6 +68,88 @@ Luxial's Koralean Researchers
 
 <<say "Dr. Longshore" "You just grabbed some of the coral? With your bare hands?">>
 
+/* Dialogue for meeting Dr. Longshore in Act 1*/
+
+!Outside Koralis Luxial research lab
+//Act 1, Dr. Longshore’s Lab//
+
+<<set _dlgWho to "Dr. Longshore">><<set _dlgT to -0.7>>\
+<div id="dlg"><<include "A1 Meet Dr. Longshore 1">></div>
+
+:: A1 Meet Dr. Longshore 1 [dialogue act1 char-Dr. Longshore]
+<<stage "A scientist stands hunched over a table scouring through research notes as you approach. After a long minute of them seemingly ignoring your presence, you clear your throat.">>
+<<say "Dr. Longshore" "Did that research assistant let you in here?">>
+<<choices>>
+<<reply "I heard I could find a Dr. Longshore here?" "A1 Meet Dr. Longshore 2">>
+<</choices>>
+
+:: A1 Meet Dr. Longshore 2 [dialogue act1 char-Dr. Longshore]
+<<say "Dr. Longshore" "You heard correct; I am Dr. Longshore. Is there something you need, or are you wasting my time?">>
+<<choices>>
+<<reply "I wanted to ask you about the Bleaching disease." "A1 Meet Dr. Longshore 3a" 10>>
+<<reply "Not at the moment, no." "A1 Meet Dr. Longshore 3b" -10>>
+<</choices>>
+
+:: A1 Meet Dr. Longshore 3a [dialogue act1 char-Dr. Longshore]
+<<stage "All at once, you have Dr. Longshore’s rapt attention.">>
+<<say "Dr. Longshore" "The Bleaching disease? What would an outsider like you know about that?">>
+<<choices>>
+<<reply "Admittedly, I don’t know much about it, but I’ve seen the effect the Bleaching disease is having on Koralis. I wanted to know if there was anything that could be done about it for everyone’s sake." "A1 Meet Dr. Longshore 5">>
+<</choices>>
+
+:: A1 Meet Dr. Longshore 3b [dialogue act1 char-Dr. Longshore]
+<<say "Dr. Longshore" "You disrupted my research to ask after me and nothing more? When I get my hands on that assistant later…">>
+<<stage "You wince as you remember the clear reason you had for seeking out Dr. Longshore to begin with.">>
+<<choices>>
+<<reply "Actually, I just remembered why I’m here." "A1 Meet Dr. Longshore 4">>
+<</choices>>
+
+:: A1 Meet Dr. Longshore 4 [dialogue act1 char-Dr. Longshore]
+<<stage "Dr. Longshore stares at you, though you can’t quite tell if they’re glaring or not. After a minute, they turn their hand over in a ‘get on with it’ gesture.">>
+<<choices>>
+<<reply "Admittedly, I don’t know much about it, but I’ve seen the effect the Bleaching disease is having on Koralis. I wanted to know if there was anything that could be done about it for everyone’s sake." "A1 Meet Dr. Longshore 5">>
+<</choices>>
+
+:: A1 Meet Dr. Longshore 5 [dialogue act1 char-Dr. Longshore] 
+<<say "Dr. Longshore" "You want to help? The very statement is absurd.">>
+<<stage "Dr. Longshore grabs a fistful of notes and shakes them in your direction.">>
+<<say "Dr. Longshore" "All of these are meticulously curated notes about the disease and its progression. I won’t accept aid from someone who doesn’t know anything about it.">>
+<<choices>>
+<<reply "But wouldn’t that make me useful? I might discover something that someone more familiar with the disease would miss. Something that you could compare to all of your current research…?" "A1 Meet Dr. Longshore 6">>
+<</choices>>
+
+:: A1 Meet Dr. Longshore 6 [dialogue act1 char-Dr. Longshore] 
+<<stage "Dr. Longshore goes quiet as they consider you for a long minute. Eventually, they sigh, one hand pinching the bridge of their nose.">>
+<<say "Dr. Longshore" "I am most definitely going to come to regret this, but…fine. IF you find any new information I have yet to cross-reference against my current research, I will accept it and allow your aid. But if you bring me something useless, you’ll never step foot in this lab again. Now get out, I’m busy.">>
+<<stage "Not wanting to press your luck any further, you exit the lab and leave Dr. Longshore to their notes.">>
+
+<<set _dlgT += 0.9>>\
+<div class="dlg-line" @style="'animation-delay:' + _dlgT + 's'">\
+//Conversation over. Dr. Longshore’s trust is now <<print $trust["Dr. Longshore"]>>.//
+[[Back to Act 1|Act 1]]
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 [[Back to Codex|Codex]]
 
 
