@@ -64,6 +64,9 @@ TODO: scene for Eelis in Act 3.
 <<say "Eelis" "Hey there, Doc. Ya’ see any cool fish today?">>
 <<say "Eelis" "Catch me if ya’ can, ya’ starfish!">>
 
+''Scenes:''
+[[Meet Eelis (click-through dialogue)|A3 Eelis Talk]]
+
 [[Back to Codex|Codex]]
 
 /*Meet Eelis in Act 3*/
