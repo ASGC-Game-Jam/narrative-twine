@@ -59,6 +59,9 @@ TODO: scene for Soothira Waves in Act 4.
 <<say "Soothira Waves" "My dearest sister, I hope you’ve brought comfort to many good souls today.">>
 <<say "Soothira Waves" "I hope the boss and the retreat are doing well without me…">>
 
+''Scenes:''
+[[Meet Soothira (click-through dialogue)|A4 Soothira Waves Talk]]
+
 /*Meet Serena Waves in Act 1*/
 
 :: A4 Soothira Waves Talk [character act4 char-Soothira Waves]
