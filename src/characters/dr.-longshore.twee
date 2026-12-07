@@ -68,6 +68,9 @@ Luxial's Koralean Researchers
 
 <<say "Dr. Longshore" "You just grabbed some of the coral? With your bare hands?">>
 
+''Scenes:''
+[[Meet Dr. Longshore|A1 Meet Dr. Longshore]]
+
 /* Dialogue for meeting Dr. Longshore in Act 1*/
 
 :: A1 Meet Dr. Longshore [character act1 char-Dr. Longshore]
