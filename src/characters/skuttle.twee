@@ -154,7 +154,7 @@ Skuttle initially has a very low trust score of the Player, in the same way that
 <<stage "You get ready to feel inspired by this lesson in relf-reliance.">>
 <<say "Skuttle" "You?" "condescending">>
 <<choices>>
-<<reply "Um... Yes?" "A4 Skuttle Talk 4c" 5>>
+<<reply "Um... Yes?" "A4 Skuttle Talk 4c" >>
 <</choices>>
 
 :: A4 Skuttle Talk 4c [dialogue act4 char-Skuttle] {"position":"570,1850","size":"100,100"}
@@ -175,7 +175,7 @@ Skuttle initially has a very low trust score of the Player, in the same way that
 <<stage "Another booming metallic sound. Ever so slowly the door to the shelter creaks open. In the darkness inside you can just about see an angular, agitated figure, wearing a tattered Post Office uniform and a crooked smile.">>
 <<say "Skuttle" "I knew you were a smart one!" "condescending">>
 <<choices>>
-<<reply "Um... Thanks?" "A4 Skuttle Talk 4d" 5>>
+<<reply "Um... Thanks?" "A4 Skuttle Talk 4d" >>
 <</choices>>
 
 :: A4 Skuttle Talk 4d [dialogue act4 char-Skuttle] {"position":"570,1850","size":"100,100"}
