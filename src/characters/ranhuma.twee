@@ -1,4 +1,120 @@
-:: A4 Ranhuma [character act4 todo char-Ranhuma] {"position":"1870,890","size":"100,100"}
+:: StoryTitle
+Ranhuma
+
+
+:: StoryData
+{
+  "ifid": "7AC332DA-FA52-4F6A-9C1B-037B4E246770",
+  "format": "SugarCube",
+  "format-version": "2.37.3",
+  "tag-colors": {
+    "test": "green"
+  },
+  "zoom": 0.6
+}
+
+
+:: A3 Ranhuma Talk [character char-Ranhuma act3] {"position":"500,1400","size":"100,100"}
+!The healing foam
+//Act 3, While undercover in the healing foam//
+
+<<set _dlgWho to "Ranhuma">><<set _dlgT to -0.7>>\
+<div id="dlg"><<include "A3 Ranhuma Talk 1">></div>
+
+
+:: A3 Ranhuma Talk 1 {"position":"625,1400","size":"100,100"}
+<<stage "You are undercover in the healing foam. After talking to Milo Mussel, he rats you out to the guards. Soon after, you see the big boss, Ranhuma, rounding the corner.">>
+<<say "Ranhuma" "Oh oh oh... The comber oft finds himself just outside the eels lair, but should never care to wander in." "suspicious">>
+<<say "Ranhuma" "And you, little comber, are not supposed to be here.">>
+<<choices>>
+<<reply "Oh hey Ranhuma, fancy meeting you here." "A3 Ranhuma Talk 2">>
+<<reply "I just walked in without getting stopped. You really should get some better staff." "A3 Ranhuma Talk 2" -5>>
+<</choices>>
+
+
+:: A3 Ranhuma Talk 2 {"position":"750,1400","size":"100,100"}
+<<stage "Ranhuma strokes his tusk and squints his eyes at you.">>
+<<say "Ranhuma" "I am curious, why did you come here? I already gave you the records. Yet now I find you bothering my patients." "Contemplating">>
+<<choices>>
+<<reply "I am looking for mister Mussel here, his sister is worried about him ." "A3 Ranhuma Talk 3A" >>
+<<reply "I heard you have a miracle drink that is supposed to cure all your stress. I just wanted to come and see." "A3 Ranhuma Talk 3B" >>
+<</choices>>
+
+
+:: A3 Ranhuma Talk 3A {"position":"875,1350","size":"100,100"}
+<<say "Ranhuma" "The shoal sticks together through thick and thin, that is true. But worry she must not for Milo here is fully at peace here at the healing foam." >>
+<<stage "Ranhuma walks over and puts one of his flippers on Milo's shoulder. ">>
+<<say "Ranhuma" "His mind is like a jellyfish drifting in the serenity of the ocean. He does not want to leave." "Proud" >>
+<<choices>>
+<<reply "Oh I am happy to hear that, I will let Jane Mussel know." "A3 Ranhuma Talk 5" >>
+<<reply "Speak a bit more plainly please, these metaphors are making my head hurt." "A3 Ranhuma Talk 3Aa" -5>>
+<<reply "I heard you have a miracle drink that is supposed to cure all your stress. What is all that about?" "A3 Ranhuma Talk 3B" >>
+<</choices>>
+
+
+:: A3 Ranhuma Talk 3Aa {"position":"1000,1275","size":"100,100"}
+<<stage "Ranhuma looks at you with a dissapointed look.">>
+<<say "Ranhuma" "That was a simile, not a metaphor. It is like I feared..." >>
+
+<<include "A3 Ranhuma Talk 4">>
+
+
+
+:: A3 Ranhuma Talk 3B {"position":"875,1625","size":"100,100"}
+<<stage "Ranhuma hums a low hum of approval.">>
+<<say "Ranhuma" "You have heard about the drink? Well it is a the culmination of years of experience and medition. Pure essence of peace and serenity. Nirvana in a bottle." "Proud" >>
+<<choices>>
+<<reply "That makes no sense, how can you put serenity in a bottle." "A3 Ranhuma Talk 3Ba" -5 >>
+<<reply "Oh cool, can I try it?" "A3 Ranhuma Talk 3Bb" 5 >>
+<</choices>>
+
+
+:: A3 Ranhuma Talk 3Ba {"position":"1000,1550","size":"100,100"}
+<<say "Ranhuma" "Of course you would not understand. I can see the cloud of darkness hanging around you. Like a shark is stalking your mind." "Irritated" >>
+
+<<include "A3 Ranhuma Talk 4">>
+
+
+:: A3 Ranhuma Talk 3Bb {"position":"1000,1675","size":"100,100"}
+<<say "Ranhuma" "You would have to be a patient here..." >>
+
+<<include "A3 Ranhuma Talk 4">>
+
+
+:: A3 Ranhuma Talk 4 {"position":"1150,1400","size":"100,100"}
+<<say "Ranhuma" "You are very stressed. Maybe you should consider a stay here at the Healing Foam." >>
+
+<<choices>>
+<<reply "I am a little bit stressed yeah, but sadly I cannot stay here. I have work to do." "A3 Ranhuma Talk 5" >>
+<<reply "Staying here? No thank you, I would rather spend my time on something useful." "A3 Ranhuma Talk 5" -5>>
+<<reply "No I have to get going anyway." "A3 Ranhuma Talk 5" >>
+<</choices>>
+
+
+:: A3 Ranhuma Talk 5 {"position":"1300,1400","size":"100,100"}
+<<say "Ranhuma" "Hmmm, yes a well, from smallest crab to the oldest greenland shark, everything must come to an end. And so, your time here is at an end as well. Please follow me outside." >>
+<<stage "He grabs you by the arm, without contempt but firmly, and guides you to the exit.">>
+<<say "Ranhuma" "Thank you for your visit, please don't attempt to sneak in again." >>
+<<choices>>
+<<reply "I won't!" "A3 Ranhuma Talk 6" 5 >>
+<<reply "You won't get rid of me so easily Ranhuma." "A3 Ranhuma Talk 6" -5>>
+<<reply "Okay Bye" "A3 Ranhuma Talk 6" >>
+<</choices>>
+
+
+
+
+:: A3 Ranhuma Talk 6 {"position":"1425,1400","size":"100,100"}
+<<stage "Ranhuma looks at you as you walk away.">>
+
+//Conversation over. Ranhuma's trust is now <<print $trust["Ranhuma"]>>.//
+
+[[Talk to Ranhuma again|A3 Ranhuma Talk]]
+
+[[Back to Act 3|Act 3]]
+
+
+:: A4 Ranhuma [character act4 todo char-Ranhuma] {"position":"1225,900","size":"100,100"}
 <<meet "Ranhuma">>
 //Act 4, Healing Foam//
 
@@ -11,7 +127,8 @@ TODO: scene for Ranhuma in Act 4.
 [[Ranhuma|Codex Ranhuma]]
 [[Back to Healing Foam|A4 Healing Foam]]
 
-:: Codex Ranhuma [codex char-Ranhuma todo] {"position":"2260,1610","size":"100,100"}
+
+:: Codex Ranhuma [codex char-Ranhuma todo] {"position":"450,1100","size":"100,100"}
 !Ranhuma
 ''Where:'' Healing Foam
 ''Appears in:'' [[Act 4|A4 Ranhuma]]
@@ -70,5 +187,3 @@ Ranhuma: The only thing more dangerous than a troubled mind is a restless spirit
 
 
 [[Back to Codex|Codex]]
-
-
