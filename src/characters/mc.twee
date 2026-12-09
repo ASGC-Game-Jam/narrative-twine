@@ -7,6 +7,11 @@
 ''Appears in:'' not on screen (see Endings / references)
 <<if $trust["MC"] isnot undefined>>''Trust:'' <<print $trust["MC"]>><</if>>
 
+''Archetypes:''
+1) kind/cheerful/empathetic
+2) sarcastic/snarky/rude/selfish
+3) neutral/civil/logical
+
 The player character, sent by the Oceanography Council.
 
 [[Back to Codex|Codex]]
