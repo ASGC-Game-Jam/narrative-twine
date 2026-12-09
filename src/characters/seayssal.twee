@@ -84,7 +84,8 @@ Seayssal does not speak through words. Instead, it communicates through telepath
 <<set _dlgWho to "Seayssal">><<set _dlgT to -0.7>>\
 <div id="dlg"><<include "A1 Meet Seayssal 1">></div>
 
-:: A1 Meet Seayssal 1 [dialogue act1 char-Seayssal] {"position":"600,2100","size":"100,100"}
+:: A1 Meet Seayssal 1 [dialogue act1 char-Seayssal]
+
 <<stage "The submarine propels you ever closer to your destination. However, you notice something amiss. At a loss, you grab your radio to get in touch with someone from the Oceanography Council.">>
 <<say "Gerold Granite" "Gerold Granite, speaking.">>
 <<choices>>

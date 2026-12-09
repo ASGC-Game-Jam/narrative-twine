@@ -88,14 +88,16 @@
 
 
 
-:: npca-asked2-options {"position":"475,3225","size":"100,100"}
+:: npca-asked2-options
+
 <<choices>>
     <<reply "[For Devs] Break roleplay and check Quest Beats." "a3mainquest-beats">>
     <<reply "Give me his session records. Anything that suggests what his plans are." "npca-records">>
 <</choices>>
 
 
-:: npca-records {"position":"600,3225","size":"100,100"}
+:: npca-records
+
 <<if $trust["Ranhuma"] <= 40>>
     <<say "$rh" "Now WHY would I break client privilege for the likes of *you*?" "Livid">>
     <<stage "You beckon the seal given to you by the King at the livid walrus.">>
@@ -120,7 +122,8 @@
 <div id="dlg"><<include "npcb-intro">></div>
 
 
-:: npcb-intro {"position":"850,3225","size":"100,100"}
+:: npcb-intro
+
 <<stage "You just spoke with $gb.">>
 
 <<choices>>
@@ -129,7 +132,8 @@
 
 
 
-:: A3MainQuestInit {"position":"975,3225","size":"100,100"}
+:: A3MainQuestInit
+
 /* Storing Char Names in Variables */
 <<set $rh = "Ranhuma">>
 <<set $gb = "Gumboh">>
@@ -139,7 +143,8 @@
 
 
 /* PLOT AND GAMEPLAY BEATS FOR THE QUEST */
-:: a3mainquest-beats {"position":"1100,3225","size":"100,100"}
+:: a3mainquest-beats
+
 !!Act 3 List of Objectives (with Descriptions)
 
 <<stage "> (DONE) <s><b>Speak with npcA at locA:</b> npcA has details about something.</s>">>

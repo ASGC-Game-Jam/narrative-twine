@@ -73,7 +73,8 @@ She uses every-day-life words. She’ll usually speak rather briefly when talkin
 
 /*Meet Serena Waves in Act 1*/
 
-:: A1 Serena Waves Talk [character act1 char-Serena Waves] {"position":"225,2225","size":"100,100"}
+:: A1 Serena Waves Talk [character act1 char-Serena Waves]
+
 !Alleyway in Luxial
 //Act 1, Meeting Serena Waves//
 

@@ -85,7 +85,8 @@ OMELIA: Even the most heart-breaking tragedy becomes the most magnificent poem w
 <div id="dlg"><<include "A2 Save Omelia">></div>
 
 
-:: A2 Save Omelia [dialogue act2 char-Omelia] {"position":"475,1600","size":"100,100"}
+:: A2 Save Omelia  [dialogue act2 char-Omelia]
+
 <<stage "Careful not to burn yourself in the tentacles, you free the singer from her shackles. How long had she been imprisoned? What did those Koraleans do in their vile attempt to 'steal' her voice?">>
 
 <<stage "Whatever the answers, Omelia Goldfin glided away from her restraints when the last bind opened, cap held high and defiance in her glowing eyes, no vestige of exhaustion or pain in her figure.">>
@@ -101,7 +102,8 @@ OMELIA: Even the most heart-breaking tragedy becomes the most magnificent poem w
 <</choices>>
 
 
-:: A2 Save Omelia 2a [dialogue act2 char-Omelia] {"position":"600,1600","size":"100,100"}
+:: A2 Save Omelia 2a [dialogue act2 char-Omelia]
+
 <<say "Omelia" "Oh, how //noble!// Tell me, gallant hero, what are you here to research?" "wary">>
 
 <<choices>>
@@ -113,7 +115,8 @@ OMELIA: Even the most heart-breaking tragedy becomes the most magnificent poem w
 <</choices>>
 
 
-:: A2 Save Omelia 2b [dialogue act2 char-Omelia] {"position":"725,1600","size":"100,100"}
+:: A2 Save Omelia 2b [dialogue act2 char-Omelia]
+
 <<stage "Omelia raises her head and sneers at you, and you have never felt smaller in your entire life.">>
 
 <<say "Omelia" "So that's why you //saved// me, so that //you// may use me." "angry">>
@@ -127,7 +130,8 @@ OMELIA: Even the most heart-breaking tragedy becomes the most magnificent poem w
 <</choices>>
 
 
-:: A2 Save Omelia 3 [dialogue act2 char-Omelia] {"position":"850,1600","size":"100,100"}
+:: A2 Save Omelia 3 [dialogue act2 char-Omelia]
+
 <<stage "Omelia looks you up and down.">>
 
 <<stage "You feel the urge to squirm away from her gaze, but you resist it, presuming she wouldn't take well to signs of cowardice.">>
@@ -143,7 +147,8 @@ OMELIA: Even the most heart-breaking tragedy becomes the most magnificent poem w
 <</choices>>
 
 
-:: A2 Save Omelia 4 [dialogue act2 char-Omelia] {"position":"975,1600","size":"100,100"}
+:: A2 Save Omelia 4 [dialogue act2 char-Omelia]
+
 <<stage "Omelia smiles, but there is no warmth behind it. No, her smile is as cold as the deep waters outside the city.">>
 
 <<say "Omelia" "Omelia Goldfin doesn't have to do anything.">>
@@ -158,7 +163,8 @@ OMELIA: Even the most heart-breaking tragedy becomes the most magnificent poem w
 [[Back to Act 2|Act 2]]
 
 
-:: A2 Save Omelia 5 [dialogue act2 char-Omelia] {"position":"1100,1600","size":"100,100"}
+:: A2 Save Omelia 5 [dialogue act2 char-Omelia]
+
 <<stage "A hint of a smile.">>
 
 <<stage "For her, this is a game, and one she enjoys playing.">>

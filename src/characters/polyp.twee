@@ -90,7 +90,8 @@ Polyp: Do you know what the Bleaching is? My mom says it makes someone very sick
 <div id="dlg"><<include "A2 Polyp Talk 1">></div>
 
 
-:: A2 Polyp Talk 1 [dialogue act2 char-Polyp] {"position":"225,1850","size":"100,100"}
+:: A2 Polyp Talk 1 [dialogue act2 char-Polyp]
+
 <<stage "You find a child looking around the fallen colossus, as if he has lost something.">>
 <<stage "They raise their eyes and, with a start, find you observing them.">>
 <<say "Polyp" "W-who are you? Are you s-sick, too? Y-you don't look sick, but you l-look weird…" "fearful">>
@@ -100,7 +101,8 @@ Polyp: Do you know what the Bleaching is? My mom says it makes someone very sick
 <</choices>>
 
 
-:: A2 Polyp Talk 2 [dialogue act2 char-Polyp] {"position":"350,1850","size":"100,100"}
+:: A2 Polyp Talk 2 [dialogue act2 char-Polyp]
+
 <<say "Polyp" "You are 'ruman'?">>
 <<say "Polyp" "What's 'ruman'?">>
 <<say "Polyp" "Did you come from the outside?">>
@@ -110,7 +112,8 @@ Polyp: Do you know what the Bleaching is? My mom says it makes someone very sick
 <</choices>>
 
 
-:: A2 Polyp Talk 3 [dialogue act2 char-Polyp] {"position":"475,1850","size":"100,100"}
+:: A2 Polyp Talk 3 [dialogue act2 char-Polyp]
+
 <<say "Polyp" "I'm looking for my best friend, Ebbi…">>
 <<say "Polyp" "He disappeared when the big, mean monster appeared" "sad">>
 <<say "Polyp" "Uncle Loch says Ebbi is gone, but I don't believe him!" "determined">>
@@ -120,7 +123,8 @@ Polyp: Do you know what the Bleaching is? My mom says it makes someone very sick
 <</choices>>
 
 
-:: A2 Polyp Talk 4 [dialogue act2 char-Polyp] {"position":"600,1850","size":"100,100"}
+:: A2 Polyp Talk 4 [dialogue act2 char-Polyp]
+
 <<stage "The child's eyes shine, and you can't help but smile at his youthful optimism. In times like these, everyone needed some of that.">>
 <<say "Polyp" "Thank you, thank you, 'ruman'!" "excited">>
 <<say "Polyp" "I'll do it, I'll tell you lots of stories!">>
