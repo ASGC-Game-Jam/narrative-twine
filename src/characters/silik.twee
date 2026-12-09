@@ -75,8 +75,7 @@ Home Faction - They feared and distrusted him when he lived with him, and easily
 <<set _dlgWho to "Silik">><<set _dlgT to -0.7>>\
 <div id="dlg"><<include "A4 Meet Silik 1">></div>
 
-:: A4 Meet Silik 1 [dialogue act4 char-Silik]
-
+:: A4 Meet Silik 1 [dialogue act4 char-Silik] {"position":"225,2350","size":"100,100"}
 <<stage "A tense silence greets you as you enter The Wilds, the water thick with anxiety and despair. In the distance you spot a rundown shack and head toward it, hoping to get some answers from a local.">>
 
 <<stage "You knock on the door, but there's no response from within. The hinges creak as you push the door open. A hacking cough the only thing greeting you as you enter the dimly lit home.">>
@@ -111,8 +110,7 @@ Home Faction - They feared and distrusted him when he lived with him, and easily
 <<reply "Thank you for pointing me in a direction. Rest assured, I will find a cure for all of you." "A4 Meet Silik 5">>
 <</choices>>
 
-:: A4 Meet Silik 5 [dialogue act4 char-Silik]
-
+:: A4 Meet Silik 5 [dialogue act4 char-Silik] {"position":"725,2350","size":"100,100"}
 <<stage "Silik wheezes with laughter which aggravates his throat and causes him to cough some more. Once he regains his breath, he stares at you intensely.">>
 
 <<say "Silik" "You find cure? Happy, happy day.">>

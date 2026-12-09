@@ -131,7 +131,7 @@ SABELLE: (about stealing from the rich) They won’t even notice if I grab a thi
 <<reply "Castella found this schematic among the things left behind when he disappeared. She said you were the one to see about building something." "A2 Meet Sabelle 5">>
 <</choices>>
 
-:: A2 Meet Sabelle 5 [dialogue act2 char-Sabelle]
+:: A2 Meet Sabelle 5 [dialogue act2 char-Sabelle] {"position":"725,1975","size":"100,100"}
 <<stage "Sabelle's eyes light up as you mention the schematic.">>
 <<say "Sabelle" "Shoulda started with that! Castella's right; haven't met a schematic I couldn't build! Let's see it.">>
 <<stage "You hand over the schematic and Sabelle spreads it across their table, pushing aside a few things. They spend a few moments studying it, muttering to themselves. You think it best not to interrupt.">>
@@ -141,7 +141,6 @@ SABELLE: (about stealing from the rich) They won’t even notice if I grab a thi
 <<choices>>
 <<reply "Can you procure them?" "A2 Meet Sabelle 6">>
 <</choices>>
- 
 :: A2 Meet Sabelle 6 [dialogue act2 char-Sabelle]
 <<say "Sabelle" "These are rare; not common parts that can be found scavenging. Could try to find a workaround, but that would take some time.">>
 <<choices>>

@@ -71,8 +71,7 @@ TODO: scene for Eelis in Act 3.
 
 /*Meet Eelis in Act 3*/
 
-:: A3 Eelis Talk [character act3 char-Eelis]
-
+:: A3 Eelis Talk [character act3 char-Eelis] {"position":"1225,975","size":"100,100"}
 !Thresan Slums
 //Act 3, Meeting Eelis//
 

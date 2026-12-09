@@ -73,8 +73,7 @@ Luxial's Koralean Researchers
 
 /* Dialogue for meeting Dr. Longshore in Act 1*/
 
-:: A1 Meet Dr. Longshore [character act1 char-Dr. Longshore]
-
+:: A1 Meet Dr. Longshore [character act1 char-Dr. Longshore] {"position":"1225,850","size":"100,100"}
 !Outside Koralis Luxial research lab
 //Act 1, Dr. Longshore’s Lab//
 

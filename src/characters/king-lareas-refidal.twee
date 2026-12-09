@@ -73,8 +73,7 @@ Angler - King Lareas denies that Esveas escaped from him because he didn’t ret
 
 /*Meet King Lareas Refidal in Act 1*/
 
-:: A1 Meet King Lareas Refidal [character act1 char-King Lareas Refidal]
-
+:: A1 Meet King Lareas Refidal [character act1 char-King Lareas Refidal] {"position":"225,1475","size":"100,100"}
 !The Royal Palace of Koralis
 //Act 1, The King's Throne Room//
 

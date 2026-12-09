@@ -64,8 +64,7 @@ TODO: scene for Soothira Waves in Act 4.
 
 /*Meet Serena Waves in Act 1*/
 
-:: A4 Soothira Waves Talk [character act4 char-Soothira Waves]
-
+:: A4 Soothira Waves Talk [character act4 char-Soothira Waves] {"position":"725,2725","size":"100,100"}
 !Spa in Luxial
 //Act 4, Meeting Soothira Waves//
 
