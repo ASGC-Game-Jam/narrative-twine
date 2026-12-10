@@ -15,15 +15,15 @@ Ranhuma
 
 
 :: A3 Ranhuma Talk [character char-Ranhuma act3] {"position":"500,1400","size":"100,100"}
-!The healing foam
-//Act 3, While undercover in the healing foam//
+!Healing Foam
+//Act 3, While undercover in Healing Foam//
 
 <<set _dlgWho to "Ranhuma">><<set _dlgT to -0.7>>\
 <div id="dlg"><<include "A3 Ranhuma Talk 1">></div>
 
 
 :: A3 Ranhuma Talk 1 {"position":"625,1400","size":"100,100"}
-<<stage "You are undercover in the healing foam. After talking to Milo Mussel, he rats you out to the guards. Soon after, you see the big boss, Ranhuma, rounding the corner.">>
+<<stage "You are undercover in the Healing Foam. After talking to Milo Mussel, he rats you out to the guards. Soon after, you see the big boss, Ranhuma, rounding the corner.">>
 <<say "Ranhuma" "Oh oh oh... The comber oft finds himself just outside the eels lair, but should never care to wander in." "suspicious">>
 <<say "Ranhuma" "And you, little comber, are not supposed to be here.">>
 <<choices>>
@@ -42,7 +42,7 @@ Ranhuma
 
 
 :: A3 Ranhuma Talk 3A {"position":"875,1350","size":"100,100"}
-<<say "Ranhuma" "The shoal sticks together through thick and thin, that is true. But worry she must not for Milo here is fully at peace here at the healing foam." >>
+<<say "Ranhuma" "The shoal sticks together through thick and thin, that is true. But worry she must not for Milo here is fully at peace here at the ." >>
 <<stage "Ranhuma walks over and puts one of his flippers on Milo's shoulder. ">>
 <<say "Ranhuma" "His mind is like a jellyfish drifting in the serenity of the ocean. He does not want to leave." "Proud" >>
 <<choices>>
@@ -116,7 +116,7 @@ Ranhuma
 
 :: A4 Ranhuma [character act4 todo char-Ranhuma] {"position":"1225,900","size":"100,100"}
 <<meet "Ranhuma">>
-//Act 4, Healing Foam//
+//Act 4, //
 
 TODO: scene for Ranhuma in Act 4.
 
@@ -125,7 +125,7 @@ TODO: scene for Ranhuma in Act 4.
 * <<link "Lose trust (-10)" `passage()`>><<trust "Ranhuma" -10>><</link>>
 
 [[Ranhuma|Codex Ranhuma]]
-[[Back to Healing Foam|A4 Healing Foam]]
+[[Back to |A4 ]]
 
 
 :: Codex Ranhuma [codex char-Ranhuma todo] {"position":"450,1100","size":"100,100"}
