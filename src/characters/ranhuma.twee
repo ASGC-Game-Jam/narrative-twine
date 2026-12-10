@@ -36,13 +36,13 @@ Ranhuma
 <<stage "Ranhuma strokes his tusk and squints his eyes at you.">>
 <<say "Ranhuma" "I am curious, why did you come here? I already gave you the records. Yet now I find you bothering my patients." "Contemplating">>
 <<choices>>
-<<reply "I am looking for mister Mussel here, his sister is worried about him ." "A3 Ranhuma Talk 3A" >>
+<<reply "I am looking for mister Mussel here, his sister is worried about him." "A3 Ranhuma Talk 3A" >>
 <<reply "I heard you have a miracle drink that is supposed to cure all your stress. I just wanted to come and see." "A3 Ranhuma Talk 3B" >>
 <</choices>>
 
 
 :: A3 Ranhuma Talk 3A {"position":"875,1350","size":"100,100"}
-<<say "Ranhuma" "The shoal sticks together through thick and thin, that is true. But worry she must not for Milo here is fully at peace here at the ." >>
+<<say "Ranhuma" "The shoal sticks together through thick and thin, that is true. But worry she must not for Milo here is fully at peace here at the Healing Foam." >>
 <<stage "Ranhuma walks over and puts one of his flippers on Milo's shoulder. ">>
 <<say "Ranhuma" "His mind is like a jellyfish drifting in the serenity of the ocean. He does not want to leave." "Proud" >>
 <<choices>>
