@@ -7,10 +7,25 @@
 ''Appears in:'' not on screen (see Endings / references)
 <<if $trust["MC"] isnot undefined>>''Trust:'' <<print $trust["MC"]>><</if>>
 
-''Archetypes:''
+''Archetypes for Player Choices:''
 1) kind/cheerful/empathetic
 2) sarcastic/snarky/rude/selfish
 3) neutral/civil/logical
+
+''Name:'' Unnamed Player Character
+
+''Nicknames:''
+Kid (Gerold Granite, Eelis)
+Sweetheart in a condescending tone (Dench)
+Big Fish (Eelis)
+Investigator (Gerold Granite)
+Gallant Hero (Omelia)
+Dear (Pearl)
+'ruman (Polyp)
+Sea-soul (Soothira Waves)
+Surface-dweller (Soothira Waves)
+
+
 
 The player character, sent by the Oceanography Council.
 
