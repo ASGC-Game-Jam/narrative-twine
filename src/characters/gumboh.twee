@@ -149,7 +149,7 @@ Gumboh is, at heart, very trusting and open. They have a high trust rating from 
 <<stage "Their arms fall to their side.">>
 <<say "Gumboh" "Maybe not so close anymore. Everybody is tired. Everybody is hungry. Even you, I can tell." "weary">>
 <<stage "In one graceful movement they turn back to the cauldron, one hand slipping a bowl from the counter as the other ladles in a generous portion of piping hot soup, without a drop being spilled.">>
-<<say "Gumboh" "Lucky for you... In Gumboh's kitchen the most tired, the most hungry, eats first.">>
+<<say "Gumboh" "Lucky for you...In Gumboh's kitchen the most tired, the most hungry, eats first.">>
 <<stage "Gumboh holds the bowl towards you. Their eyes encourage you to take it. Their warm smile insists.">>
 <<choices>>
 <<reply "Thank you, Gumboh. It's a pleasure to meet you." "A3 Gumboh Talk 6a" 5>>
