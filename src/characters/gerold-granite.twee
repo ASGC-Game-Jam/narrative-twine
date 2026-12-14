@@ -78,7 +78,7 @@ TODO: scene for Gerold Granite in Act 2.
 :: A2 Gerold Council Radio Talk 1 [dialogue act2 char-GeroldGranite]
 
 <<stage "It doesn't take long for you to set the radio to the frequency you were given. Once set, a calm male voice speaks to you through the radio.">>
-<<say "Gerold Granite" "Investigator, can you hear me?" "professional" "img class="portrait" src="img/gerold_portrait.png" alt="Gerold">>
+<<say "Gerold Granite" "Investigator, can you hear me?" "professional" "<img class="portrait" src="img/gerold_portrait.png" alt="Gerold">">>
 <<timed 2s t8n>>
 <<choices>>
 <<reply "I read you." "A2 Gerold Council Radio Talk 2a" 5>>
