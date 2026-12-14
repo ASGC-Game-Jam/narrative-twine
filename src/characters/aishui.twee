@@ -170,10 +170,10 @@ Spiritual - Aishui is a god that has many Koralean followers including Gumboh. S
 <div id="dlg"><<include "A4 Aishui's Letter 1">></div>
 
 :: A4 Aishui's Letter [dialogue act4 char-Aishui]
-<<stage "Dearest Skuttle,">>
-<<stage "For the longest time, no one wanted me. I can't even remember my birth parent's faces. They're a blur alongside the rest of the families that took me in, then tossed me aside like the humans toss their items into our beloved sea. Unlike those items I was of no value, nor could I be beautifully repurposed. But Seayssal saved my life. It took us forever to find Koralis, but Seayssal insisted we find somewhere more permanent for my sake. I never wanted to make this place my home, but you welcomed us with open fins and...Oh, Seayssal's nudging me. It's wrapped around me, projecting images of the sunlight breaking through the ocean's surface. It wants me to convey its gratitude for all you've done for us over the years. My dear friend, Skuttle, I hope our friendship will shine through this dismal Bleaching and light your way back home to us. Just as you once guided us through the streets of Koralis.">>
-<<stage "With love,"
-<<stage "Aishui and Seayssal">>
+<<say "Dearest Skuttle,">>
+<<say "For the longest time, no one wanted me. I can't even remember my birth parent's faces. They're a blur alongside the rest of the families that took me in, then tossed me aside like the humans toss their items into our beloved sea. Unlike those items I was of no value, nor could I be beautifully repurposed. But Seayssal saved my life. It took us forever to find Koralis, but Seayssal insisted we find somewhere more permanent for my sake. I never wanted to make this place my home, but you welcomed us with open fins and...Oh, Seayssal's nudging me. It's wrapped around me, projecting images of the sunlight breaking through the ocean's surface. It wants me to convey its gratitude for all you've done for us over the years. My dear friend, Skuttle, I hope our friendship will shine through this dismal Bleaching and light your way back home to us. Just as you once guided us through the streets of Koralis.">>
+<<say "With love,"
+<<say "Aishui and Seayssal">>
 
 <<set _dlgT += 0.9>>\
 <div class="dlg-line" @style="'animation-delay:' + _dlgT + 's'">\
