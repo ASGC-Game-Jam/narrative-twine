@@ -73,7 +73,7 @@ Spiritual - Aishui is a god that has many Koralean followers including Gumboh. S
 /* Dialogue for meeting Aishui in Act 1*/
 
 !Koralis
-//Act 1, District 2//
+//Act 1, Ryman//
 
 <<set _dlgWho to "Aishui">><<set _dlgT to -0.7>>\
 <div id="dlg"><<include "A1 Meet Aishui 1">></div>
@@ -157,6 +157,51 @@ Spiritual - Aishui is a god that has many Koralean followers including Gumboh. S
 <div class="dlg-line" @style="'animation-delay:' + _dlgT + 's'">\
 //Conversation over. Aishui's trust is now <<print $trust["Aishui"]>>.//
 [[Back to Act 1|Act 1]]
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+:: A4 Aishui's Letter to Skuttle [character act4 char-Aishui] {"position":"440,1850","size":"100,100"}
+/* Dialogue for Aishui's letter to Skuttle in Act 4 that the player can find somewhere on their journey*/
+
+!Koralis
+//Act 4, Umbryss//
+
+<<set _dlgWho to "Aishui">><<set _dlgT to -0.7>>\
+<div id="dlg"><<include "A4 Aishui's Letter 1">></div>
+
+:: A4 Aishui's Letter [dialogue act4 char-Aishui]
+<<stage "Dearest Skuttle,">>
+<<stage "testing">>
+
+
+<<stage
+"Dearest Skuttle,
+
+testing
+
+testing">>
+
+<<set _dlgT += 0.9>>\
+<div class="dlg-line" @style="'animation-delay:' + _dlgT + 's'">\
+[[Back to Act 4|Act 4]]
 </div>
 
 [[Back to Codex|Codex]]
