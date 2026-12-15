@@ -1,0 +1,16 @@
+:: a1q3-setup [act act1 todo]
+<img class="portrait" src="img/pt-aishui-neutral.png" alt="Aishui">
+!Testing A1Q3 Portrait
+<<set _dlgWho to "Aishui">>
+<div id="dlg"><<include "start-a3-main">></div>
+
+:: start-a1q3
+<img class="portrait" src="img/pt-aishui-neutral.png" alt="Aishui">
+<<print $trust["Aishui"]>>
+<<stage "EXT. KORALIS-2.">>
+<<stage "You see Aishui.">>
+
+<<choices>>
+    <<reply "Go in." "npca-intro">>
+    <<say "$rh" "Ah, welcome. How may I help you? Come here to share some troubles, perhaps?" "Pleasant">>
+<</choices>>
