@@ -5,12 +5,61 @@
 <div id="dlg"><<include "start-a1q3">></div>
 
 :: start-a1q3
-<img class="portrait" src="img/pt-aishui-neutral.png" alt="Aishui">
 <<print $trust["Aishui"]>>
 <<stage "EXT. KORALIS-2.">>
 <<stage "You see Aishui.">>
+<<say "Aishui" "Hi." "Neutral">><img class="portrait" src="img/pt-aishui-neutral.png" alt="Aishui">
 
 <<choices>>
-    <<reply "Go in." "npca-intro">>
-    <<say "$rh" "Ah, welcome. How may I help you? Come here to share some troubles, perhaps?" "Pleasant">>
+    <<reply "This choice will refresh this scene." "will-it">>
+<</choices>>
+
+:: will-it
+<<say "Aishui" "Will it?" "Neutral">><img class="portrait" src="img/pt-aishui-neutral.png" alt="Aishui">
+
+<<stage "d e s t r o y e d.">>
+
+<<choices>>
+    <<reply "How dare you. Whatever, you win, take me back home." "aishui-wins">>
+    <<reply "Just you watch. Right after I click this choice, it will." "will-it-2">>
+<</choices>>
+
+:: will-it-2
+<<say "Aishui" "Whatever you say, buddy." "Neutral">><img class="portrait" src="img/pt-aishui-neutral.png" alt="Aishui">
+
+<<stage "d e s t r o y e d.">>
+
+<<stage "ok for real, here's the actual choice to go back to the Act 1 Hub.">>
+
+<<choices>>
+    <<reply "Go back to Act 1 Hub." "Act 1">>
+    <<reply "Go back to Act 1 Hub." "suckaaa">>
+    <<reply "WHICH BUTTON IS THE ONE TO TAKE ME BACK HOME!?" "aishui-wins">>
+<</choices>>
+
+:: which-one
+
+<<say "Aishui" "That one." "Neutral.">><img class="portrait" src="img/pt-aishui-neutral.png" alt="Aishui">
+
+<<stage "Isn't it obvious? *Sigh*">>
+
+<<choices>>
+    <<reply "Go back to Act 1 Hub." "Act 1">>
+    <<reply "Go back to Act 1 Hub." "suckaaa">>
+<</choices>>
+
+:: aishui-wins
+<<stage "There is a slight smirk Aishui's wearing right now. You can't see it yet because pt-aishui-smirk.png doesn't exist.">>
+
+<<choices>>
+<<reply "OK OK I GET IT THE PORTRAIT SYSTEM IS WORKING DAMMIT BRING ME BACK HOME!" "Act 1">>
+<</choices>>
+
+:: suckaaa
+<<say "Aishui" "... oh, hi again." "Neutral">><img class="portrait" src="img/pt-aishui-neutral.png" alt="Aishui">
+
+<<stage "Suckaaa!!!">>
+
+<<choices>>
+<<reply "OK OK I GET IT THE PORTRAIT IS WORKING DAMMIT BRING ME BACK HOME!" "Act 1">>
 <</choices>>
