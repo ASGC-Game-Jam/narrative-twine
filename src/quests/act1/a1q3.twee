@@ -57,7 +57,7 @@
 <<stage "Duh.">>
 
 <<choices>>
-    <<reply "Go back to Act 1 Hub." "Act 1">>
+    <<reply "Go back to Act 1 Hub." "ActWun">>
     <<reply "Go back to Act 1 Hub." "suckaaa">>
 <</choices>>
 
