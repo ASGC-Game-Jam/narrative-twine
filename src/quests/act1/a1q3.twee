@@ -7,14 +7,14 @@
 <<print $trust["Aishui"]>>
 <<stage "EXT. KORALIS-2.">>
 <<stage "You see Aishui.">>
-<<say "Aishui" "Hi." "Neutral">><img class="portrait" src="img/pt-aishui-neutral.png" alt="Aishui">
+<<say "Aishui" "Hi." "Neutral">><img class="portrait" src="img/pt-aishui-neutral.png" alt="Aishui" style="float: right;">
 
 <<choices>>
     <<reply "This choice will refresh this scene." "will-it">>
 <</choices>>
 
 :: will-it
-<<say "Aishui" "Will it?" "Neutral">><img class="portrait" src="img/pt-aishui-neutral.png" alt="Aishui">
+<<say "Aishui" "Will it?" "Neutral">><img class="portrait" src="img/pt-aishui-neutral.png" alt="Aishui" style="float: right;">
 
 <<stage "d e s t r o y e d.">>
 
@@ -24,7 +24,7 @@
 <</choices>>
 
 :: will-it-2
-<<say "Aishui" "Whatever you say, buddy." "Neutral">><img class="portrait" src="img/pt-aishui-neutral.png" alt="Aishui">
+<<say "Aishui" "Whatever you say, buddy." "Neutral">><img class="portrait" src="img/pt-aishui-neutral.png" alt="Aishui" style="float: right;">
 
 <<stage "d e s t r o y e d.">>
 
@@ -38,7 +38,7 @@
 
 :: ActWun
 
-<<say "Aishui" "Hi, I'm the Act 1 Hub page.">><img class="portrait" src="img/pt-aishui-neutral.png" alt="Aishui">
+<<say "Aishui" "Hi, I'm the Act 1 Hub page.">><img class="portrait" src="img/pt-aishui-neutral.png" alt="Aishui" style="float: right;">
 
 <<choices>>
     <<reply "YOU'RE NOT A PAGE, YOU'RE A CHARACTER." "sucka-2">>
@@ -52,7 +52,7 @@
 
 :: which-one
 
-<<say "Aishui" "That one." "Neutral.">><img class="portrait" src="img/pt-aishui-neutral.png" alt="Aishui">
+<<say "Aishui" "That one." "Neutral.">><img class="portrait" src="img/pt-aishui-neutral.png" alt="Aishui" style="float: right;">
 
 <<stage "Duh.">>
 
@@ -67,7 +67,7 @@
 [[OK OK I GET IT THE PORTRAIT IS WORKING DAMMIT BRING ME BACK HOME!|Act 1]]
 
 :: suckaaa
-<<say "Aishui" "... oh, hi again." "Neutral">><img class="portrait" src="img/pt-aishui-neutral.png" alt="Aishui">
+<<say "Aishui" "... oh, hi again." "Neutral">><img class="portrait" src="img/pt-aishui-neutral.png" alt="Aishui" style="float: right;">
 
 <<stage "Suckaaa!!!">>
 
