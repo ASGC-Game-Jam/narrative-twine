@@ -45,6 +45,7 @@ New passages you create in Twine go into `src/new-passages.twee`. That's fine to
 - **Adding a portrait:** put the picture in `assets/img` (a lowercase name like `castella.jpg`), then add this line directly under the passage's `::` line:
   `<img class="portrait" src="img/castella.jpg" alt="Castella">`
   For a wide banner instead, use `class="art"`.
+- **Dialogue portraits:** name the picture `pt-<name>-<mood>.png` (like `pt-castella-wary.png`, plus a `pt-castella-neutral.png`) and put it in `assets/img`. Every `<<say>>` line then shows it by itself. See `src/characters/HOW-TO-WRITE-A-DIALOGUE-SCENE.md`, "Adding portraits".
 
 ## If something breaks
 

@@ -56,7 +56,7 @@ A **beat** is one chunk of conversation: what the NPC says and does, then the pl
 ```
 **`<<stage "...">>`** is a description or action, like a stage direction. It shows in grey italics.
 
-**`<<say "Name" "Line">>`** is one NPC line. An optional third bit adds a mood label, like *(wary)*. Each `say` and `stage` fades in a moment after the last one. That's the whole "one line at a time" effect, and it happens automatically.
+**`<<say "Name" "Line">>`** is one NPC line. An optional third bit adds a mood label, like *(wary)*. It also shows the speaker's portrait, `assets/img/pt-<name>-<mood>.png` (lowercase), or `pt-<name>-neutral.png` if that mood has no picture. No `<img>` tag needed. Each `say` and `stage` fades in a moment after the last one. That's the whole "one line at a time" effect, and it happens automatically.
 
 **`<<choices>>` ... `<</choices>>`** is the box of reply buttons. Note the extra `/` on the closing one.
 

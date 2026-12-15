@@ -7,14 +7,14 @@
 <<print $trust["Aishui"]>>
 <<stage "EXT. KORALIS-2.">>
 <<stage "You see Aishui.">>
-<<say "Aishui" "Hi." "Neutral">><img class="portrait" src="img/pt-aishui-neutral.png" alt="Aishui" style="float: right;">
+<<say "Aishui" "Hi." "Neutral">>
 
 <<choices>>
     <<reply "This choice will refresh this scene." "will-it">>
 <</choices>>
 
 :: will-it
-<<say "Aishui" "Will it?" "Neutral">><img class="portrait" src="img/pt-aishui-neutral.png" alt="Aishui" style="float: right;">
+<<say "Aishui" "Will it?" "Neutral">>
 
 <<stage "d e s t r o y e d.">>
 
@@ -24,7 +24,7 @@
 <</choices>>
 
 :: will-it-2
-<<say "Aishui" "Whatever you say, buddy." "Neutral">><img class="portrait" src="img/pt-aishui-neutral.png" alt="Aishui" style="float: right;">
+<<say "Aishui" "Whatever you say, buddy." "Neutral">>
 
 <<stage "d e s t r o y e d.">>
 
@@ -38,21 +38,21 @@
 
 :: ActWun
 
-<<say "Aishui" "Hi, I'm the Act 1 Hub page.">><img class="portrait" src="img/pt-aishui-neutral.png" alt="Aishui" style="float: right;">
+<<say "Aishui" "Hi, I'm the Act 1 Hub page.">>
 
 <<choices>>
     <<reply "YOU'RE NOT A PAGE, YOU'RE A CHARACTER." "sucka-2">>
 <</choices>>
 
 :: sucka-2
-<<say "Aishui" "haha oops silly me" "Smirking">>
+<<say "Aishui" "haha oops silly me" "Smirking" "smirk">>
 <<stage "There is a slight smirk Aishui's wearing right now. You can't see it yet because pt-aishui-smirk.png doesn't exist.">>
 
 [[OK OK I GET IT THE PORTRAIT IS WORKING DAMMIT BRING ME BACK HOME!|Act 1]]
 
 :: which-one
 
-<<say "Aishui" "That one." "Neutral.">><img class="portrait" src="img/pt-aishui-neutral.png" alt="Aishui" style="float: right;">
+<<say "Aishui" "That one." "Neutral.">>
 
 <<stage "Duh.">>
 
@@ -67,7 +67,7 @@
 [[OK OK I GET IT THE PORTRAIT IS WORKING DAMMIT BRING ME BACK HOME!|Act 1]]
 
 :: suckaaa
-<<say "Aishui" "... oh, hi again." "Neutral">><img class="portrait" src="img/pt-aishui-neutral.png" alt="Aishui" style="float: right;">
+<<say "Aishui" "... oh, hi again." "Neutral">>
 
 <<stage "Suckaaa!!!">>
 

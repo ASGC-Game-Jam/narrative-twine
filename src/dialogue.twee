@@ -7,6 +7,7 @@
 
    Each beat is its own passage, made of these:
      <<say "Castella" "What the NPC says." "mood">>   one NPC line (the mood is optional)
+                                                      shows img/pt-castella-mood.png beside it (see Portraits below)
      <<stage "What the NPC does.">>                   an action or description
      <<choices>>
        <<reply "What the MC says." "Next beat passage" 10>>   the number changes trust and is optional
@@ -16,13 +17,19 @@
    A beat with no <<choices>> ends the conversation; put normal [[links]] there. */
 <<widget "say">>\
 <<set _dlgT to (_dlgT ?? -0.7) + 0.9>>\
-<div class="dlg-line dlg-npc" @style="'animation-delay:' + _dlgT + 's'">\
+<<set _dlgFace to setup.portraitSrc(_args[0], _args[3] || _args[2])>>\
+<div @class="'dlg-line dlg-npc' + (_dlgLast is _dlgFace ? ' dlg-same' : '')" @style="'animation-delay:' + _dlgT + 's'">\
+<img class="dlg-face" @src="_dlgFace" @data-neutral="setup.portraitSrc(_args[0])" @alt="_args[0]">\
+<div class="dlg-body">\
 <span class="dlg-who"><<print _args[0]>></span>\
 <<if _args[2]>><span class="dlg-mood">(<<print _args[2]>>)</span><</if>>\
 <span class="dlg-text"><<print _args[1]>></span>\
 </div>\
+</div>\
+<<set _dlgLast to _dlgFace>>\
 <</widget>>
 <<widget "stage">>\
+<<set _dlgLast to "">>\
 <<set _dlgT to (_dlgT ?? -0.7) + 0.9>>\
 <div class="dlg-line dlg-stage" @style="'animation-delay:' + _dlgT + 's'"><<print _args[0]>></div>\
 <</widget>>
@@ -33,7 +40,7 @@
 <<widget "reply">>\
 <<capture _args _dlgWho>>\
 <<link _args[0]>>\
-<<set _dlgT to -0.3>>\
+<<set _dlgT to -0.3>><<set _dlgLast to "">>\
 <<run $("#dlg .dlg-choices").remove()>>\
 <<append "#dlg">>\
 <div class="dlg-line dlg-mc"><span class="dlg-who">You</span><span class="dlg-text"><<print _args[0]>></span>\
@@ -53,6 +60,11 @@
 @keyframes dlg-fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 .dlg-who{display:block;font-weight:bold;font-size:.85em;letter-spacing:.04em;text-transform:uppercase}
 .dlg-npc .dlg-who{color:#7fe0d2}
+.dlg-npc{display:flex;gap:.9em;align-items:flex-start}
+.dlg-face{flex:none;width:88px;height:88px;object-fit:cover;object-position:top;border-radius:8px;border:1px solid #2e5a6c;background:#10303d}
+.dlg-same .dlg-face{visibility:hidden;height:0;border:0}
+.dlg-noface .dlg-face{display:none}
+.dlg-body{flex:1;min-width:0}
 .dlg-mc{padding-left:1em;border-left:2px solid #2e5a6c}
 .dlg-mc .dlg-who{color:#ffd27a}
 .dlg-mc .trust{display:block;font-size:.8em;margin-top:.2em}
@@ -61,3 +73,49 @@
 .dlg-choices a{display:block;margin:.35em 0;padding:.45em .8em;border:1px solid #2e5a6c;border-radius:6px;background:#10303d;text-decoration:none}
 .dlg-choices a:hover{background:#163746;border-color:#ffd27a}
 .dlg-choices a::before{content:"\25B8  ";color:#9fb6bf}
+
+
+:: Dialogue Portraits [script] {"position":"830,50","size":"100,100"}
+/* Portraits for <<say>>.
+   <<say "Aishui" "Hi." "Smirking">> looks for img/pt-aishui-smirking.png, and uses img/pt-aishui-neutral.png
+   if that picture doesn't exist yet. With no picture at all, the line shows without one.
+   The file name is pt-<first word of the name>-<mood>.png in lowercase, so put new pictures in assets/img with
+   names like pt-castella-wary.png. A 4th value picks the picture without changing the mood text:
+     <<say "Aishui" "Heh." "Smirking" "smirk">>   shows (Smirking) and img/pt-aishui-smirk.png
+   Characters whose file name isn't the first word of their name go in portraitKey below. */
+setup.portraitKey = {
+	"King Lareas Refidal" : "lareas",
+	"King Lareas"         : "lareas",
+	"Gerold Granite"      : "gerold"
+};
+
+/* The online copies, used when the story runs without the img folder next to it (Play or Test in the Twine app). */
+setup.portraitOnline = "https://asgc-game-jam.github.io/narrative-twine/";
+
+setup.portraitSrc = function (name, mood) {
+	var key  = setup.portraitKey[name] || String(name).trim().split(/\s+/)[0].toLowerCase();
+	var look = String(mood || "neutral").toLowerCase().replace(/[^a-z0-9-]/g, "") || "neutral";
+	return "img/pt-" + key + "-" + look + ".png";
+};
+
+/* When a picture fails to load, try the next one: the same file online, then the neutral picture (here, then online).
+   If none load, hide the picture and keep the line. */
+document.addEventListener("error", function (ev) {
+	var img = ev.target;
+	if (!img || img.tagName !== "IMG" || !img.classList.contains("dlg-face")) {
+		return;
+	}
+	var tried = img.dataset.tried ? img.dataset.tried.split("|") : [img.getAttribute("src")];
+	var first = tried[0];
+	var neutral = img.dataset.neutral || first;
+	var next = [first, setup.portraitOnline + first, neutral, setup.portraitOnline + neutral].filter(function (src) {
+		return tried.indexOf(src) === -1 && (src.indexOf("http") === 0 ? location.protocol !== "http:" && location.protocol !== "https:" : true);
+	});
+	if (next.length) {
+		tried.push(next[0]);
+		img.dataset.tried = tried.join("|");
+		img.src = next[0];
+	} else {
+		img.closest(".dlg-line").classList.add("dlg-noface");
+	}
+}, true);

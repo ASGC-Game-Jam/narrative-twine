@@ -66,6 +66,7 @@ The four building blocks:
 
 **`<<say "Name" "Line">>`** is one line of NPC dialogue. First the speaker's name, then what they say.
 - You can add a third bit for mood: `<<say "Castella" "Line" "wary">>` shows *(wary)* next to the line. It's optional.
+- **Portraits are automatic.** Each `say` shows the speaker's picture beside the line, picked by name and mood: `<<say "Aishui" "Hi." "smirking">>` uses `assets/img/pt-aishui-smirking.png`, and falls back to `pt-aishui-neutral.png` if there's no smirking picture yet. No `<img>` tag needed. See **Adding portraits** below.
 - Each `say` or `stage` fades in a moment after the one before it. That's the whole "one line at a time" effect. You don't have to do anything extra.
 
 **`<<choices>>` ... `<</choices>>`** is the box of reply buttons. It opens with `<<choices>>` and closes with `<</choices>>` (note the extra `/`). Put your replies between them.
@@ -107,6 +108,21 @@ A beat with **no `<<choices>>`** ends the conversation. Put normal links at the 
 `[[Words to show|Passage name]]` is a normal link. The part before the `|` is what the player sees, the part after is where it goes.
 
 (The real Castella ending also has a fade-in box showing her final trust number. That part is fancy, and you can leave it out. Without it, the links just appear a moment before the last lines finish fading in.)
+
+## Adding portraits
+
+1. Save the picture in `assets/img` as `pt-<name>-<mood>.png`, all lowercase: `pt-castella-neutral.png`, `pt-castella-wary.png`. The name is the first word of the character's name. Square pictures look best.
+2. Give every character a `neutral` picture. It's used for any mood that has no picture of its own.
+3. That's it. `<<say "Castella" "Line" "wary">>` now shows `pt-castella-wary.png`. A line with no mood shows the neutral one, and a character with no pictures yet just shows no picture.
+
+Extras:
+- A **fourth bit** picks the picture without changing the mood label: `<<say "Aishui" "Heh." "Smirking" "smirk">>` shows *(Smirking)* with `pt-aishui-smirk.png`.
+- When the same picture would show twice in a row, the second line hides it, so a run of lines reads as one speech.
+- If a character's file name isn't the first word of their name (King Lareas Refidal is `lareas`), add them to `portraitKey` in the **Dialogue Portraits** passage in `src/dialogue.twee`.
+- **Don't** put `<img class="portrait">` next to a `say` line. That style is for the Codex pages, and inside a conversation it floats off to the side and doesn't fade in with the line.
+- In the Twine app's **Play** and **Test** buttons, portraits load from the playtest site, so a picture shows there only once it's pushed to GitHub. `preview.cmd` / `preview.command` uses your own `assets/img` folder.
+
+The working example is **Begin Act 1 Quest 3** in the Act 1 hub (`src/quests/act1/a1q3.twee`).
 
 ## Step 5. Link to your scene
 
