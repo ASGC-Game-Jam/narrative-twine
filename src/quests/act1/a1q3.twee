@@ -31,18 +31,35 @@
 <<stage "ok for real, here's the actual choice to go back to the Act 1 Hub.">>
 
 <<choices>>
-    <<reply "Go back to Act 1 Hub." "Act 1">>
+    <<reply "Go back to Act 1 Hub." "ActWun">>
     <<reply "Go back to Act 1 Hub." "suckaaa">>
-    <<reply "WHICH BUTTON IS THE ONE TO TAKE ME BACK HOME!?" "aishui-wins">>
+    <<reply "WHICH BUTTON IS THE ONE TO TAKE ME BACK HOME!?" "which-one">>
 <</choices>>
+
+:: ActWun
+
+<<say "Aishui" "Hi, I'm the Act 1 Hub page.">><img class="portrait" src="img/pt-aishui-neutral.png" alt="Aishui">
+
+<<choices>>
+    <<reply "YOU'RE NOT A PAGE, YOU'RE A CHARACTER." "sucka-2">>
+<</choices>>
+
+:: sucka-2
+<<say "Aishui" "haha oops silly me" "Smirking">>
+<<stage "There is a slight smirk Aishui's wearing right now. You can't see it yet because pt-aishui-smirk.png doesn't exist.">>
+
+[[OK OK I GET IT THE PORTRAIT IS WORKING DAMMIT BRING ME BACK HOME!|Act 1]]
 
 :: which-one
 
 <<say "Aishui" "That one." "Neutral.">><img class="portrait" src="img/pt-aishui-neutral.png" alt="Aishui">
 
-<<stage "Isn't it obvious? *Sigh*">>
+<<stage "Duh.">>
 
-[[OK OK I GET IT THE PORTRAIT IS WORKING DAMMIT BRING ME BACK HOME!|Act 1]]
+<<choices>>
+    <<reply "Go back to Act 1 Hub." "Act 1">>
+    <<reply "Go back to Act 1 Hub." "suckaaa">>
+<</choices>>
 
 :: aishui-wins
 <<stage "There is a slight smirk Aishui's wearing right now. You can't see it yet because pt-aishui-smirk.png doesn't exist.">>
@@ -55,6 +72,3 @@
 <<stage "Suckaaa!!!">>
 
 [[OK OK I GET IT THE PORTRAIT IS WORKING DAMMIT BRING ME BACK HOME!|Act 1]]
-
-:: go-home
-
