@@ -31,7 +31,7 @@
 
 <<say "$rh" "Me? Why! I'm $rh, a therapist! I don't often get clients, but surely someone must've referred me to you... no?" "Hopeful">>
 
-<<stage "Well? Are you going to tell him?">>
+<<stage "Well, are you going to tell him?">>
 
 <<choices>>
     <<reply "[For Devs] Break roleplay and check Quest Beats." "a3mainquest-beats">>
