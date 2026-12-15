@@ -1,74 +1,78 @@
 :: a1q3-setup [act act1 todo]
-!Testing A1Q3 Portrait
+!Act 1: Meeting Aishui
 <<set _dlgWho to "Aishui">>
 <div id="dlg"><<include "start-a1q3">></div>
 
 :: start-a1q3
 <<print $trust["Aishui"]>>
 <<stage "EXT. KORALIS-2.">>
-<<stage "You see Aishui.">>
-<<say "Aishui" "Hi." "Neutral">>
-
+<<stage "Player sees Aishui.">>
 <<choices>>
-    <<reply "This choice will refresh this scene." "will-it">>
+    <<reply "Have you seen Sir Richard? I need to speak to him." "a1q3-dlog-richard">>
 <</choices>>
 
-:: will-it
-<<say "Aishui" "Will it?" "Neutral">>
+:: a1q3-dlog-richard
+<<say "Aishui" "No, I've been with Seayssal searching for clues. I was on my way to tell him what we found." "Neutral">>
 
-<<stage "d e s t r o y e d.">>
 
-<<choices>>
-    <<reply "How dare you. Whatever, you win, take me back home." "aishui-wins">>
-    <<reply "Just you watch. Right after I click this choice, it will." "will-it-2">>
-<</choices>>
+He won't be there. The Council hasn't been able to make contact with him for several weeks.
 
-:: will-it-2
-<<say "Aishui" "Whatever you say, buddy." "Neutral">>
+<<say "Aishui" "Oh, dear. I hope he's alright." "Sad">>
 
-<<stage "d e s t r o y e d.">>
-
-<<stage "ok for real, here's the actual choice to go back to the Act 1 Hub.">>
+<<say "Aishui" "Wait...you're the lost puppy I've always wanted to meet, aren't you? I have so many questions!" "Cheery">>
 
 <<choices>>
-    <<reply "Go back to Act 1 Hub." "ActWun">>
-    <<reply "Go back to Act 1 Hub." "suckaaa">>
-    <<reply "WHICH BUTTON IS THE ONE TO TAKE ME BACK HOME!?" "which-one">>
+<<reply "I was hoping that nickname never saw the light of day." "a1q3-continue2">>
 <</choices>>
 
-:: ActWun
+:: a1q3-continue2
 
-<<say "Aishui" "Hi, I'm the Act 1 Hub page.">>
+<<say "Aishui" "You must know these land creatures! Are they friendly? Are they fluffy? What games do they—" "Curious">>
 
 <<choices>>
-    <<reply "YOU'RE NOT A PAGE, YOU'RE A CHARACTER." "sucka-2">>
+<<reply "I can tell you all about puppies in exchange for information about the Bleaching." "a1q3-dlog-bleaching-pos" 5>>
+<<reply "I don't have time for this. Tell me about the Bleaching." "a1q3-dlog-bleaching-neg" -5>>
 <</choices>>
 
-:: sucka-2
-<<say "Aishui" "haha oops silly me" "Smirking" "smirk">>
-<<stage "There is a slight smirk Aishui's wearing right now. You can't see it yet because pt-aishui-smirk.png doesn't exist.">>
-
-[[OK OK I GET IT THE PORTRAIT IS WORKING DAMMIT BRING ME BACK HOME!|Act 1]]
-
-:: which-one
-
-<<say "Aishui" "That one." "Neutral.">>
-
-<<stage "Duh.">>
-
+:: a1q3-dlog-bleaching-pos
+<<say "Aishui" "What a delightful trade!>>
+<<say "Aishui" "It's a terrible illness plaguing Koralis and its people. These cases are more severe than previous outbreaks." "Sad">>
+<<say "Aishui" "Perhaps you'll find some clues in one of the research stations. I'll mark it on your map." "Cheery">>
+<<say "Aishui" "Tread carefully, Bleached Coral are hostile and will not hesitate to attack. Those poor souls are suffering." "Neutral">>
 <<choices>>
-    <<reply "Go back to Act 1 Hub." "ActWun">>
-    <<reply "Go back to Act 1 Hub." "suckaaa">>
+<<reply "I need to ask you something else." "a1q3-dlog-opt">>
+<<reply "Thanks." "Act 1">>
 <</choices>>
 
-:: aishui-wins
-<<stage "There is a slight smirk Aishui's wearing right now. You can't see it yet because pt-aishui-smirk.png doesn't exist.">>
+:: a1q3-dlog-bleaching-neg
+<<say "Aishui" "You're startling the fish with that attitude." "Frustrated">>
+<<say "Aishui" "It's a terrible illness plaguing Koralis and its people. These cases are more severe than previous outbreaks." "Sad">>
+<<say "Aishui" "Perhaps you'll find some clues in one of the research stations. I'll mark it on your map." "Cheery">>
+<<say "Aishui" "Tread carefully, Bleached Coral are hostile and will not hesitate to attack. Those poor souls are suffering." "Neutral">>
+<<choices>>
+<<reply "I need to ask you something else." "a1q3-dlog-opt">>
+<<reply "Thanks." "Act 1">>
+<</choices>>
 
-[[OK OK I GET IT THE PORTRAIT IS WORKING DAMMIT BRING ME BACK HOME!|Act 1]]
+:: a1q3-dlog-opt
+<<choices>>
+<<reply "What are you doing out here?" "a1q3-dlog-opt-1">>
+<<reply "Nevermind, sorry to bother you." "a1q3-dlog-end">>
+<</choices>>
 
-:: suckaaa
-<<say "Aishui" "... oh, hi again." "Neutral">>
+:: a1q3-dlog-opt-1
+<<say "Aishui" "Mar and Ine invited me to play with them. We haven't played together in so long." "Neutral">>
+<<say "MC" "What are you playing?" "Neutral">>
+<<say "Aishui" "Hide-and-seek and I'm up against the masters. Can you believe that Ine once hid inside an oyster!" "Neutral">>
+<<say "Aishui" "Oh, maybe they can help find Sir Richard? Then we can all play together!" "Neutral">>
+<<choices>>
+<<reply "I appreciate it, but I don't think they'll be able to find him that easily." "a1q3-dlog-end">>
+<</choices>>
 
-<<stage "Suckaaa!!!">>
+:: a1q3-dlog-end
 
-[[OK OK I GET IT THE PORTRAIT IS WORKING DAMMIT BRING ME BACK HOME!|Act 1]]
+<<say "Aishui" "You better get a move on then!" "Cheery">>
+<<choices>>
+<<reply "I need to ask you something else." "a1q3-dlog-opt">>
+<<reply "Thanks." "Act 1">>
+<</choices>>
