@@ -1,5 +1,4 @@
 :: a1q3-setup [act act1 todo]
-<img class="portrait" src="img/pt-aishui-neutral.png" alt="Aishui">
 !Testing A1Q3 Portrait
 <<set _dlgWho to "Aishui">>
 <div id="dlg"><<include "start-a1q3">></div>
