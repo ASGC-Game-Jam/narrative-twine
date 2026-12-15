@@ -42,23 +42,19 @@
 
 <<stage "Isn't it obvious? *Sigh*">>
 
-<<choices>>
-    <<reply "Go back to Act 1 Hub." "Act 1">>
-    <<reply "Go back to Act 1 Hub." "suckaaa">>
-<</choices>>
+[[OK OK I GET IT THE PORTRAIT IS WORKING DAMMIT BRING ME BACK HOME!|Act 1]]
 
 :: aishui-wins
 <<stage "There is a slight smirk Aishui's wearing right now. You can't see it yet because pt-aishui-smirk.png doesn't exist.">>
 
-<<choices>>
-<<reply "OK OK I GET IT THE PORTRAIT SYSTEM IS WORKING DAMMIT BRING ME BACK HOME!" "Act 1">>
-<</choices>>
+[[OK OK I GET IT THE PORTRAIT IS WORKING DAMMIT BRING ME BACK HOME!|Act 1]]
 
 :: suckaaa
 <<say "Aishui" "... oh, hi again." "Neutral">><img class="portrait" src="img/pt-aishui-neutral.png" alt="Aishui">
 
 <<stage "Suckaaa!!!">>
 
-<<choices>>
-<<reply "OK OK I GET IT THE PORTRAIT IS WORKING DAMMIT BRING ME BACK HOME!" "Act 1">>
-<</choices>>
+[[OK OK I GET IT THE PORTRAIT IS WORKING DAMMIT BRING ME BACK HOME!|Act 1]]
+
+:: go-home
+
