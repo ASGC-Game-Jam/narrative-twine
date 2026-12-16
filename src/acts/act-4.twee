@@ -1,3 +1,76 @@
+:: StoryTitle
+Naamloos Verhaal
+
+
+:: StoryData
+{
+  "ifid": "1955379D-62EB-419B-86DB-657B6B1827EC",
+  "format": "SugarCube",
+  "format-version": "2.37.3",
+  "zoom": 1
+}
+
+
+:: A4 Final Confrontation [location act4 todo] {"position":"1750,825","size":"100,100"}
+!Final Confrontation
+//Act 4//
+
+Boss: Sir Richard Black.
+
+/* TODO: location description and events */
+
+!!Here
+* [[Sir Richard Black|A4 Sir Richard Black]]
+
+[[Back to Act 4|Act 4]]
+
+
+:: A4 Healing Foam [location act4 todo] {"position":"1740,650","size":"100,100"}
+!Healing Foam
+//Act 4//
+
+Reunion with Castella.
+
+/* TODO: location description and events */
+
+!!Here
+* [[Castella|A4 Castella]]
+* [[Soothira Waves|A4 Soothira Waves]]
+* [[Ranhuma|A4 Ranhuma]]
+
+[[Back to Act 4|Act 4]]
+
+
+:: A4 Sabelle's Forge [location act4 todo] {"position":"1740,530","size":"100,100"}
+!Sabelle's Forge
+//Act 4//
+
+Sabelle upgrades the device.
+
+/* TODO: location description and events */
+
+!!Here
+* [[Sabelle|A4 Sabelle]]
+
+[[Back to Act 4|Act 4]]
+
+
+:: A4 Umbryss Wastes [location act4 todo] {"position":"1740,290","size":"100,100"}
+<img class="art" src="img/district-5.jpg" alt="Umbryss">
+!Umbryss Wastes
+//Act 4//
+
+The abandoned zones and Skuttle's bunker.
+
+/* TODO: location description and events */
+
+!!Here
+* [[Silik|A4 Silik]]
+* [[Skuttle|A4 Skuttle]]
+
+[[Back to Act 4|Act 4]]
+
+
 :: Act 4 [act act4] {"position":"1610,170","size":"100,100"}
 <img class="art" src="img/district-5.jpg" alt="District 5">
 !Act 4: Umbryss
@@ -22,6 +95,7 @@ The desert district. Silik and Skuttle, Sabelle's device upgrade, a reunion with
 * [[Meet Soothira (click-through dialogue)|A4 Soothira Waves Talk]]
 * [[Meet Skuttle (click-through dialogue)|A4 Skuttle Talk]]
 * [[Meet Silik|A4 Meet Silik]]
+* [[Confront Elvira|A4 Elvira Talk]]
 
 !!Letters to Skuttle
 * [[Aishui's Letter|A4 Aishui's Letter]]
@@ -29,65 +103,3 @@ The desert district. Silik and Skuttle, Sabelle's device upgrade, a reunion with
 !!Act complete?
 /* TODO: gate on act flags */
 [[Go to the Endings|Endings]]
-
-
-:: A4 Umbryss Wastes [location act4 todo] {"position":"1740,290","size":"100,100"}
-<img class="art" src="img/district-5.jpg" alt="Umbryss">
-!Umbryss Wastes
-//Act 4//
-
-The abandoned zones and Skuttle's bunker.
-
-/* TODO: location description and events */
-
-!!Here
-* [[Silik|A4 Silik]]
-* [[Skuttle|A4 Skuttle]]
-
-[[Back to Act 4|Act 4]]
-
-
-:: A4 Sabelle's Forge [location act4 todo] {"position":"1740,530","size":"100,100"}
-!Sabelle's Forge
-//Act 4//
-
-Sabelle upgrades the device.
-
-/* TODO: location description and events */
-
-!!Here
-* [[Sabelle|A4 Sabelle]]
-
-[[Back to Act 4|Act 4]]
-
-
-:: A4 Healing Foam [location act4 todo] {"position":"1740,650","size":"100,100"}
-!Healing Foam
-//Act 4//
-
-Reunion with Castella.
-
-/* TODO: location description and events */
-
-!!Here
-* [[Castella|A4 Castella]]
-* [[Soothira Waves|A4 Soothira Waves]]
-* [[Ranhuma|A4 Ranhuma]]
-
-[[Back to Act 4|Act 4]]
-
-
-:: A4 Final Confrontation [location act4 todo] {"position":"1740,1010","size":"100,100"}
-!Final Confrontation
-//Act 4//
-
-Boss: Sir Richard Black.
-
-/* TODO: location description and events */
-
-!!Here
-* [[Sir Richard Black|A4 Sir Richard Black]]
-
-[[Back to Act 4|Act 4]]
-
-
