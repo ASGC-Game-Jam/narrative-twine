@@ -1,4 +1,100 @@
-:: Codex Elvira [codex char-Elvira] {"position":"2390,1610","size":"100,100"}
+:: StoryTitle
+Elvira
+
+
+:: StoryData
+{
+  "ifid": "570BBB2F-9954-4C6D-A8A2-B041EDE34DC5",
+  "format": "SugarCube",
+  "format-version": "2.37.3",
+  "zoom": 1
+}
+
+
+:: A4 Elvira Talk {"position":"400,550","size":"100,100"}
+!The oceanic council
+//Act 4, Epilogue talk with Elvira after her corruption gets unveiled.//
+
+<<set _dlgWho to "Elvira">><<set _dlgT to -0.7>>\
+<div id="dlg"><<include "A4 Elvira Talk 1">></div>
+
+
+:: A4 Elvira Talk 1 {"position":"525,550","size":"100,100"}
+<<stage "After the game ends, you barge into the council room as Elvira is meeting with someone, ready to oust her from the council.">>
+<<say "Elvira" "What are you doing here, we are in the middle of a meeting." "suspicious">>
+<<choices>>
+<<reply "It's over Elvira, I know about everything." "A4 Elvira Talk 2" -5>>
+<<reply "Get away from her! She might corrupt you too." "A4 Elvira Talk 2" -5>>
+<</choices>>
+
+
+:: A4 Elvira Talk 2 {"position":"650,550","size":"100,100"}
+<<stage "Elvira puts down her pen and notepad and furrows her brows at you.">>
+<<say "Elvira" "And what on earth might you be talking about?" "suspicious">>
+<<choices>>
+<<reply "We know about all the corruption Elvira. All the scheming, all the smuggling, the experiments, everything." "A4 Elvira Talk 3" -5>>
+<</choices>>
+
+
+:: A4 Elvira Talk 3 {"position":"775,550","size":"100,100"}
+<<stage "You slam the documents on the table and slide them to the council member sitting next to Elvira.">>
+<<say "Elvira" "So I'm guilty of what ilicities and illegalities exactly? Dealing with those...  beasts you seem to adore so much? Extracting technology that humanity could put to good use?" "Curious">>
+
+<<include "A4 Elvira Talk 4">>
+
+
+:: A4 Elvira Talk 4 {"position":"900,550","size":"100,100"}
+<<say "Elvira" "I have done nothing except furthering humanities standing in this everchanging world. A task, not suited for fickle natured children like you." "Frustrated">>
+
+<<choices>>
+<<reply "It is going too far, you're hurting the people of Koralis!" "A4 Elvira Talk 5A" >>
+<<reply "Your insane, those experiments you did went way too far." "A4 Elvira Talk 5B" -5>>
+<</choices>>
+
+
+:: A4 Elvira Talk 5A {"position":"1025,475","size":"100,100"}
+<<say "Elvira" "Hmm" "Neutral">>
+<<stage "Elvira leans back in her chair, crossing her arms.">>
+<<say "Elvira" "I almost admire your empathy for these creatures, but the fact you consider them more than the animals they are speaks volumes about your capacity to regulate your emotions." "Frustrated">>
+
+<<include "A4 Elvira Talk 6">>
+
+
+:: A4 Elvira Talk 5B {"position":"1025,600","size":"100,100"}
+<<stage "Elvira leans back in her chair, crossing her arms.">>
+<<say "Elvira" "Animal testing is a perfectly viable scientific method. Or would you rather we test everything on humans? The fallout of such an obviously imbecilic decision would be catastrophic." "Frustrated">>
+
+<<include "A4 Elvira Talk 6">>
+
+
+:: A4 Elvira Talk 6 {"position":"1150,550","size":"100,100"}
+<<stage "The council member's eyes narrow as he reads over the evidence you handed him.">>
+<<say "Council member" "Is this accurate Elvira? You did all of this?" "Frustrated">>
+<<say "Elvira" "Don't turn your nose up at me Jim, we all know how you landed the council position." "Frustrated">>
+<<say "Council member" "This is not about me. I mean, experiments on people, smuggling? We are supposed to be building a relationship with these people, not..." "Frustrated">>
+<<say "Elvira" "Spare me your weak moral babbling." "Frustrated">>
+
+
+<<choices>>
+<<reply "It's clear you have lost your mind Elvira." "A4 Elvira Talk 7" -10 >>
+<<reply "You have endagered the lives and livelyhood of many people with this." "A4 Elvira Talk 7" -5>>
+<</choices>>
+
+
+:: A4 Elvira Talk 7 {"position":"1275,550","size":"100,100"}
+<<say "Elvira" "All I did was for humanity!" "Frustrated">>
+<<say "Council member" "Enough! Elvira, leave. You are not welcome here anymore." "Frustrated">>
+<<stage "Elvira looks at you with contempt, but stands up without protest. She grabs her belongings, turns on her heels, and strides out of the council chaimbers with her head helt high.">>
+
+
+//Conversation over. Elvira's trust is now <<print $trust["Elvira"]>>.//
+
+[[Talk to Elvira again|A4 Elvira Talk]]
+
+[[Back to Act 4|Act 4]]
+
+
+:: Codex Elvira [codex char-Elvira] {"position":"550,125","size":"100,100"}
 !Elvira
 ''Where:'' Surface / submarines
 ''Appears in:'' not on screen (see Endings / references)
@@ -56,5 +152,3 @@ Bring me evidence, not theories and conjecture. I’ll draw the conclusions, you
 ''Scenes:''
 
 [[Back to Codex|Codex]]
-
-
