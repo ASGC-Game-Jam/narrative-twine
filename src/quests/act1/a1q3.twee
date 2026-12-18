@@ -65,7 +65,7 @@ Aishui's trust is <<print $trust["Aishui"]>>.
 <<say "Aishui" "Hide-and-seek and I'm up against the masters. Can you believe that Ine once hid inside an oyster!" "Neutral">>
 <<stage "Aishui excitedly gestures to himself and the two dolphins still playing together behind him.">>
 <<say "Aishui" "Oh, maybe they can help find Sir Richard? Then we can all play together!" "Neutral">>
-<<say "You" "I appreciate it, but I don't think they'll be able to find him that easily.">>
+<<say "You" "I appreciate it, but I don't think they'll be able to find him that easily." "Neutral">>
 <<stage "Aishui hugs you tightly.">>
 <<say "Aishui" "I hope you find him soon. You should seek out clues in the research station first.">>
 <<choices>>
