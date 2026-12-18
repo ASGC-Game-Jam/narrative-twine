@@ -4,7 +4,7 @@
 <div id="dlg"><<include "start-a1q3">></div>
 
 :: start-a1q3
-Aishui's trust is <<print $trust["Aishui"]>>
+Aishui's trust is <<print $trust["Aishui"]>>.
 <<stage "EXT. KORALIS-2.">>
 
 <<stage "You hear a cheerful laugh ahead and swim closer to it, but it moves further away. You chase after it in a playful game of Marco Polo, chasing blindly after it as the melody ebbs and flows.">>
