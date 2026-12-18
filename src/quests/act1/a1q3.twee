@@ -40,7 +40,7 @@ Aishui's trust is <<print $trust["Aishui"]>>.
 <<say "Aishui" "Tread carefully, Bleached Coral are hostile and will not hesitate to attack. Those poor souls are suffering." "Neutral">>
 <<choices>>
 <<reply "I need to ask you something else." "a1q3-dlog-opt">>
-<<reply "Thanks." "Act 1">>
+<<reply "Thank you." "Act 1">>
 <</choices>>
 
 :: a1q3-dlog-bleaching-neg
