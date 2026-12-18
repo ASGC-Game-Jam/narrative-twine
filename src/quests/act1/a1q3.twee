@@ -6,29 +6,32 @@
 :: start-a1q3
 <<print $trust["Aishui"]>>
 <<stage "EXT. KORALIS-2.">>
-<<stage "Player sees Aishui.">>
+
+<<stage "You hear a cheerful laugh ahead and swim closer to it, but it moves further away. You chase after it in a playful game of Marco Polo, chasing blindly after it as the melody ebbs and flows.">>
+<<stage "You finally reach the source of the melodic laugh. The Koralean spots you and rushes over to you. It tilts his head to the side like a sea otter.">>
+<<say "Aishui" "Are you here to play with us?" "Curious">>
 <<choices>>
-    <<reply "Have you seen Sir Richard? I need to speak to him." "a1q3-dlog-richard">>
+<<reply "Have you seen Sir Richard? I need to speak to him." "a1q3-dlog-richard">>
 <</choices>>
 
 :: a1q3-dlog-richard
 <<say "Aishui" "No, I've been with Seayssal searching for clues. I was on my way to tell him what we found." "Neutral">>
+<<choices>>
+<<reply "He won't be there. The Council hasn't been able to make contact with him for several weeks.""a1q3-dlog-richard2">>
+<</choices>>
 
-
-He won't be there. The Council hasn't been able to make contact with him for several weeks.
-
+:: a1q3-dlog-richard2
+<<stage "Aishui's tail stills and his posture drops.">>
 <<say "Aishui" "Oh, dear. I hope he's alright." "Sad">>
-
 <<say "Aishui" "Wait...you're the lost puppy I've always wanted to meet, aren't you? I have so many questions!" "Cheery">>
-
+<<stage "Aishui giggles softly to himself, lost in a memory.">>
 <<choices>>
 <<reply "I was hoping that nickname never saw the light of day." "a1q3-continue2">>
 <</choices>>
 
 :: a1q3-continue2
-
 <<say "Aishui" "You must know these land creatures! Are they friendly? Are they fluffy? What games do they—" "Curious">>
-
+<<stage "You gently clear your throat trying to get his attention and focus back on the topic at hand before it swims away from you both.">>
 <<choices>>
 <<reply "I can tell you all about puppies in exchange for information about the Bleaching." "a1q3-dlog-bleaching-pos" 5>>
 <<reply "I don't have time for this. Tell me about the Bleaching." "a1q3-dlog-bleaching-neg" -5>>
@@ -64,15 +67,16 @@ He won't be there. The Council hasn't been able to make contact with him for sev
 <<say "Aishui" "Mar and Ine invited me to play with them. We haven't played together in so long." "Neutral">>
 <<say "MC" "What are you playing?" "Neutral">>
 <<say "Aishui" "Hide-and-seek and I'm up against the masters. Can you believe that Ine once hid inside an oyster!" "Neutral">>
+<<stage "Aishui excitedly gestures to himself and the two dolphins still playing together behind him.">>
 <<say "Aishui" "Oh, maybe they can help find Sir Richard? Then we can all play together!" "Neutral">>
 <<choices>>
 <<reply "I appreciate it, but I don't think they'll be able to find him that easily." "a1q3-dlog-end">>
 <</choices>>
 
 :: a1q3-dlog-end
-
-<<say "Aishui" "You better get a move on then!" "Cheery">>
+<<stage "Aishui hugs you tightly.">>
+<<say "Aishui" "We'll be here if you want to play!" "Cheery">>
 <<choices>>
 <<reply "I need to ask you something else." "a1q3-dlog-opt">>
-<<reply "Thanks." "Act 1">>
+<<reply "Thank you." "Act 1">>
 <</choices>>
