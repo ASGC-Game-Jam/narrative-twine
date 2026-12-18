@@ -67,7 +67,7 @@ Aishui's trust is <<print $trust["Aishui"]>>.
 <<say "Aishui" "Oh, maybe they can help find Sir Richard? Then we can all play together!" "Neutral">>
 <<say "You" "I appreciate it, but I don't think they'll be able to find him that easily." "Neutral">>
 <<stage "Aishui hugs you tightly.">>
-<<say "Aishui" "I hope you find him soon. You should seek out clues in the research station first.">>
+<<say "Aishui" "I hope you find him soon. You should seek out clues in the research station first." "Neutral">>
 <<choices>>
 <<reply "Thank you." "a1q3-dlog-end">>
 <</choices>>
