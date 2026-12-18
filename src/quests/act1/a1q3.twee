@@ -17,7 +17,7 @@ Aishui's trust is <<print $trust["Aishui"]>>
 :: a1q3-dlog-richard
 <<say "Aishui" "No, I've been with Seayssal searching for clues. I was on my way to tell him what we found." "Neutral">>
 <<choices>>
-<<reply "He won't be there. The Council hasn't been able to make contact with him for several weeks.""a1q3-dlog-richard2">>
+<<reply "He won't be there. The Council hasn't been able to make contact with him for several weeks." "a1q3-dlog-richard2">>
 <</choices>>
 
 :: a1q3-dlog-richard2
@@ -38,7 +38,7 @@ Aishui's trust is <<print $trust["Aishui"]>>
 <</choices>>
 
 :: a1q3-dlog-bleaching-pos
-<<say "Aishui" "What a delightful trade!>>
+<<say "Aishui" "What a delightful trade!" "Cheery">>
 <<say "Aishui" "It's a terrible illness plaguing Koralis and its people. These cases are more severe than previous outbreaks." "Sad">>
 <<say "Aishui" "Perhaps you'll find some clues in one of the research stations. I'll mark it on your map." "Cheery">>
 <<say "Aishui" "Tread carefully, Bleached Coral are hostile and will not hesitate to attack. Those poor souls are suffering." "Neutral">>
