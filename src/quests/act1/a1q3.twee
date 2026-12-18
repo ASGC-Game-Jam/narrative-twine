@@ -16,7 +16,7 @@ Aishui's trust is <<print $trust["Aishui"]>>.
 
 :: a1q3-dlog-richard
 <<say "Aishui" "No, I've been with Seayssal searching for clues. I was on my way to tell him what we found." "Neutral">>
-<<say "You" "He won't be there. The Council hasn't been able to make contact with him for several weeks." "a1q3-dlog-richard2">>
+<<say "You" "He won't be there. The Council hasn't been able to make contact with him for several weeks.">>
 <<stage "Aishui's tail stills and his posture drops.">>
 <<say "Aishui" "Oh, dear. I hope he's alright." "Sad">>
 <<say "Aishui" "Wait...you're the lost puppy I've always wanted to meet, aren't you? I have so many questions!" "Cheery">>
