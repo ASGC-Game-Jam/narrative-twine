@@ -16,11 +16,7 @@ Aishui's trust is <<print $trust["Aishui"]>>.
 
 :: a1q3-dlog-richard
 <<say "Aishui" "No, I've been with Seayssal searching for clues. I was on my way to tell him what we found." "Neutral">>
-<<choices>>
-<<reply "He won't be there. The Council hasn't been able to make contact with him for several weeks." "a1q3-dlog-richard2">>
-<</choices>>
-
-:: a1q3-dlog-richard2
+<<say "You" "He won't be there. The Council hasn't been able to make contact with him for several weeks." "a1q3-dlog-richard2">>
 <<stage "Aishui's tail stills and his posture drops.">>
 <<say "Aishui" "Oh, dear. I hope he's alright." "Sad">>
 <<say "Aishui" "Wait...you're the lost puppy I've always wanted to meet, aren't you? I have so many questions!" "Cheery">>
@@ -65,15 +61,11 @@ Aishui's trust is <<print $trust["Aishui"]>>.
 
 :: a1q3-dlog-opt-1
 <<say "Aishui" "Mar and Ine invited me to play with them. We haven't played together in so long." "Neutral">>
-<<say "MC" "What are you playing?" "Neutral">>
+<<say "You" "What are you playing?" "Neutral">>
 <<say "Aishui" "Hide-and-seek and I'm up against the masters. Can you believe that Ine once hid inside an oyster!" "Neutral">>
 <<stage "Aishui excitedly gestures to himself and the two dolphins still playing together behind him.">>
 <<say "Aishui" "Oh, maybe they can help find Sir Richard? Then we can all play together!" "Neutral">>
-<<choices>>
-<<reply "I appreciate it, but I don't think they'll be able to find him that easily." "a1q3-dlog-opt-2">>
-<</choices>>
-
-:: a1q3-dlog-opt-2
+<<say "You" "I appreciate it, but I don't think they'll be able to find him that easily.">>
 <<stage "Aishui hugs you tightly.">>
 <<say "Aishui" "I hope you find him soon. You should seek out clues in the research station first.">>
 <<choices>>
