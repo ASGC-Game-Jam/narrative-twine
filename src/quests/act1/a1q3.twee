@@ -54,7 +54,7 @@ Aishui's trust is <<print $trust["Aishui"]>>.
 <<say "Aishui" "Tread carefully, Bleached Coral are hostile and will not hesitate to attack. Those poor souls are suffering." "Neutral">>
 <<choices>>
 <<reply "I need to ask you something else." "a1q3-dlog-opt">>
-<<reply "Thanks." "Act 1">>
+<<reply "Thank you." "Act 1">>
 <</choices>>
 
 :: a1q3-dlog-opt
@@ -75,7 +75,10 @@ Aishui's trust is <<print $trust["Aishui"]>>.
 
 :: a1q3-dlog-opt-2
 <<stage "Aishui hugs you tightly.">>
-<<say "Aishui" "You should seek out clues in his research station first." "a1q3-dlog-end">>
+<<say "Aishui" "I hope you find him soon. You should seek out clues in the research station first.">>
+<<choices>>
+<<reply "Thank you." "a1q3-dlog-end">>
+<</choices>>
 
 :: a1q3-dlog-end
 <<say "Aishui" "We'll be here if you want to play!" "Cheery">>
