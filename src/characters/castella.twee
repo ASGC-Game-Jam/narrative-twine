@@ -183,7 +183,7 @@ I can’t stop any of it, we’re all… I don’t know if any of us are going t
 :: A1 Castella Talk 4 [dialogue act1 char-Castella] {"position":"960,1850","size":"100,100"}
 <<stage "You work through the crates together. Near the bottom of one, a rolled schematic slides out from between two sample jars.">>
 <<say "Castella" "Hmmm…this isn't medicine. It's a machine.">>
-<<say "Castella" "If his notes are right, this could push the bleached coral back. Even something the size of the Colossus. But look at the parts list. Half of it only exists in Thresan and Diyon, and the bulwarks are shut.">>
+<<say "Castella" "If his notes are right, this could push the Koralings back. Even something the size of the Koralossus. But look at the parts list. Half of it only exists in Thresan and Diyon, and the bulwarks are shut.">>
 <<stage "She stares at the drawing for a long moment.">>
 <<say "Castella" "This is all so much bigger than me… I feel like a bandage that is trying to stop an aneurysm. Please tell me it's worth something." "strained">>
 <<choices>>
