@@ -2,13 +2,13 @@
 <img class="art" src="img/bleached-cave.jpg" alt="The bleached seabed">
 !Act 2: The Bulwarks
 
-Thresan and Diyon under the threat of the Koralossus. Sabelle builds the Power Washer in The Wilds, Castella returns with the Colossus plan, and Gerold calls in at the Midpoint.
+Thresan and Diyon under the threat of the Koralossus. Sabelle builds the Power Washer in The Wilds, Castella returns with the Koralossus plan, and Gerold calls in at the Midpoint.
 
 <<set $act to 2>>
 
 !!Plot beats
 //Length: 1.5 hours. Intensity: medium. Difficulty: medium.//
-* ''First Pinch Point:'' Slum-like Thresan and run-down Diyon are badly Bleached. A Bleached Coral Colossus roams with smaller coral creatures it keeps seeding, spreading the Bleaching and wrecking property. The MC can't fight it yet and has to sneak past.
+* ''First Pinch Point:'' Slum-like Thresan and run-down Diyon are badly Bleached. A Koralossus roams with Koralings it keeps seeding, spreading the Bleaching and wrecking property. The MC can't fight it yet and has to sneak past.
 * ''Midpoint:'' The MC earns the trust of the locals (Omelia, Polyp, Pearl, Dench and a member of his Citizen Watch, Angler, who is paid by the King) and follows Sir Richard's trail. A second research station points to a cover-up: powerful Koraleans and Council members profit from trading Acrotech for surface Steamtech, while fossil-fuel pollution grows and most deny it. Sir Richard's notes show he warned both the Council and the King and was ignored; some notes are encrypted with no cipher. On the radio, liaison Gerold denies any warning reached the surface and suggests Sir Richard was delusional.
 * ''Sir Richard's theory:'' He came to believe Seayssal, worshipped as a god, causes the Bleaching to punish both peoples for their pollution. Rebuffed on all sides, he set out to hunt it down to buy time for environmental reform.
 * ''The Power Washer:'' The MC gathers parts from both districts and brings them to Sabelle in The Wilds (home to the coral farm cave, the only place the special coral, Acropora/Firelace, for Acrotech grows, and a booming Steamtech plant). Sabelle builds the Acrotech Power Washer.
@@ -41,7 +41,7 @@ Thresan and Diyon under the threat of the Koralossus. Sabelle builds the Power W
 !Thresan and Diyon
 //Act 2//
 
-The Citizen Watch patrols while the Colossus roams. Boss: the Bleached Coral Colossus.
+The Citizen Watch patrols while the Koralossus roams. Boss: Koralossus.
 
 /* TODO: location description and events */
 
