@@ -37,7 +37,7 @@ Aishui's trust is <<print $trust["Aishui"]>>.
 <<say "Aishui" "What a delightful trade!" "Cheery">>
 <<say "Aishui" "It's a terrible illness plaguing Koralis and its people. These cases are more severe than previous outbreaks." "Sad">>
 <<say "Aishui" "Perhaps you'll find some clues in one of the research stations. I'll mark it on your map." "Cheery">>
-<<say "Aishui" "Tread carefully, Bleached Coral are hostile and will not hesitate to attack. Those poor souls are suffering." "Neutral">>
+<<say "Aishui" "Tread carefully, Koralings are hostile and will not hesitate to attack. Those poor souls are suffering." "Neutral">>
 <<choices>>
 <<reply "I need to ask you something else." "a1q3-dlog-opt">>
 <<reply "Thank you." "Act 1">>
@@ -47,7 +47,7 @@ Aishui's trust is <<print $trust["Aishui"]>>.
 <<say "Aishui" "You're startling the fish with that attitude." "Frustrated">>
 <<say "Aishui" "It's a terrible illness plaguing Koralis and its people. These cases are more severe than previous outbreaks." "Sad">>
 <<say "Aishui" "Perhaps you'll find some clues in one of the research stations. I'll mark it on your map." "Cheery">>
-<<say "Aishui" "Tread carefully, Bleached Coral are hostile and will not hesitate to attack. Those poor souls are suffering." "Neutral">>
+<<say "Aishui" "Tread carefully, Koralings are hostile and will not hesitate to attack. Those poor souls are suffering." "Neutral">>
 <<choices>>
 <<reply "I need to ask you something else." "a1q3-dlog-opt">>
 <<reply "Thank you." "Act 1">>
