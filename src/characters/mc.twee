@@ -6,7 +6,6 @@
 ''Where:'' Everywhere!
 ''Appears in:'' not on screen (see Endings / references)
 <<if $trust["MC"] isnot undefined>>''Trust:'' <<print $trust["MC"]>><</if>>
-
 ''Name:'' Unnamed Player Character
 
 ''Nicknames:''
