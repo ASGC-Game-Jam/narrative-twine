@@ -2,15 +2,10 @@
 <img class="portrait" src="img/mc.jpg" alt="The main character">
 !MC
 
-''Personality:'' Enigmataic
+''Personality:'' Enigmatic
 ''Where:'' Everywhere!
 ''Appears in:'' not on screen (see Endings / references)
 <<if $trust["MC"] isnot undefined>>''Trust:'' <<print $trust["MC"]>><</if>>
-
-''Archetypes for Player Choices:''
-1) kind/cheerful/empathetic
-2) sarcastic/snarky/rude/selfish
-3) neutral/civil/logical
 
 ''Name:'' Unnamed Player Character
 
@@ -26,10 +21,45 @@ Sea-soul (Soothira Waves)
 Surface-dweller (Soothira Waves)
 Puppy (Aishui, Sir Richard Black)
 
+''Description:'' Main Character - Enigmatic, Curious 
 
+''Age:'' Undefined
 
-The player character, sent by the Oceanography Council.
+''Gender:'' Undefined
+
+''Origin:'' Human
+
+''Occupation:'' Aquatic Biologist 
+
+''Faction:'' Oceanography Council
+
+''Physical Description:'' 
+
+''Overview:'' Low-level researcher working for the Oceanography Council for almost 5 years. This is their first job after graduating university, except for a few internships.
+
+''Relationships:''
+Sir Richard Black - MC became close with Sir Richard Black while working for the Oceanography Council. MC is worried about Sir Richard which leads them to depart for Koralis to find the truth behind his disappearance.
+
+Gerold Granite - 
+
+''Connections:''
+
+''World Knowledge:'' 
+
+''Goal & Obstacle:'' 
+
+''Vocal Qualities:'' 
+
+''Speech Patterns/Archetypes for Player Choice:'' 
+1) kind/cheerful/empathetic
+2) sarcastic/snarky/rude/selfish
+3) neutral/civil/logical
+
+''Line Sample:''
+<<say "MC" "I don't have time for this. Tell me about the Bleaching.">>
+<<say "MC" "Oh good, more Koralean problems to solve.">>
+<<say "MC" "Of course I do! I definitely wasn't sleeping during the class...">>
+<<say "MC" "It's okay, I just want to help find a cure.">>
+<<say "MC" "There's no telling what these objects could tell us!">>
 
 [[Back to Codex|Codex]]
-
-
