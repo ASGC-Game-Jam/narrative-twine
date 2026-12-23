@@ -1,1 +1,39 @@
+:: a1q1-setup [act act1 todo]
+!Act 1: Meeting Seayssal
+<<set _dlgWho to "Gerold Granite">>
+<div id="dlg"><<include "start-a1q1">></div>
 
+:: start-a1q1
+Gerold Granite's trust is <<print $trust["Gerold Granite"]>>.
+<<stage "EXT. CAVE OUTSIDE KORALIS.">>
+
+:: a1q1-dlog-gerold
+<<stage "The submarine propels you ever closer to your destination. However, you notice something amiss...">>
+<<say "Gerold Granite" "Air Bubble 5, status report." "Neutral">>
+<<say "You" "Massive bulwarks are restricting access to Koralis. Do you know another route in?" "Neutral">>
+<<say "Gerold Granite" "Hang on, kid. Scanning for alternate routes now." "Frustration">>
+<<say "Gerold Granite" "Looks like there's an access point through a cave below your current location." "Neutral">>
+<<say "Gerold Granite" "Time to ditch the sub; someone will pick it up later. Use your diving suit. You remember how, right?" "Neutral">>
+<<say "You" "Of course I do! I definitely wasn't sleeping during the class..." "Neutral">>
+<<stage "You garb yourself in your diving suit, abandon your submarine, and descend deeper into the ocean.">>
+<<stage "You navigate through the treacherous cave, guided by the light of bioluminescent fungi, when something catches your eye.">>
+<<say "Gerold Granite" "Time is a precious resource. Don't stop for every shiny pebble you see in this cave." "Frustration">>
+<<say "You" "There's no telling what these objects could tell us!" "Curious">>
+<<say "Gerold Granite" "Alright, kid. Gather everything you can find for our researchers. Just don't lose sight of the mission." "Frustration">>
+<<stage "Before you can depart from the cave, the currents carry a beautiful sound to your ears. You float in the water admiring the hymn that sounds like tides.">>
+<<stage "The sound reverberates louder through the cave. You look up to see a large serpentine creature, its semi-transparent body shining brightly from within.">>
+<<stage "Your awed voice alerts the creature of your presence. It turns its head towards you, emitting a curious sound.">>
+<<stage "You swim closer wanting to discover more about this wondrous being.>>
+<<say "You" "I've never heard reports of a creature like this in Koralis." "Surprise">>
+<<stage "The creature is spooked by your sudden movement. Its tail lashes against the cave's outer walls in its hasty retreat.">>
+<<stage "Stalactites rumble and shift above your head. You swim forward through the cave's exit to evade their deadly descent. You look back to see the cave's exit completely blocked off.">>
+<<say "You" "Seems like I'm not returning to the surface anytime soon." "Neutral">>
+<<say "Gerold Granite" "Air Bubble 5, your suit detected seismic activity in your perimeter. Status report." "Neutral">>
+<<say "You" "I saw something huge and it smashed against the cave's walls and well... it appears I'm trapped." "Surprise">>
+<<say "Gerold Granite" "Didn't I warn you against being too curious for your own good?" "Frustration">>
+<<say "Gerold Granite" "There's military grade navigation built into your suit, so check the map and get out of there." "Neutral">>
+<<stage "You find a way to gain access into an abandoned research station.">>
+<<say "Gerold Granite" "Look at that archaic equipment! Our researchers will have a field day with this discovery!" "Surprise">>
+<<say "Gerold Granite" "Now you just need to find a way into Koralis. The exit should be close." "Neutral">>
+<<say "Gerold Granite" "And kid, whatever you do, don't start a diplomatic war in Koralis. I've got enough on my plate already." "Neutral">>
+<<stage "You swim toward Koralis excited to see what other wondrous secrets you'll discover on your journey." "Act 1">>
