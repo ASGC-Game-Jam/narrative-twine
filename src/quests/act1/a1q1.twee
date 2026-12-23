@@ -22,7 +22,7 @@ Gerold Granite's trust is <<print $trust["Gerold Granite"]>>.
 <<stage "Before you can depart from the cave, the currents carry a beautiful sound to your ears. You float in the water admiring the hymn that sounds like tides.">>
 <<stage "The sound reverberates louder through the cave. You look up to see a large serpentine creature, its semi-transparent body shining brightly from within.">>
 <<stage "Your awed voice alerts the creature of your presence. It turns its head towards you, emitting a curious sound.">>
-<<stage "You swim closer wanting to discover more about this wondrous being.>>
+<<stage "You swim closer wanting to discover more about this wondrous being.">>
 <<say "You" "I've never heard reports of a creature like this in Koralis." "Surprise">>
 <<stage "The creature is spooked by your sudden movement. Its tail lashes against the cave's outer walls in its hasty retreat.">>
 <<stage "Stalactites rumble and shift above your head. You swim forward through the cave's exit to evade their deadly descent. You look back to see the cave's exit completely blocked off.">>
