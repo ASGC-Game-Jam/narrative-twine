@@ -36,4 +36,4 @@ Gerold Granite's trust is <<print $trust["Gerold Granite"]>>.
 <<say "Gerold Granite" "Look at that archaic equipment! Our researchers will have a field day with this discovery!" "Surprise">>
 <<say "Gerold Granite" "Now you just need to find a way into Koralis. The exit should be close." "Neutral">>
 <<say "Gerold Granite" "And kid, whatever you do, don't start a diplomatic war in Koralis. I've got enough on my plate already." "Neutral">>
-<<stage "You swim toward Koralis excited to see what other wondrous secrets you'll discover on your journey." "Act 1">>
+<<stage "You swim toward Koralis excited to see what other wondrous secrets you'll discover on your journey." "Act 1 Quest 2">>
