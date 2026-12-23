@@ -33,6 +33,6 @@ King Lareas Refidal's trust is <<print $trust["King Lareas Refidal"]>>.
 <<say "King Lareas Refidal" "I'd advise you to watch your snark, for only I can grant you access to the rest of Koralis." "Frustration" "frustrated">>
 <<say "King Lareas Refidal" "You can either receive my aid or wallow in the dungeons forever ruminating upon the fate of your friend." "Frustration" "frustrated">>
 <<stage "You bite your tongue to reign yourself in and avoid further conflict with the king.">>
-<<say "You" "I deeply apologize, Your Majesty." "Neutral">>
-<<stage "The King's eyes narrow, seeing past your forced courtesy. His hand tightens around his trident for control, then releases the tension with an exhale.">>
-[[Continue->a1q2-dlog-opt1]]
+<<choices>>
+<<reply "I deeply apologize, Your Majesty." "Neutral" "a1q2-dlog-opt1">>
+<</choices>>
