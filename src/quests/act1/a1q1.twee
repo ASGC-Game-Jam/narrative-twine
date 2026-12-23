@@ -16,7 +16,7 @@ Gerold Granite's trust is <<print $trust["Gerold Granite"]>>.
 <<say "You" "Of course I do! I definitely wasn't sleeping during the class..." "Neutral">>
 <<stage "You garb yourself in your diving suit, abandon your submarine, and descend deeper into the ocean.">>
 <<stage "You navigate through the treacherous cave, guided by the light of bioluminescent fungi, when something catches your eye.">>
-<<say "Gerold Granite" "Time is a precious resource. Don't stop for every shiny pebble you see in this cave." "Frustration">>
+<<say "Gerold Granite" "Time is a precious resource. Don't stop for //every// shiny pebble you see in this cave." "Frustration">>
 <<say "You" "There's no telling what these objects could tell us!" "Curious">>
 <<say "Gerold Granite" "Alright, kid. Gather everything you can find for our researchers. Just don't lose sight of the mission." "Frustration">>
 <<stage "Before you can depart from the cave, the currents carry a beautiful sound to your ears. You float in the water admiring the hymn that sounds like tides.">>
