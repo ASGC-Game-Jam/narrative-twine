@@ -7,7 +7,6 @@
 Gerold Granite's trust is <<print $trust["Gerold Granite"]>>.
 <<stage "EXT. CAVE OUTSIDE KORALIS.">>
 
-:: a1q1-dlog-gerold
 <<stage "The submarine propels you ever closer to your destination. However, you notice something amiss...">>
 <<say "Gerold Granite" "Air Bubble 5, status report." "Neutral">>
 <<say "You" "Massive bulwarks are restricting access to Koralis. Do you know another route in?" "Neutral">>
