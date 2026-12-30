@@ -1,4 +1,4 @@
-:: a1q1 [act act1 todo]
+:: a1q1-setup [act act1 todo]
 !Act 1: Meeting Seayssal
 <<set _dlgWho to "Gerold Granite">>
 <div id="dlg"><<include "start-a1q1">></div>
