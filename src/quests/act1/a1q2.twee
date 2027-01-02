@@ -10,19 +10,19 @@ King Lareas Refidal's trust is <<print $trust["King Lareas Refidal"]>>.
 
 <<stage "You notice a disgruntled Korealean lurking around the courtyard.">>
 
-<<say "Visiting Ryman Civilian #1" "My family's waiting for me, but I'm stuck here until that coward of a king lowers the bulwarks.">>
+<<say "Visiting Ryman Civilian #1" "My family's waiting for me, but I'm stuck here until that coward of a king lowers the bulwarks." "Frustration">>
 
 <<stage "It seems not all is well in Koralis either. You walk toward the palace and greet the two royal guards that stand outside the palace gates.">>
 
-<<say "Guard #1" "Welcome to King Lareas' palace!">>
-<<say "Guard #2" "Good luck, human. The king's temperament is especially foul this day.">>
+<<say "Guard #1" "Welcome to King Lareas' palace!" "Neutral">>
+<<say "Guard #2" "Good luck, human. The king's temperament is especially foul this day." "Neutral">>
 
 <<stage "INT. KORALIS - ROYAL PALACE THRONE ROOM.">>
 
 <<stage "A regal orca merfolk stares imposingly from upon his ornate throne. Two guards stand to the left and right of the throne.">>
 
-<<say "Guard #3" "Pay your respects to the great King Lareas.">>
-<<say "Guard #4" "Mind your manners while in His Majesty's presence.">>
+<<say "Guard #3" "Pay your respects to the great King Lareas." "Neutral">>
+<<say "Guard #4" "Mind your manners while in His Majesty's presence." "Neutral">>
 
 <<say "King Lareas Refidal" "What unfortunate scheme brings you barging into Koralis, ignoring our carefully constructed safeguards, and sneaking around like a thief?" "Neutral">>
 
