@@ -19,7 +19,7 @@ King Lareas Refidal's trust is <<print $trust["King Lareas Refidal"]>>.
 
 <<stage "INT. KORALIS - ROYAL PALACE THRONE ROOM.">>
 
-<<stage "A regal orca merfolk stares imposingly from upon his ornate throne. Two guards stand to the left and right of the throne.">>
+<<stage "A regal orca merfolk stares imposingly from upon his ornate throne. Two guards stand between the left and right of the throne.">>
 
 <<say "Guard #3" "Pay your respects to the great King Lareas." "Neutral">>
 <<say "Guard #4" "Mind your manners while in His Majesty's presence." "Neutral">>
