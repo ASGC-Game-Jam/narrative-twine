@@ -6,7 +6,7 @@
 :: start-a1q2
 King Lareas Refidal's trust is <<print $trust["King Lareas Refidal"]>>.
 
-<<stage>> "EXT. KORALIS - ROYAL PALACE COURTYARD.">>
+<<stage "EXT. KORALIS - ROYAL PALACE COURTYARD.">>
 
 <<stage "You notice a disgruntled Korealean lurking around the courtyard.">>
 
